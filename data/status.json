@@ -8,7 +8,7 @@
  "ga4": {
   "ok": false,
   "note": "Google sign-in expired (HTTP 400); needs re-consent or service account",
-  "checked_utc": "2026-12-16T17:14:51Z",
+  "checked_utc": "2026-12-16T17:15:29Z",
   "last_ok_utc": null
  },
  "shopify": {
@@ -20,7 +20,7 @@
  "gsc": {
   "ok": false,
   "note": "Google sign-in expired (HTTP 400); needs re-consent or service account",
-  "checked_utc": "2026-12-16T17:14:51Z",
+  "checked_utc": "2026-12-16T17:15:29Z",
   "last_ok_utc": null
  },
  "bing": {
