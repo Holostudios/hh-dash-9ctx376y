@@ -20,8 +20,8 @@
  "gsc": {
   "ok": true,
   "note": "",
-  "checked_utc": "2026-12-16T17:19:39Z",
-  "last_ok_utc": "2026-12-16T17:19:39Z"
+  "checked_utc": "2026-12-16T17:37:53Z",
+  "last_ok_utc": "2026-12-16T17:37:53Z"
  },
  "bing": {
   "ok": true,
@@ -37,8 +37,8 @@
  },
  "seo_audit": {
   "ok": true,
-  "note": "277 issues",
-  "checked_utc": "2026-12-16T17:30:01Z",
-  "last_ok_utc": "2026-12-16T17:30:01Z"
+  "note": "348 issues",
+  "checked_utc": "2026-12-16T17:43:40Z",
+  "last_ok_utc": "2026-12-16T17:43:40Z"
  }
 }

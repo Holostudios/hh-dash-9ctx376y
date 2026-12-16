@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-16T17:30:01Z",
- "audit_generated_utc": "2026-12-16T17:24:24Z",
+ "updated_utc": "2026-12-16T17:43:40Z",
+ "audit_generated_utc": "2026-12-16T17:38:02Z",
  "pages": 188,
  "pages_by_kind": {
   "products": 119,
@@ -99,8 +99,14 @@
   "meta_desc_missing": 14,
   "meta_desc_short": 2,
   "title_long": 5,
-  "redirected_link": 3,
-  "link_unverified": 2
+  "redirected_link": 4,
+  "link_unverified": 18,
+  "image_not_resized": 33,
+  "duplicate_title": 1,
+  "duplicate_meta_desc": 1,
+  "title_brand_suffix": 5,
+  "article_few_internal_links": 1,
+  "dead_ranked_url": 13
  },
  "issues": [
   {
@@ -1760,11 +1766,437 @@
    "detail": "redirects to https://disneylorcana.com/en/"
   },
   {
-   "kind": "link_unverified",
+   "kind": "redirected_link",
    "severity": "low",
    "url": "https://www.pokemoncenter-online.com/9900000008567.html",
+   "detail": "redirects to https://wr.pokemoncenter-online.com/?c=pol&e=wr20261216ec&ver=v3-javascript-3.7.10&cver=27"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Emerald_Version",
    "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Evolution_Special_II",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Evolution_Special_III",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Delta_Episode",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Rayquaza_ex_(Delta_Reign_84)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Storm_Emeralda_(TCG)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Delta_Reign_(TCG)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Legendary_Summit_(Delta_Reign_96)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Legendary_Pyroduct_(Delta_Reign_94)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Rayquaza_Cap_(Delta_Reign_100)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Kyogre_(Delta_Reign_26)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Zinnia's_Trust_(Delta_Reign_103)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Talonflame_ex_(Delta_Reign_88)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Aarune_(Delta_Reign_89)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Groudon_(Delta_Reign_53)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Legendary_Trench_(Delta_Reign_98)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/vault-stack-all.webp?v=57339253942038258271797163602",
+   "detail": "679 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/holo-prize-slab.webp?v=86152893331664003141797163475",
+   "detail": "629 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-prize-psa10-umbreon-espeon-clean.webp?v=90500053525779756421797161728",
+   "detail": "1111 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-pb2-gengar.webp?v=14472670692267172071797161715",
+   "detail": "864 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-pb2-rayquaza.webp?v=27585728186223448911797161716",
+   "detail": "1241 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-pb2-lugia.webp?v=114901061658024577931797161715",
+   "detail": "1034 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-stackmeter-umbreon-sir.webp?v=179837439159834421821797344195",
+   "detail": "1017 KB full-size file on 2 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-hub-pk-en.webp?v=151689656772591346891797161666",
+   "detail": "913 KB full-size file on 2 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-hub-pk-jp.webp?v=23359008458809273371797161667",
+   "detail": "832 KB full-size file on 2 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-hub-pk-kr.webp?v=171266536090173126451797161667",
+   "detail": "819 KB full-size file on 2 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-hub-pk-cn.webp?v=156583112084818975281797161666",
+   "detail": "869 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-hub-op-en.webp?v=162458562358453804521797161665",
+   "detail": "934 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-hub-op-jp.webp?v=35947659014670014011797161666",
+   "detail": "937 KB full-size file on 2 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-hub-lc-en.webp?v=78700372129493034001797161665",
+   "detail": "842 KB full-size file on 2 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-hub-lc-jp.webp?v=135306919493618911421797161665",
+   "detail": "856 KB full-size file on 2 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-fb-op-en.webp?v=135410174967455842951797161635",
+   "detail": "956 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-hub-pk-cn-v2.webp?v=39404642148816200031797167637",
+   "detail": "1335 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-bh-aura-pack-jp.webp?v=93772688585554528761797161609",
+   "detail": "643 KB full-size file on 5 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-blog-art-hyperia-city.webp?v=7740172827497505461797161610",
+   "detail": "555 KB full-size file on 5 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-wr32-op18-en-box-w2.webp?v=1796385283",
+   "detail": "1507 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-wr32-op18-en-pack-w2.webp?v=1796385283",
+   "detail": "1471 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-m7-jp-box-clean-w2.webp?v=1796385151",
+   "detail": "1341 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-m7-jp-pack-w2.webp?v=1796385151",
+   "detail": "957 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-dr-r5-promo-mep117.webp?v=1796037879",
+   "detail": "1394 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-dr-r5-products-display_box.webp?v=1796037879",
+   "detail": "528 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-dr-r5-products-etb.webp?v=1796037879",
+   "detail": "710 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-dr-r5-products-pc_etb.webp?v=1796037879",
+   "detail": "731 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-dr-r5-products-bundle.webp?v=1796037879",
+   "detail": "579 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-dr-r5-products-build_battle.webp?v=1796037879",
+   "detail": "582 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-dr-r5-products-three_pack.webp?v=1796037879",
+   "detail": "764 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-dr-se-pack.webp?v=1796037879",
+   "detail": "694 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-dr-se-x10.webp?v=1796037879",
+   "detail": "778 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-dr-se-box.webp?v=1796092530",
+   "detail": "1064 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "duplicate_title",
+   "severity": "med",
+   "url": "https://holohunterz.com/",
+   "detail": "same title on 2 pages: HoloHunterz"
+  },
+  {
+   "kind": "duplicate_meta_desc",
+   "severity": "low",
+   "url": "https://holohunterz.com/products/stack-the-meter-prismatic-evolutions-4-packs",
+   "detail": "same description on 2 pages"
+  },
+  {
+   "kind": "title_brand_suffix",
+   "severity": "low",
+   "url": "https://holohunterz.com/blogs/news/how-to-play-one-piece-card-game",
+   "detail": "title does not end with \"| HoloHunterz\": Card Game: Beginner Guide\n – HoloHunterz"
+  },
+  {
+   "kind": "title_brand_suffix",
+   "severity": "low",
+   "url": "https://holohunterz.com/blogs/pokemon/delta-reign-set-guide-v-next",
+   "detail": "title does not end with \"| HoloHunterz\": , Chase Cards, Pull Rates\n – HoloHunterz"
+  },
+  {
+   "kind": "title_brand_suffix",
+   "severity": "low",
+   "url": "https://holohunterz.com/blogs/news/pokemon-center-starts-pre-orders-for-2027-lucario-set",
+   "detail": "title does not end with \"| HoloHunterz\":  Release Date and Details\n – HoloHunterz"
+  },
+  {
+   "kind": "title_brand_suffix",
+   "severity": "low",
+   "url": "https://holohunterz.com/blogs/news/pokemon-tcg-pocket-legend-of-the-silver-ocean",
+   "detail": "title does not end with \"| HoloHunterz\":  Ocean: Launch and Events\n – HoloHunterz"
+  },
+  {
+   "kind": "title_brand_suffix",
+   "severity": "low",
+   "url": "https://holohunterz.com/blogs/news/one-piece-st-37-st-38-starter-decks-release",
+   "detail": "title does not end with \"| HoloHunterz\":  Decks: Release and Cards\n – HoloHunterz"
+  },
+  {
+   "kind": "article_few_internal_links",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/top-10-most-valuable-pokemon-cards-of-2026-revealed",
+   "detail": "1 links to products/collections/guides in the post body"
+  },
+  {
+   "kind": "dead_ranked_url",
+   "severity": "high",
+   "url": "https://holohunterz.com/blogs/pokemon/delta-reign-set-guide",
+   "detail": "404 but Google showed it 434 times in 28 days; 301 it to the live page"
+  },
+  {
+   "kind": "dead_ranked_url",
+   "severity": "high",
+   "url": "https://holohunterz.com/blogs/one-piece/op-18-the-dominance-of-god-set-guide",
+   "detail": "404 but Google showed it 4 times in 28 days; 301 it to the live page"
+  },
+  {
+   "kind": "dead_ranked_url",
+   "severity": "high",
+   "url": "https://holohunterz.com/products/ascended-heroes-mega-pyroar-ex-box",
+   "detail": "404 but Google showed it 13 times in 28 days; 301 it to the live page"
+  },
+  {
+   "kind": "dead_ranked_url",
+   "severity": "high",
+   "url": "https://holohunterz.com/products/lumiose-city-mini-tin-display-10-tins",
+   "detail": "404 but Google showed it 16 times in 28 days; 301 it to the live page"
+  },
+  {
+   "kind": "dead_ranked_url",
+   "severity": "high",
+   "url": "https://holohunterz.com/products/paldea-evolved-etb",
+   "detail": "404 but Google showed it 2 times in 28 days; 301 it to the live page"
+  },
+  {
+   "kind": "dead_ranked_url",
+   "severity": "high",
+   "url": "https://holohunterz.com/products/paldea-friends-mini-tin-5-pack",
+   "detail": "404 but Google showed it 36 times in 28 days; 301 it to the live page"
+  },
+  {
+   "kind": "dead_ranked_url",
+   "severity": "high",
+   "url": "https://holohunterz.com/products/pikachu-vmax-premium-collection",
+   "detail": "404 but Google showed it 3 times in 28 days; 301 it to the live page"
+  },
+  {
+   "kind": "dead_ranked_url",
+   "severity": "high",
+   "url": "https://holohunterz.com/products/prismatic-evolutions-accessory-pouch-special-collection",
+   "detail": "404 but Google showed it 24 times in 28 days; 301 it to the live page"
+  },
+  {
+   "kind": "dead_ranked_url",
+   "severity": "high",
+   "url": "https://holohunterz.com/products/psa-10-eevee-snorlax-gx-066-tag-bolt-jpn",
+   "detail": "404 but Google showed it 36 times in 28 days; 301 it to the live page"
+  },
+  {
+   "kind": "dead_ranked_url",
+   "severity": "high",
+   "url": "https://holohunterz.com/products/psa-10-leafeon-vstar-210-vstar-universe-jpn",
+   "detail": "404 but Google showed it 9 times in 28 days; 301 it to the live page"
+  },
+  {
+   "kind": "dead_ranked_url",
+   "severity": "high",
+   "url": "https://holohunterz.com/products/psa-10-moltres-zapdos-articuno-gx-035-sky-legend-jpn",
+   "detail": "404 but Google showed it 22 times in 28 days; 301 it to the live page"
+  },
+  {
+   "kind": "dead_ranked_url",
+   "severity": "high",
+   "url": "https://holohunterz.com/products/psa-10-pikachu-v-union-025-25th-anniversary-collection-jpn",
+   "detail": "404 but Google showed it 101 times in 28 days; 301 it to the live page"
+  },
+  {
+   "kind": "dead_ranked_url",
+   "severity": "high",
+   "url": "https://holohunterz.com/products/psa-10-venusaur-15-celebrations-classic-collection",
+   "detail": "404 but Google showed it 31 times in 28 days; 301 it to the live page"
   }
  ],
- "score": 68.0
+ "score": 58.0
 }
