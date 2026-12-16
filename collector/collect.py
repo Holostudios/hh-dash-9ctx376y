@@ -181,7 +181,7 @@ def shopify():
       nodes{createdAt sourceName test cancelledAt totalPriceSet{shopMoney{amount}} channelInformation{channelDefinition{handle channelName}}
       customerJourneySummary{daysToConversion momentsCount{count} firstVisit{source sourceType referrerUrl landingPage utmParameters{source medium campaign}}
         lastVisit{source sourceType referrerUrl landingPage utmParameters{source medium campaign}}}
-      lineItems(first:10){nodes{title quantity}}}}}"""
+      lineItems(first:10){nodes{title quantity product{handle productType}}}}}}"""
     orders, cur = [], None
     for _ in range(20):
         r = http(f"https://{SHOP}/admin/api/2025-10/graphql.json", {"query": q, "variables": {"c": cur, "q": f"created_at:>={since}"}}, H)
@@ -212,12 +212,13 @@ def shopify():
         add("by_first_touch", (fv.get("source") or "direct / unknown").lower(), amt)
         ch = ((o.get("channelInformation") or {}).get("channelDefinition") or {}).get("channelName") or o.get("sourceName") or "unknown"
         add("by_channel", ch, amt)
-        titles = " ".join(li["title"].lower() for li in o["lineItems"]["nodes"])
-        stype = "live stream (rip & ship)" if re.search(r"live|ripz|break|bounty|stack", titles) else "shipped product"
+        hs = " ".join(((li.get("product") or {}).get("handle") or "") + " " + ((li.get("product") or {}).get("productType") or "").lower() for li in o["lineItems"]["nodes"])
+        stype = "live rip / break" if re.search(r"live|ripz|break|bounty|stack|duck-race|hit-box|vault", hs) else "sealed / other"
         add("by_sale_type", stype, amt)
         add("by_day", o["createdAt"][:10], amt)
         for li in o["lineItems"]["nodes"]:
-            add("by_product", li["title"][:80], 0.0)
+            pr = li.get("product") or {}
+            add("by_product", f'{li["title"][:60]} [{pr.get("productType") or "-"} | {pr.get("handle") or "-"}]', 0.0)
     out = {"range_days": 60, "orders_counted": sum(v["orders"] for v in agg["by_day"].values())}
     for k, d in agg.items():
         rows = [{"key": kk} | {"orders": v["orders"], "revenue": round(v["revenue"], 2)} for kk, v in d.items()]
