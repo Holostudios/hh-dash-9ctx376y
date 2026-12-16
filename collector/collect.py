@@ -283,7 +283,12 @@ def audit():
         if p["utm_on_internal"]: flag("utm_internal_link", "med", u, "internal links carry UTM tags (breaks attribution)")
         if p["ld_errors"]: flag("schema_error", "high", u, f'{p["ld_errors"]} broken JSON-LD blocks')
     for u, l in r.get("links", {}).items():
-        if l["status"] >= 400 and "customer_authentication" not in u:
+        if "customer_authentication" in u:
+            continue
+        if l["status"] in (401, 403, 405, 406, 429, 999) and not l["internal"]:
+            # sites like Bulbapedia/Reddit/Instagram refuse cloud servers; not a real 404 for visitors
+            flag("link_unverified", "low", u, f'HTTP {l["status"]} to our checker (site blocks bots) on {l["found_on_count"]} page(s)')
+        elif l["status"] >= 400 or (l["status"] == 0 and l["internal"]):
             flag("broken_link", "high", u, f'HTTP {l["status"]} on {l["found_on_count"]} page(s), e.g. {l["found_on"][:1]}')
         elif l["redirects"] and not l["internal"]:
             flag("redirected_link", "low", u, f'redirects to {l["final"][:90]}')
