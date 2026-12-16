@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>HoloHunterz · SEO &amp; Tracking Dashboard (preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Mochiy+Pop+P+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="hh-guide">
+<header class="top">
+  <div class="top__in">
+    <a class="logo" href="https://holohunterz.com/" rel="noopener" aria-label="HoloHunterz store">HOLO<span>HUNTERZ</span></a>
+    <div class="top__meta">
+      <span class="pill" id="liveUsers" title="GA4 realtime active users (last 30 min)"><i class="dot"></i><b>–</b> live now</span>
+      <span class="pill pill--dim" id="lastLoad">loading…</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="kicker"><i class="dot dot--gold"></i> SEO · TRACKING · SALES · PREVIEW</p>
+    <h1 class="holo-h1">Search &amp; Tracking Dashboard</h1>
+    <p class="lede">Every feed below refreshes on its own in GitHub; this page re-reads it every 5 minutes.</p>
+  </section>
+
+  <section class="health" aria-label="Data health">
+    <h2 class="sec-t">Data health</h2>
+    <div class="health__row" id="healthStrip"><span class="muted">Loading feeds…</span></div>
+  </section>
+
+  <nav class="tabs" role="tablist" aria-label="Dashboard sections">
+    <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
+    <button role="tab" data-tab="search">Search</button>
+    <button role="tab" data-tab="traffic">Traffic &amp; UTM</button>
+    <button role="tab" data-tab="sales">Sales</button>
+    <button role="tab" data-tab="links">Links &amp; pages</button>
+    <button role="tab" data-tab="images">Images &amp; alt</button>
+  </nav>
+
+  <section class="panel" id="tab-overview" role="tabpanel"></section>
+  <section class="panel" id="tab-search" role="tabpanel" hidden></section>
+  <section class="panel" id="tab-traffic" role="tabpanel" hidden></section>
+  <section class="panel" id="tab-sales" role="tabpanel" hidden></section>
+  <section class="panel" id="tab-links" role="tabpanel" hidden></section>
+  <section class="panel" id="tab-images" role="tabpanel" hidden></section>
+
+  <p class="foot">Sources: Google Analytics 4, Google Search Console, Bing Webmaster Tools, Chrome UX Report, Shopify orders (60-day totals only), HoloHunterz site audit. Collected by the <code>dashboard-data</code> GitHub workflow. Times shown in Pacific time.</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
