@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-16T18:08:50Z",
+ "updated_utc": "2026-12-16T21:23:29Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 771.0,
-   "engagedSessions": 690.0,
+   "sessions": 813.0,
+   "engagedSessions": 731.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -17,8 +17,8 @@
   },
   {
    "sessionDefaultChannelGroup": "Organic Search",
-   "sessions": 43.0,
-   "engagedSessions": 41.0,
+   "sessions": 46.0,
+   "engagedSessions": 44.0,
    "ecommercePurchases": 1.0,
    "purchaseRevenue": 0.0
   },
@@ -31,8 +31,15 @@
   },
   {
    "sessionDefaultChannelGroup": "Unassigned",
-   "sessions": 8.0,
-   "engagedSessions": 0.0,
+   "sessions": 5.0,
+   "engagedSessions": 1.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Video",
+   "sessions": 3.0,
+   "engagedSessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -40,20 +47,6 @@
    "sessionDefaultChannelGroup": "Organic Social",
    "sessions": 2.0,
    "engagedSessions": 2.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionDefaultChannelGroup": "Organic Video",
-   "sessions": 2.0,
-   "engagedSessions": 2.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionDefaultChannelGroup": "Cross-network",
-   "sessions": 1.0,
-   "engagedSessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -68,8 +61,8 @@
  "source_medium": [
   {
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 771.0,
-   "engagedSessions": 690.0,
+   "sessions": 822.0,
+   "engagedSessions": 740.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -82,8 +75,8 @@
   },
   {
    "sessionSourceMedium": "google / organic",
-   "sessions": 39.0,
-   "engagedSessions": 38.0,
+   "sessions": 42.0,
+   "engagedSessions": 41.0,
    "ecommercePurchases": 1.0,
    "purchaseRevenue": 0.0
   },
@@ -96,7 +89,7 @@
   },
   {
    "sessionSourceMedium": "(not set)",
-   "sessions": 8.0,
+   "sessions": 4.0,
    "engagedSessions": 0.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -130,7 +123,7 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionSourceMedium": "(data not available)",
+   "sessionSourceMedium": "hrcheck / qa",
    "sessions": 1.0,
    "engagedSessions": 1.0,
    "ecommercePurchases": 0.0,
@@ -149,13 +142,20 @@
    "engagedSessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
+  },
+  {
+   "sessionSourceMedium": "youtube / desc",
+   "sessions": 1.0,
+   "engagedSessions": 1.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
   }
  ],
  "campaigns": [
   {
    "sessionCampaignName": "(direct)",
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 771.0,
+   "sessions": 822.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -169,7 +169,7 @@
   {
    "sessionCampaignName": "(organic)",
    "sessionSourceMedium": "google / organic",
-   "sessions": 38.0,
+   "sessions": 41.0,
    "ecommercePurchases": 1.0,
    "purchaseRevenue": 0.0
   },
@@ -183,7 +183,7 @@
   {
    "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "(not set)",
-   "sessions": 8.0,
+   "sessions": 4.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -216,8 +216,15 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionCampaignName": "(cross-network)",
-   "sessionSourceMedium": "(data not available)",
+   "sessionCampaignName": "",
+   "sessionSourceMedium": "hrcheck / qa",
+   "sessions": 1.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionCampaignName": "",
+   "sessionSourceMedium": "youtube / desc",
    "sessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -247,8 +254,8 @@
  "landing_pages": [
   {
    "landingPagePlusQueryString": "/",
-   "sessions": 213.0,
-   "engagedSessions": 209.0,
+   "sessions": 218.0,
+   "engagedSessions": 214.0,
    "ecommercePurchases": 2.0
   },
   {
@@ -259,8 +266,8 @@
   },
   {
    "landingPagePlusQueryString": "/blogs/one-piece/op-18-the-dominance-of-god-card-list-chase-cards",
-   "sessions": 45.0,
-   "engagedSessions": 43.0,
+   "sessions": 46.0,
+   "engagedSessions": 44.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -272,7 +279,7 @@
   {
    "landingPagePlusQueryString": "/blogs/news",
    "sessions": 42.0,
-   "engagedSessions": 39.0,
+   "engagedSessions": 40.0,
    "ecommercePurchases": 1.0
   },
   {
@@ -300,6 +307,12 @@
    "ecommercePurchases": 0.0
   },
   {
+   "landingPagePlusQueryString": "/products/pitch-black-vault",
+   "sessions": 20.0,
+   "engagedSessions": 20.0,
+   "ecommercePurchases": 0.0
+  },
+  {
    "landingPagePlusQueryString": "/pages/one-piece-1",
    "sessions": 18.0,
    "engagedSessions": 15.0,
@@ -307,8 +320,14 @@
   },
   {
    "landingPagePlusQueryString": "(not set)",
-   "sessions": 14.0,
+   "sessions": 15.0,
    "engagedSessions": 1.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/products/battle-partners-booster-pack-live-ripz",
+   "sessions": 15.0,
+   "engagedSessions": 15.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -319,6 +338,12 @@
   },
   {
    "landingPagePlusQueryString": "/cart",
+   "sessions": 13.0,
+   "engagedSessions": 12.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/products/30th-celebration-vault",
    "sessions": 13.0,
    "engagedSessions": 12.0,
    "ecommercePurchases": 0.0
@@ -337,12 +362,18 @@
   },
   {
    "landingPagePlusQueryString": "/collections/pokemon-packs-live-openings",
-   "sessions": 10.0,
-   "engagedSessions": 9.0,
+   "sessions": 11.0,
+   "engagedSessions": 10.0,
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/products/pitch-black-vault",
+   "landingPagePlusQueryString": "/collections/all",
+   "sessions": 10.0,
+   "engagedSessions": 10.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/products/ascended-heroes-vault-bounty",
    "sessions": 10.0,
    "engagedSessions": 10.0,
    "ecommercePurchases": 0.0
@@ -354,21 +385,9 @@
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/collections/all",
-   "sessions": 9.0,
-   "engagedSessions": 9.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/products/30th-celebration-vault",
-   "sessions": 9.0,
+   "landingPagePlusQueryString": "/blogs/news/how-to-play-one-piece-card-game",
+   "sessions": 8.0,
    "engagedSessions": 8.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/products/ascended-heroes-vault-bounty",
-   "sessions": 9.0,
-   "engagedSessions": 9.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -384,7 +403,7 @@
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/blogs/news/how-to-play-one-piece-card-game",
+   "landingPagePlusQueryString": "/blogs/news/how-to-play-pokemon-tcg",
    "sessions": 7.0,
    "engagedSessions": 7.0,
    "ecommercePurchases": 0.0
@@ -432,15 +451,27 @@
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/blogs/news/how-to-play-pokemon-tcg",
+   "landingPagePlusQueryString": "/collections/pack-battles",
    "sessions": 5.0,
    "engagedSessions": 5.0,
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/collections/pack-battles",
+   "landingPagePlusQueryString": "/products/30th-celebration-pack",
    "sessions": 5.0,
    "engagedSessions": 5.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/products/eevee-heroes-booster-pack-kor-live-ripz",
+   "sessions": 5.0,
+   "engagedSessions": 5.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/blogs/pokemon",
+   "sessions": 4.0,
+   "engagedSessions": 4.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -492,6 +523,12 @@
    "ecommercePurchases": 0.0
   },
   {
+   "landingPagePlusQueryString": "/?hr_test=1",
+   "sessions": 3.0,
+   "engagedSessions": 3.0,
+   "ecommercePurchases": 0.0
+  },
+  {
    "landingPagePlusQueryString": "/?view=black",
    "sessions": 3.0,
    "engagedSessions": 3.0,
@@ -499,12 +536,6 @@
   },
   {
    "landingPagePlusQueryString": "/collections/vaults-pokemon-english",
-   "sessions": 3.0,
-   "engagedSessions": 3.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/products/30th-celebration-pack",
    "sessions": 3.0,
    "engagedSessions": 3.0,
    "ecommercePurchases": 0.0
@@ -522,25 +553,7 @@
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "",
-   "sessions": 2.0,
-   "engagedSessions": 0.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/?hr_test=1",
-   "sessions": 2.0,
-   "engagedSessions": 2.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/blogs/pokemon",
-   "sessions": 2.0,
-   "engagedSessions": 2.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/blogs/pokemon/delta-reign-set-guide-v-next",
+   "landingPagePlusQueryString": "/blogs/one-piece",
    "sessions": 2.0,
    "engagedSessions": 1.0,
    "ecommercePurchases": 0.0
@@ -595,12 +608,6 @@
   },
   {
    "landingPagePlusQueryString": "/?fresh=1",
-   "sessions": 1.0,
-   "engagedSessions": 1.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/?hh_off=now&pb=0",
    "sessions": 1.0,
    "engagedSessions": 1.0,
    "ecommercePurchases": 0.0
@@ -714,8 +721,8 @@
   },
   {
    "date": "20261216",
-   "sessions": 6.0,
-   "totalUsers": 5.0,
+   "sessions": 63.0,
+   "totalUsers": 58.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   }
@@ -723,70 +730,70 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 6248.0
+   "eventCount": 6649.0
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2250.0
+   "eventCount": 2338.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 905.0
+   "eventCount": 962.0
   },
   {
    "eventName": "first_visit",
-   "eventCount": 748.0
+   "eventCount": 800.0
   },
   {
    "eventName": "view_item",
-   "eventCount": 553.0
+   "eventCount": 628.0
   },
   {
    "eventName": "view_item_list",
-   "eventCount": 510.0
+   "eventCount": 530.0
   },
   {
    "eventName": "scroll",
-   "eventCount": 427.0
-  },
-  {
-   "eventName": "form_start",
-   "eventCount": 83.0
+   "eventCount": 444.0
   },
   {
    "eventName": "view_cart",
-   "eventCount": 74.0
+   "eventCount": 116.0
+  },
+  {
+   "eventName": "form_start",
+   "eventCount": 92.0
   },
   {
    "eventName": "add_to_cart",
-   "eventCount": 47.0
+   "eventCount": 64.0
+  },
+  {
+   "eventName": "form_submit",
+   "eventCount": 21.0
   },
   {
    "eventName": "click",
    "eventCount": 19.0
   },
   {
-   "eventName": "form_submit",
-   "eventCount": 16.0
+   "eventName": "begin_checkout",
+   "eventCount": 14.0
   },
   {
    "eventName": "remove_from_cart",
-   "eventCount": 13.0
+   "eventCount": 14.0
   },
   {
    "eventName": "search",
-   "eventCount": 13.0
+   "eventCount": 14.0
   },
   {
    "eventName": "view_search_results",
-   "eventCount": 13.0
+   "eventCount": 14.0
   },
   {
    "eventName": "add_shipping_info",
-   "eventCount": 8.0
-  },
-  {
-   "eventName": "begin_checkout",
    "eventCount": 8.0
   },
   {
@@ -798,12 +805,12 @@
    "eventCount": 4.0
   }
  ],
- "realtime_active_users": 258,
+ "realtime_active_users": 170,
  "tracking_health": {
-  "page_view": 6248.0,
-  "view_item": 553.0,
-  "add_to_cart": 47.0,
-  "begin_checkout": 8.0,
+  "page_view": 6649.0,
+  "view_item": 628.0,
+  "add_to_cart": 64.0,
+  "begin_checkout": 14.0,
   "purchase": 4.0
  }
 }
