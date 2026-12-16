@@ -50,6 +50,9 @@ def status(source, ok, note=""):
 
 # ---------------------------------------------------------------- Google auth
 def google_token():
+    at = os.environ.get("GOOGLE_ACCESS_TOKEN")
+    if at:  # keyless: GitHub OIDC -> Workload Identity Federation -> read-only service account
+        return at
     sa = os.environ.get("GOOGLE_SA_JSON")
     if sa:  # service account (never expires) preferred when present
         import base64, subprocess

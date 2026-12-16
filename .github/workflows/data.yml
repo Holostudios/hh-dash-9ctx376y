@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       jobs: {description: "jobs to run (space separated)", default: "health ga4 shopify gsc bing crux audit"}
-permissions: {contents: write}
+permissions: {contents: write, id-token: write}
 concurrency: {group: dashboard-data, cancel-in-progress: false}
 jobs:
   collect:
@@ -27,6 +27,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {sparse-checkout: "collector\ndata\n.github", fetch-depth: 1}
+      - name: google sign-in (keyless, read-only)
+        id: gauth
+        continue-on-error: true
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/964760597647/locations/global/workloadIdentityPools/github-actions/providers/github
+          service_account: holohunterz-seo-reader@project-743872f1-0b0a-4726-a33.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/webmasters.readonly,https://www.googleapis.com/auth/analytics.readonly
+          create_credentials_file: false
       - name: pick jobs
         id: pick
         run: |
@@ -35,6 +45,8 @@ jobs:
           else J="health ga4 shopify"; fi
           echo "jobs=$J" >> "$GITHUB_OUTPUT"
       - name: collect
+        env:
+          GOOGLE_ACCESS_TOKEN: ${{ steps.gauth.outputs.access_token }}
         run: |
           for j in ${{ steps.pick.outputs.jobs }}; do
             if [ "$j" = audit ]; then
