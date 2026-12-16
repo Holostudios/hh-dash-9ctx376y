@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-16T17:43:40Z",
- "audit_generated_utc": "2026-12-16T17:38:02Z",
+ "updated_utc": "2026-12-16T18:14:57Z",
+ "audit_generated_utc": "2026-12-16T18:09:11Z",
  "pages": 188,
  "pages_by_kind": {
   "products": 119,
@@ -99,8 +99,8 @@
   "meta_desc_missing": 14,
   "meta_desc_short": 2,
   "title_long": 5,
-  "redirected_link": 4,
-  "link_unverified": 18,
+  "redirected_link": 3,
+  "link_unverified": 19,
   "image_not_resized": 33,
   "duplicate_title": 1,
   "duplicate_meta_desc": 1,
@@ -1766,10 +1766,10 @@
    "detail": "redirects to https://disneylorcana.com/en/"
   },
   {
-   "kind": "redirected_link",
+   "kind": "link_unverified",
    "severity": "low",
    "url": "https://www.pokemoncenter-online.com/9900000008567.html",
-   "detail": "redirects to https://wr.pokemoncenter-online.com/?c=pol&e=wr20261216ec&ver=v3-javascript-3.7.10&cver=27"
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
   },
   {
    "kind": "link_unverified",

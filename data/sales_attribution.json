@@ -1,6 +1,7 @@
 {
- "updated_utc": "2026-12-16T16:50:34Z",
+ "updated_utc": "2026-12-16T18:08:56Z",
  "range_days": 60,
+ "range_start": "2026-10-17",
  "orders_counted": 46,
  "by_source": [
   {
@@ -172,114 +173,114 @@
  ],
  "by_product": [
   {
-   "key": "30th Celebration [Pokémon Booster Pack | 30th-celebration-pack]",
-   "orders": 2,
-   "revenue": 0.0
-  },
-  {
-   "key": "Abyss Eye (JPN) [Pokémon Booster Pack | abyss-eye-jpn-live-ripz]",
-   "orders": 1,
-   "revenue": 0.0
-  },
-  {
    "key": "30th Celebration Pack [Pokémon Booster Pack | 30th-celebration-pack]",
    "orders": 25,
-   "revenue": 0.0
-  },
-  {
-   "key": "Ascended Heroes [Pokémon Booster Pack | ascended-heroes-live-ripz]",
-   "orders": 6,
-   "revenue": 0.0
-  },
-  {
-   "key": "Holo Hit Box [Hit Box Entry | holo-hit-box]",
-   "orders": 4,
-   "revenue": 0.0
-  },
-  {
-   "key": "Duck Race $1,000 Sealed Bundle! [Duck Race Entry | duck-race-sealed-bundle]",
-   "orders": 2,
-   "revenue": 0.0
-  },
-  {
-   "key": "OP-13 - Carrying On His Will (JPN) [One Piece Booster Pack | op-13-carrying-on-his-will-japanese-one-piece-booster-pack]",
-   "orders": 1,
-   "revenue": 0.0
-  },
-  {
-   "key": "Shipping Insurance (USA) [Shipping Insurance | shipping-insurance]",
-   "orders": 4,
-   "revenue": 0.0
-  },
-  {
-   "key": "EB-04 - Egghead Crisis (JPN) [One Piece Booster Pack | eb-04-egghead-crisis-jpn-live-ripz]",
-   "orders": 4,
-   "revenue": 0.0
-  },
-  {
-   "key": "OP-16 - The Time Of Battle (JPN) [One Piece Booster Pack | op-16-the-time-of-battle-jpn]",
-   "orders": 2,
-   "revenue": 0.0
-  },
-  {
-   "key": "30th Celebration Tech Sticker Collection [Pokémon Collection Box | 30th-celebration-tech-sticker-collection-alolan-exeggutor]",
-   "orders": 5,
-   "revenue": 0.0
-  },
-  {
-   "key": "Gem Vol. 3 (CHN) [Pokémon Booster Pack | gem-vol-3-booster-pack-chn-live-ripz]",
-   "orders": 1,
-   "revenue": 0.0
-  },
-  {
-   "key": "Gem Vol. 2 (CHN) [Pokémon Booster Pack | gem-vol-2-s-chinese-booster-pack-live-ripz]",
-   "orders": 1,
-   "revenue": 0.0
-  },
-  {
-   "key": "BASE SHOP Limited Card Collection Vol. 1 (JPN) [One Piece Card Collection | base-shop-limited-card-collection-vol-1]",
-   "orders": 1,
-   "revenue": 0.0
-  },
-  {
-   "key": "30th Celebration Premium Deck Set - Espeon & Umbreon (JPN) [Pokémon Deck Set | 30th-celebration-premium-deck-set-espeon-umbreon-jpn]",
-   "orders": 1,
-   "revenue": 0.0
-  },
-  {
-   "key": "Gem Vol. 4 (CHN) [Pokémon Booster Pack | gem-vol-4-booster-pack-chn-live-ripz]",
-   "orders": 1,
-   "revenue": 0.0
-  },
-  {
-   "key": "30th Celebration (CHN) [Pokémon Booster Pack | 30th-celebration-booster-pack-chn-live-ripz]",
-   "orders": 1,
-   "revenue": 0.0
-  },
-  {
-   "key": "Ascended Heroes Tin (4 Packs) [Pokémon Tin | ascended-heroes-tin]",
-   "orders": 2,
-   "revenue": 0.0
-  },
-  {
-   "key": "OP-14 - The Azure Sea's Seven (JPN) [One Piece Booster Pack | op-14-the-azure-seas-seven-booster-pack-jpn-live-ripz]",
-   "orders": 1,
-   "revenue": 0.0
+   "revenue": 1617.16
   },
   {
    "key": "Terastal Gathering (CHN) [Pokémon Booster Pack | terastal-gathering-chn]",
    "orders": 2,
-   "revenue": 0.0
+   "revenue": 389.5
+  },
+  {
+   "key": "Ascended Heroes [Pokémon Booster Pack | ascended-heroes-live-ripz]",
+   "orders": 6,
+   "revenue": 314.94
   },
   {
    "key": "Pitch Black Sleeved [Pokémon Booster Pack | pitch-black-sleeved]",
    "orders": 2,
-   "revenue": 0.0
+   "revenue": 299.9
+  },
+  {
+   "key": "30th Celebration Tech Sticker Collection [Pokémon Collection Box | 30th-celebration-tech-sticker-collection-alolan-exeggutor]",
+   "orders": 5,
+   "revenue": 268.76
+  },
+  {
+   "key": "30th Celebration Premium Deck Set - Espeon & Umbreon (JPN) [Pokémon Deck Set | 30th-celebration-premium-deck-set-espeon-umbreon-jpn]",
+   "orders": 1,
+   "revenue": 176.99
+  },
+  {
+   "key": "Ascended Heroes Tin (4 Packs) [Pokémon Tin | ascended-heroes-tin]",
+   "orders": 2,
+   "revenue": 155.97
+  },
+  {
+   "key": "Holo Hit Box [Hit Box Entry | holo-hit-box]",
+   "orders": 4,
+   "revenue": 141.27
+  },
+  {
+   "key": "OP-14 - The Azure Sea's Seven (JPN) [One Piece Booster Pack | op-14-the-azure-seas-seven-booster-pack-jpn-live-ripz]",
+   "orders": 1,
+   "revenue": 119.76
+  },
+  {
+   "key": "EB-04 - Egghead Crisis (JPN) [One Piece Booster Pack | eb-04-egghead-crisis-jpn-live-ripz]",
+   "orders": 4,
+   "revenue": 113.93
+  },
+  {
+   "key": "Gem Vol. 4 (CHN) [Pokémon Booster Pack | gem-vol-4-booster-pack-chn-live-ripz]",
+   "orders": 1,
+   "revenue": 78.84
+  },
+  {
+   "key": "BASE SHOP Limited Card Collection Vol. 1 (JPN) [One Piece Card Collection | base-shop-limited-card-collection-vol-1]",
+   "orders": 1,
+   "revenue": 54.99
+  },
+  {
+   "key": "30th Celebration [Pokémon Booster Pack | 30th-celebration-pack]",
+   "orders": 2,
+   "revenue": 40.49
   },
   {
    "key": "30th Celebration Mini Tin (2 Packs) [Pokémon Tin | 30th-celebration-mini-tin]",
    "orders": 1,
-   "revenue": 0.0
+   "revenue": 30.6
+  },
+  {
+   "key": "Gem Vol. 2 (CHN) [Pokémon Booster Pack | gem-vol-2-s-chinese-booster-pack-live-ripz]",
+   "orders": 1,
+   "revenue": 28.95
+  },
+  {
+   "key": "30th Celebration (CHN) [Pokémon Booster Pack | 30th-celebration-booster-pack-chn-live-ripz]",
+   "orders": 1,
+   "revenue": 27.45
+  },
+  {
+   "key": "Abyss Eye (JPN) [Pokémon Booster Pack | abyss-eye-jpn-live-ripz]",
+   "orders": 1,
+   "revenue": 26.9
+  },
+  {
+   "key": "Gem Vol. 3 (CHN) [Pokémon Booster Pack | gem-vol-3-booster-pack-chn-live-ripz]",
+   "orders": 1,
+   "revenue": 23.95
+  },
+  {
+   "key": "OP-16 - The Time Of Battle (JPN) [One Piece Booster Pack | op-16-the-time-of-battle-jpn]",
+   "orders": 2,
+   "revenue": 22.95
+  },
+  {
+   "key": "Duck Race $1,000 Sealed Bundle! [Duck Race Entry | duck-race-sealed-bundle]",
+   "orders": 2,
+   "revenue": 19.98
+  },
+  {
+   "key": "OP-13 - Carrying On His Will (JPN) [One Piece Booster Pack | op-13-carrying-on-his-will-japanese-one-piece-booster-pack]",
+   "orders": 1,
+   "revenue": 13.4
+  },
+  {
+   "key": "Shipping Insurance (USA) [Shipping Insurance | shipping-insurance]",
+   "orders": 4,
+   "revenue": 8.75
   }
  ]
 }
