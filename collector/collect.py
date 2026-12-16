@@ -294,6 +294,38 @@ def audit():
             flag("redirected_link", "low", u, f'redirects to {l["final"][:90]}')
     for u, im in r.get("images", {}).items():
         if im["status"] != 200: flag("broken_image", "high", u, f'HTTP {im["status"]}')
+        elif im.get("bytes", 0) > 500_000 and "width=" not in u:
+            flag("image_not_resized", "med", u, f'{im["bytes"] // 1024} KB full-size file on {im.get("pages", 1)} page(s); add &width= so the CDN resizes it')
+    for t, us in r.get("dup_titles", {}).items():
+        flag("duplicate_title", "med", us[0], f'same title on {len(us)} pages: {t[:60]}')
+    for d, us in r.get("dup_descs", {}).items():
+        flag("duplicate_meta_desc", "low", us[0], f'same description on {len(us)} pages')
+    for u, p in ok.items():
+        if not p.get("og_image"): flag("og_image_missing", "med", u, "no og:image (bad social/Discover previews)")
+        if p["kind"] == "articles":
+            if p.get("main_internal_links", 99) < 2:
+                flag("article_few_internal_links", "med", u, f'{p.get("main_internal_links")} links to products/collections/guides in the post body')
+            if not p["title"].rstrip().endswith("| HoloHunterz"):
+                flag("title_brand_suffix", "low", u, f'title does not end with "| HoloHunterz": {p["title"][-40:]}')
+    # URLs Google already shows in search that now return 404 (lost rankings until redirected)
+    gp = Path(__file__).resolve().parent.parent / "data" / "gsc.json"
+    if gp.exists():
+        class NoRedir(urllib.request.HTTPRedirectHandler):
+            def redirect_request(self, *a, **k):
+                return None
+        op = urllib.request.build_opener(NoRedir)
+        for row in json.loads(gp.read_text(encoding="utf-8")).get("pages", []):
+            pu = row.get("page", "")
+            if not pu.startswith(SITE):
+                continue
+            try:
+                op.open(urllib.request.Request(pu, method="HEAD", headers={"User-Agent": "Mozilla/5.0 HH-SEO-audit"}), timeout=20)
+            except urllib.error.HTTPError as e:
+                if e.code == 404:
+                    flag("dead_ranked_url", "high", pu, f'404 but Google showed it {row.get("impressions", 0)} times in 28 days; 301 it to the live page')
+            except Exception:
+                pass
+            time.sleep(1.2)
     kinds = Counter(p["kind"] for p in P.values())
     schema = defaultdict(Counter)
     for p in ok.values():

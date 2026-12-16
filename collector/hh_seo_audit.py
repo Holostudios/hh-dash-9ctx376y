@@ -245,7 +245,11 @@ def main():
                 else:
                     links_ext += 1
                 all_links[full].add(url)
+            main = html.split("<main", 1)[-1].split("</main>", 1)[0]
+            mhrefs = {urldefrag(urljoin(url, h))[0].split("?")[0].rstrip("/") for h in re.findall(r'href="([^"#][^"]*)"', main)}
+            main_int = [h for h in mhrefs if urlparse(h).netloc.endswith(HOST) and re.search(r"/(products|collections|blogs)/", h) and h != url.rstrip("/")]
             rec.update({
+                "main_internal_links": len(main_int),
                 "title": title, "title_len": len(title), "desc": desc, "desc_len": len(desc),
                 "canonical": p.canon, "canonical_ok": bool(p.canon) and p.canon.rstrip("/") == url.rstrip("/"),
                 "robots": p.meta.get("robots", ""), "noindex": "noindex" in p.meta.get("robots", "").lower(),
