@@ -34,5 +34,11 @@
   "note": "Not enough real Chrome visits yet for Google's Core Web Vitals report",
   "checked_utc": "2026-12-16T16:49:33Z",
   "last_ok_utc": "2026-12-16T16:49:33Z"
+ },
+ "seo_audit": {
+  "ok": true,
+  "note": "294 issues",
+  "checked_utc": "2026-12-16T16:57:27Z",
+  "last_ok_utc": "2026-12-16T16:57:27Z"
  }
 }
