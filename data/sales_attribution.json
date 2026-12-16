@@ -1,0 +1,168 @@
+{
+ "updated_utc": "2026-12-16T16:48:25Z",
+ "range_days": 60,
+ "orders_counted": 46,
+ "by_source": [
+  {
+   "key": "https://www.youtube.com/ (-)",
+   "orders": 23,
+   "revenue": 2412.17
+  },
+  {
+   "key": "direct (-)",
+   "orders": 19,
+   "revenue": 1313.83
+  },
+  {
+   "key": "https://shopify.com/ (-)",
+   "orders": 1,
+   "revenue": 176.99
+  },
+  {
+   "key": "direct / unknown (-)",
+   "orders": 2,
+   "revenue": 109.18
+  },
+  {
+   "key": "google (seo)",
+   "orders": 1,
+   "revenue": 64.49
+  }
+ ],
+ "by_utm": [],
+ "by_landing": [
+  {
+   "key": "/",
+   "orders": 33,
+   "revenue": 3056.43
+  },
+  {
+   "key": "/collections/bundles",
+   "orders": 1,
+   "revenue": 431.36
+  },
+  {
+   "key": "/collections/bounty-packz",
+   "orders": 4,
+   "revenue": 194.69
+  },
+  {
+   "key": "/collections/one-piece-japanese",
+   "orders": 2,
+   "revenue": 117.35
+  },
+  {
+   "key": "(unknown)",
+   "orders": 2,
+   "revenue": 109.18
+  },
+  {
+   "key": "/collections/pokemon-packs-live-openings",
+   "orders": 1,
+   "revenue": 66.48
+  },
+  {
+   "key": "/products/30th-celebration-tech-sticker-collection-alolan-exeggutor",
+   "orders": 1,
+   "revenue": 60.7
+  },
+  {
+   "key": "/cart",
+   "orders": 1,
+   "revenue": 40.47
+  },
+  {
+   "key": "/collections/vault-bounty",
+   "orders": 1,
+   "revenue": 0.0
+  }
+ ],
+ "by_channel": [
+  {
+   "key": "Online Store",
+   "orders": 45,
+   "revenue": 4046.51
+  },
+  {
+   "key": "Shop",
+   "orders": 1,
+   "revenue": 30.15
+  }
+ ],
+ "by_sale_type": [
+  {
+   "key": "shipped product",
+   "orders": 46,
+   "revenue": 4076.66
+  }
+ ],
+ "by_day": [
+  {
+   "key": "2026-10-19",
+   "orders": 1,
+   "revenue": 45.24
+  },
+  {
+   "key": "2026-10-22",
+   "orders": 12,
+   "revenue": 1588.54
+  },
+  {
+   "key": "2026-10-23",
+   "orders": 4,
+   "revenue": 211.95
+  },
+  {
+   "key": "2026-10-27",
+   "orders": 16,
+   "revenue": 1164.72
+  },
+  {
+   "key": "2026-10-30",
+   "orders": 1,
+   "revenue": 13.4
+  },
+  {
+   "key": "2026-10-31",
+   "orders": 10,
+   "revenue": 1052.81
+  },
+  {
+   "key": "2026-12-12",
+   "orders": 1,
+   "revenue": 0.0
+  },
+  {
+   "key": "2026-12-15",
+   "orders": 1,
+   "revenue": 0.0
+  }
+ ],
+ "by_first_touch": [
+  {
+   "key": "direct",
+   "orders": 22,
+   "revenue": 2043.52
+  },
+  {
+   "key": "https://www.youtube.com/",
+   "orders": 20,
+   "revenue": 1801.49
+  },
+  {
+   "key": "direct / unknown",
+   "orders": 2,
+   "revenue": 109.18
+  },
+  {
+   "key": "yahoo",
+   "orders": 1,
+   "revenue": 61.52
+  },
+  {
+   "key": "https://shopify.com/",
+   "orders": 1,
+   "revenue": 60.95
+  }
+ ]
+}

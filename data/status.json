@@ -1,0 +1,38 @@
+{
+ "site_health": {
+  "ok": true,
+  "note": "",
+  "checked_utc": "2026-12-16T16:48:11Z",
+  "last_ok_utc": "2026-12-16T16:48:11Z"
+ },
+ "ga4": {
+  "ok": false,
+  "note": "Google sign-in expired (HTTP 400); needs re-consent or service account",
+  "checked_utc": "2026-12-16T16:48:25Z",
+  "last_ok_utc": null
+ },
+ "shopify": {
+  "ok": true,
+  "note": "",
+  "checked_utc": "2026-12-16T16:48:25Z",
+  "last_ok_utc": "2026-12-16T16:48:25Z"
+ },
+ "gsc": {
+  "ok": false,
+  "note": "Google sign-in expired (HTTP 400); needs re-consent or service account",
+  "checked_utc": "2026-12-16T16:48:26Z",
+  "last_ok_utc": null
+ },
+ "bing": {
+  "ok": true,
+  "note": "",
+  "checked_utc": "2026-12-16T16:48:26Z",
+  "last_ok_utc": "2026-12-16T16:48:26Z"
+ },
+ "crux": {
+  "ok": false,
+  "note": "",
+  "checked_utc": "2026-12-16T16:48:28Z",
+  "last_ok_utc": null
+ }
+}
