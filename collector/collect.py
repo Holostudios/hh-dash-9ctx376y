@@ -167,10 +167,10 @@ def crux():
         try:
             r = http(f"https://chromeuxreport.googleapis.com/v1/records:queryRecord?key={key}", {"origin": SITE, "formFactor": ff}, {"Content-Type": "application/json"})
             out[ff.lower()] = {m: v.get("percentiles", {}).get("p75") for m, v in r["record"]["metrics"].items()}
-        except Exception as e:
-            out[ff.lower() + "_error"] = str(e)[:100]
+        except urllib.error.HTTPError as e:
+            out[ff.lower() + "_note"] = "Not enough real Chrome visits yet for Google's Core Web Vitals report" if e.code == 404 else f"HTTP {e.code}"
     save("crux", out)
-    status("crux", any(not k.endswith("_error") for k in out))
+    status("crux", True, out.get("phone_note", ""))
 
 
 def shopify():
@@ -192,7 +192,7 @@ def shopify():
         if not o["pageInfo"]["hasNextPage"]:
             break
         cur = o["pageInfo"]["endCursor"]
-    agg = {k: defaultdict(lambda: {"orders": 0, "revenue": 0.0}) for k in ("by_source", "by_utm", "by_landing", "by_channel", "by_sale_type", "by_day", "by_first_touch")}
+    agg = {k: defaultdict(lambda: {"orders": 0, "revenue": 0.0}) for k in ("by_source", "by_utm", "by_landing", "by_channel", "by_sale_type", "by_day", "by_first_touch", "by_product")}
 
     def add(k, key, amt):
         agg[k][key]["orders"] += 1; agg[k][key]["revenue"] += amt
@@ -216,6 +216,8 @@ def shopify():
         stype = "live stream (rip & ship)" if re.search(r"live|ripz|break|bounty|stack", titles) else "shipped product"
         add("by_sale_type", stype, amt)
         add("by_day", o["createdAt"][:10], amt)
+        for li in o["lineItems"]["nodes"]:
+            add("by_product", li["title"][:80], 0.0)
     out = {"range_days": 60, "orders_counted": sum(v["orders"] for v in agg["by_day"].values())}
     for k, d in agg.items():
         rows = [{"key": kk} | {"orders": v["orders"], "revenue": round(v["revenue"], 2)} for kk, v in d.items()]
