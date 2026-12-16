@@ -1,20 +1,20 @@
 {
- "updated_utc": "2026-12-16T18:14:57Z",
- "audit_generated_utc": "2026-12-16T18:09:11Z",
- "pages": 188,
+ "updated_utc": "2026-12-16T21:51:41Z",
+ "audit_generated_utc": "2026-12-16T21:45:37Z",
+ "pages": 182,
  "pages_by_kind": {
   "products": 119,
   "pages": 9,
-  "collections": 42,
+  "collections": 36,
   "blogs": 5,
   "articles": 13
  },
  "links_checked": 143,
  "images_checked": 4956,
  "totals": {
-  "img_total": 9562,
-  "img_no_alt": 1728,
-  "img_no_dimensions": 580
+  "img_total": 9514,
+  "img_no_alt": 1362,
+  "img_no_dimensions": 574
  },
  "endpoints": {
   "/robots.txt": {
@@ -71,9 +71,9 @@
    "Answer": 1
   },
   "collections": {
-   "BreadcrumbList": 42,
-   "ListItem": 42,
-   "Organization": 42
+   "BreadcrumbList": 36,
+   "ListItem": 36,
+   "Organization": 36
   },
   "blogs": {
    "Organization": 5
@@ -93,20 +93,18 @@
  },
  "issue_counts": {
   "title_short": 7,
-  "img_alt_missing": 188,
+  "img_alt_missing": 182,
   "meta_desc_long": 2,
-  "h1_count": 54,
-  "meta_desc_missing": 14,
+  "h1_count": 48,
+  "meta_desc_missing": 8,
   "meta_desc_short": 2,
   "title_long": 5,
   "redirected_link": 3,
   "link_unverified": 19,
-  "image_not_resized": 33,
+  "image_not_resized": 19,
   "duplicate_title": 1,
   "duplicate_meta_desc": 1,
-  "title_brand_suffix": 5,
-  "article_few_internal_links": 1,
-  "dead_ranked_url": 13
+  "title_brand_suffix": 5
  },
  "issues": [
   {
@@ -1330,24 +1328,6 @@
   {
    "kind": "meta_desc_missing",
    "severity": "high",
-   "url": "https://holohunterz.com/collections/english-booster-boxes",
-   "detail": "no meta description"
-  },
-  {
-   "kind": "h1_count",
-   "severity": "med",
-   "url": "https://holohunterz.com/collections/english-booster-boxes",
-   "detail": "2 H1 tags"
-  },
-  {
-   "kind": "img_alt_missing",
-   "severity": "med",
-   "url": "https://holohunterz.com/collections/english-booster-boxes",
-   "detail": "6 of 8 images have no alt text"
-  },
-  {
-   "kind": "meta_desc_missing",
-   "severity": "high",
    "url": "https://holohunterz.com/collections/english-collections",
    "detail": "no meta description"
   },
@@ -1386,24 +1366,6 @@
    "severity": "med",
    "url": "https://holohunterz.com/collections/japanese-packs",
    "detail": "6 of 41 images have no alt text"
-  },
-  {
-   "kind": "meta_desc_missing",
-   "severity": "high",
-   "url": "https://holohunterz.com/collections/japanese-booster-boxes",
-   "detail": "no meta description"
-  },
-  {
-   "kind": "h1_count",
-   "severity": "med",
-   "url": "https://holohunterz.com/collections/japanese-booster-boxes",
-   "detail": "2 H1 tags"
-  },
-  {
-   "kind": "img_alt_missing",
-   "severity": "med",
-   "url": "https://holohunterz.com/collections/japanese-booster-boxes",
-   "detail": "6 of 8 images have no alt text"
   },
   {
    "kind": "meta_desc_missing",
@@ -1448,42 +1410,6 @@
    "detail": "6 of 23 images have no alt text"
   },
   {
-   "kind": "meta_desc_missing",
-   "severity": "high",
-   "url": "https://holohunterz.com/collections/korean-booster-boxes",
-   "detail": "no meta description"
-  },
-  {
-   "kind": "h1_count",
-   "severity": "med",
-   "url": "https://holohunterz.com/collections/korean-booster-boxes",
-   "detail": "2 H1 tags"
-  },
-  {
-   "kind": "img_alt_missing",
-   "severity": "med",
-   "url": "https://holohunterz.com/collections/korean-booster-boxes",
-   "detail": "6 of 8 images have no alt text"
-  },
-  {
-   "kind": "meta_desc_missing",
-   "severity": "high",
-   "url": "https://holohunterz.com/collections/korean-collections",
-   "detail": "no meta description"
-  },
-  {
-   "kind": "h1_count",
-   "severity": "med",
-   "url": "https://holohunterz.com/collections/korean-collections",
-   "detail": "2 H1 tags"
-  },
-  {
-   "kind": "img_alt_missing",
-   "severity": "med",
-   "url": "https://holohunterz.com/collections/korean-collections",
-   "detail": "6 of 8 images have no alt text"
-  },
-  {
    "kind": "title_short",
    "severity": "med",
    "url": "https://holohunterz.com/collections/chinese-packs",
@@ -1506,42 +1432,6 @@
    "severity": "med",
    "url": "https://holohunterz.com/collections/chinese-packs",
    "detail": "6 of 27 images have no alt text"
-  },
-  {
-   "kind": "meta_desc_missing",
-   "severity": "high",
-   "url": "https://holohunterz.com/collections/chinese-booster-boxes",
-   "detail": "no meta description"
-  },
-  {
-   "kind": "h1_count",
-   "severity": "med",
-   "url": "https://holohunterz.com/collections/chinese-booster-boxes",
-   "detail": "2 H1 tags"
-  },
-  {
-   "kind": "img_alt_missing",
-   "severity": "med",
-   "url": "https://holohunterz.com/collections/chinese-booster-boxes",
-   "detail": "6 of 8 images have no alt text"
-  },
-  {
-   "kind": "meta_desc_missing",
-   "severity": "high",
-   "url": "https://holohunterz.com/collections/chinese-collections",
-   "detail": "no meta description"
-  },
-  {
-   "kind": "h1_count",
-   "severity": "med",
-   "url": "https://holohunterz.com/collections/chinese-collections",
-   "detail": "2 H1 tags"
-  },
-  {
-   "kind": "img_alt_missing",
-   "severity": "med",
-   "url": "https://holohunterz.com/collections/chinese-collections",
-   "detail": "6 of 8 images have no alt text"
   },
   {
    "kind": "meta_desc_missing",
@@ -1601,7 +1491,7 @@
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/one-piece/op-18-the-dominance-of-god-card-list-chase-cards",
-   "detail": "111 of 185 images have no alt text"
+   "detail": "6 of 185 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
@@ -1631,13 +1521,13 @@
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/pokemon/aura-seeker-set-guide",
-   "detail": "108 of 173 images have no alt text"
+   "detail": "6 of 173 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/pokemon/delta-reign-set-guide-v-next",
-   "detail": "129 of 276 images have no alt text"
+   "detail": "6 of 276 images have no alt text"
   },
   {
    "kind": "h1_count",
@@ -1988,90 +1878,6 @@
    "detail": "555 KB full-size file on 5 page(s); add &width= so the CDN resizes it"
   },
   {
-   "kind": "image_not_resized",
-   "severity": "med",
-   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-wr32-op18-en-box-w2.webp?v=1796385283",
-   "detail": "1507 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
-  },
-  {
-   "kind": "image_not_resized",
-   "severity": "med",
-   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-wr32-op18-en-pack-w2.webp?v=1796385283",
-   "detail": "1471 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
-  },
-  {
-   "kind": "image_not_resized",
-   "severity": "med",
-   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-m7-jp-box-clean-w2.webp?v=1796385151",
-   "detail": "1341 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
-  },
-  {
-   "kind": "image_not_resized",
-   "severity": "med",
-   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-m7-jp-pack-w2.webp?v=1796385151",
-   "detail": "957 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
-  },
-  {
-   "kind": "image_not_resized",
-   "severity": "med",
-   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-dr-r5-promo-mep117.webp?v=1796037879",
-   "detail": "1394 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
-  },
-  {
-   "kind": "image_not_resized",
-   "severity": "med",
-   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-dr-r5-products-display_box.webp?v=1796037879",
-   "detail": "528 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
-  },
-  {
-   "kind": "image_not_resized",
-   "severity": "med",
-   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-dr-r5-products-etb.webp?v=1796037879",
-   "detail": "710 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
-  },
-  {
-   "kind": "image_not_resized",
-   "severity": "med",
-   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-dr-r5-products-pc_etb.webp?v=1796037879",
-   "detail": "731 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
-  },
-  {
-   "kind": "image_not_resized",
-   "severity": "med",
-   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-dr-r5-products-bundle.webp?v=1796037879",
-   "detail": "579 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
-  },
-  {
-   "kind": "image_not_resized",
-   "severity": "med",
-   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-dr-r5-products-build_battle.webp?v=1796037879",
-   "detail": "582 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
-  },
-  {
-   "kind": "image_not_resized",
-   "severity": "med",
-   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-dr-r5-products-three_pack.webp?v=1796037879",
-   "detail": "764 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
-  },
-  {
-   "kind": "image_not_resized",
-   "severity": "med",
-   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-dr-se-pack.webp?v=1796037879",
-   "detail": "694 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
-  },
-  {
-   "kind": "image_not_resized",
-   "severity": "med",
-   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-dr-se-x10.webp?v=1796037879",
-   "detail": "778 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
-  },
-  {
-   "kind": "image_not_resized",
-   "severity": "med",
-   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-dr-se-box.webp?v=1796092530",
-   "detail": "1064 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
-  },
-  {
    "kind": "duplicate_title",
    "severity": "med",
    "url": "https://holohunterz.com/",
@@ -2112,91 +1918,7 @@
    "severity": "low",
    "url": "https://holohunterz.com/blogs/news/one-piece-st-37-st-38-starter-decks-release",
    "detail": "title does not end with \"| HoloHunterz\":  Decks: Release and Cards\n – HoloHunterz"
-  },
-  {
-   "kind": "article_few_internal_links",
-   "severity": "med",
-   "url": "https://holohunterz.com/blogs/news/top-10-most-valuable-pokemon-cards-of-2026-revealed",
-   "detail": "1 links to products/collections/guides in the post body"
-  },
-  {
-   "kind": "dead_ranked_url",
-   "severity": "high",
-   "url": "https://holohunterz.com/blogs/pokemon/delta-reign-set-guide",
-   "detail": "404 but Google showed it 434 times in 28 days; 301 it to the live page"
-  },
-  {
-   "kind": "dead_ranked_url",
-   "severity": "high",
-   "url": "https://holohunterz.com/blogs/one-piece/op-18-the-dominance-of-god-set-guide",
-   "detail": "404 but Google showed it 4 times in 28 days; 301 it to the live page"
-  },
-  {
-   "kind": "dead_ranked_url",
-   "severity": "high",
-   "url": "https://holohunterz.com/products/ascended-heroes-mega-pyroar-ex-box",
-   "detail": "404 but Google showed it 13 times in 28 days; 301 it to the live page"
-  },
-  {
-   "kind": "dead_ranked_url",
-   "severity": "high",
-   "url": "https://holohunterz.com/products/lumiose-city-mini-tin-display-10-tins",
-   "detail": "404 but Google showed it 16 times in 28 days; 301 it to the live page"
-  },
-  {
-   "kind": "dead_ranked_url",
-   "severity": "high",
-   "url": "https://holohunterz.com/products/paldea-evolved-etb",
-   "detail": "404 but Google showed it 2 times in 28 days; 301 it to the live page"
-  },
-  {
-   "kind": "dead_ranked_url",
-   "severity": "high",
-   "url": "https://holohunterz.com/products/paldea-friends-mini-tin-5-pack",
-   "detail": "404 but Google showed it 36 times in 28 days; 301 it to the live page"
-  },
-  {
-   "kind": "dead_ranked_url",
-   "severity": "high",
-   "url": "https://holohunterz.com/products/pikachu-vmax-premium-collection",
-   "detail": "404 but Google showed it 3 times in 28 days; 301 it to the live page"
-  },
-  {
-   "kind": "dead_ranked_url",
-   "severity": "high",
-   "url": "https://holohunterz.com/products/prismatic-evolutions-accessory-pouch-special-collection",
-   "detail": "404 but Google showed it 24 times in 28 days; 301 it to the live page"
-  },
-  {
-   "kind": "dead_ranked_url",
-   "severity": "high",
-   "url": "https://holohunterz.com/products/psa-10-eevee-snorlax-gx-066-tag-bolt-jpn",
-   "detail": "404 but Google showed it 36 times in 28 days; 301 it to the live page"
-  },
-  {
-   "kind": "dead_ranked_url",
-   "severity": "high",
-   "url": "https://holohunterz.com/products/psa-10-leafeon-vstar-210-vstar-universe-jpn",
-   "detail": "404 but Google showed it 9 times in 28 days; 301 it to the live page"
-  },
-  {
-   "kind": "dead_ranked_url",
-   "severity": "high",
-   "url": "https://holohunterz.com/products/psa-10-moltres-zapdos-articuno-gx-035-sky-legend-jpn",
-   "detail": "404 but Google showed it 22 times in 28 days; 301 it to the live page"
-  },
-  {
-   "kind": "dead_ranked_url",
-   "severity": "high",
-   "url": "https://holohunterz.com/products/psa-10-pikachu-v-union-025-25th-anniversary-collection-jpn",
-   "detail": "404 but Google showed it 101 times in 28 days; 301 it to the live page"
-  },
-  {
-   "kind": "dead_ranked_url",
-   "severity": "high",
-   "url": "https://holohunterz.com/products/psa-10-venusaur-15-celebrations-classic-collection",
-   "detail": "404 but Google showed it 31 times in 28 days; 301 it to the live page"
   }
  ],
- "score": 58.0
+ "score": 70.0
 }
