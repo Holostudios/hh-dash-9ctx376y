@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-16T16:49:33Z",
+ "updated_utc": "2026-12-16T16:50:34Z",
  "range_days": 60,
  "orders_counted": 46,
  "by_source": [
@@ -91,9 +91,14 @@
  ],
  "by_sale_type": [
   {
-   "key": "shipped product",
-   "orders": 46,
-   "revenue": 4076.66
+   "key": "sealed / other",
+   "orders": 31,
+   "revenue": 2594.32
+  },
+  {
+   "key": "live rip / break",
+   "orders": 15,
+   "revenue": 1482.34
   }
  ],
  "by_day": [
@@ -167,112 +172,112 @@
  ],
  "by_product": [
   {
-   "key": "30th Celebration",
+   "key": "30th Celebration [Pokémon Booster Pack | 30th-celebration-pack]",
    "orders": 2,
    "revenue": 0.0
   },
   {
-   "key": "Abyss Eye (JPN)",
+   "key": "Abyss Eye (JPN) [Pokémon Booster Pack | abyss-eye-jpn-live-ripz]",
    "orders": 1,
    "revenue": 0.0
   },
   {
-   "key": "30th Celebration Pack",
+   "key": "30th Celebration Pack [Pokémon Booster Pack | 30th-celebration-pack]",
    "orders": 25,
    "revenue": 0.0
   },
   {
-   "key": "Ascended Heroes",
+   "key": "Ascended Heroes [Pokémon Booster Pack | ascended-heroes-live-ripz]",
    "orders": 6,
    "revenue": 0.0
   },
   {
-   "key": "Holo Hit Box",
+   "key": "Holo Hit Box [Hit Box Entry | holo-hit-box]",
    "orders": 4,
    "revenue": 0.0
   },
   {
-   "key": "Duck Race $1,000 Sealed Bundle!",
+   "key": "Duck Race $1,000 Sealed Bundle! [Duck Race Entry | duck-race-sealed-bundle]",
    "orders": 2,
    "revenue": 0.0
   },
   {
-   "key": "OP-13 - Carrying On His Will (JPN)",
+   "key": "OP-13 - Carrying On His Will (JPN) [One Piece Booster Pack | op-13-carrying-on-his-will-japanese-one-piece-booster-pack]",
    "orders": 1,
    "revenue": 0.0
   },
   {
-   "key": "Shipping Insurance (USA)",
+   "key": "Shipping Insurance (USA) [Shipping Insurance | shipping-insurance]",
    "orders": 4,
    "revenue": 0.0
   },
   {
-   "key": "EB-04 - Egghead Crisis (JPN)",
+   "key": "EB-04 - Egghead Crisis (JPN) [One Piece Booster Pack | eb-04-egghead-crisis-jpn-live-ripz]",
    "orders": 4,
    "revenue": 0.0
   },
   {
-   "key": "OP-16 - The Time Of Battle (JPN)",
+   "key": "OP-16 - The Time Of Battle (JPN) [One Piece Booster Pack | op-16-the-time-of-battle-jpn]",
    "orders": 2,
    "revenue": 0.0
   },
   {
-   "key": "30th Celebration Tech Sticker Collection",
+   "key": "30th Celebration Tech Sticker Collection [Pokémon Collection Box | 30th-celebration-tech-sticker-collection-alolan-exeggutor]",
    "orders": 5,
    "revenue": 0.0
   },
   {
-   "key": "Gem Vol. 3 (CHN)",
+   "key": "Gem Vol. 3 (CHN) [Pokémon Booster Pack | gem-vol-3-booster-pack-chn-live-ripz]",
    "orders": 1,
    "revenue": 0.0
   },
   {
-   "key": "Gem Vol. 2 (CHN)",
+   "key": "Gem Vol. 2 (CHN) [Pokémon Booster Pack | gem-vol-2-s-chinese-booster-pack-live-ripz]",
    "orders": 1,
    "revenue": 0.0
   },
   {
-   "key": "BASE SHOP Limited Card Collection Vol. 1 (JPN)",
+   "key": "BASE SHOP Limited Card Collection Vol. 1 (JPN) [One Piece Card Collection | base-shop-limited-card-collection-vol-1]",
    "orders": 1,
    "revenue": 0.0
   },
   {
-   "key": "30th Celebration Premium Deck Set - Espeon & Umbreon (JPN)",
+   "key": "30th Celebration Premium Deck Set - Espeon & Umbreon (JPN) [Pokémon Deck Set | 30th-celebration-premium-deck-set-espeon-umbreon-jpn]",
    "orders": 1,
    "revenue": 0.0
   },
   {
-   "key": "Gem Vol. 4 (CHN)",
+   "key": "Gem Vol. 4 (CHN) [Pokémon Booster Pack | gem-vol-4-booster-pack-chn-live-ripz]",
    "orders": 1,
    "revenue": 0.0
   },
   {
-   "key": "30th Celebration (CHN)",
+   "key": "30th Celebration (CHN) [Pokémon Booster Pack | 30th-celebration-booster-pack-chn-live-ripz]",
    "orders": 1,
    "revenue": 0.0
   },
   {
-   "key": "Ascended Heroes Tin (4 Packs)",
+   "key": "Ascended Heroes Tin (4 Packs) [Pokémon Tin | ascended-heroes-tin]",
    "orders": 2,
    "revenue": 0.0
   },
   {
-   "key": "OP-14 - The Azure Sea's Seven (JPN)",
+   "key": "OP-14 - The Azure Sea's Seven (JPN) [One Piece Booster Pack | op-14-the-azure-seas-seven-booster-pack-jpn-live-ripz]",
    "orders": 1,
    "revenue": 0.0
   },
   {
-   "key": "Terastal Gathering (CHN)",
+   "key": "Terastal Gathering (CHN) [Pokémon Booster Pack | terastal-gathering-chn]",
    "orders": 2,
    "revenue": 0.0
   },
   {
-   "key": "Pitch Black Sleeved",
+   "key": "Pitch Black Sleeved [Pokémon Booster Pack | pitch-black-sleeved]",
    "orders": 2,
    "revenue": 0.0
   },
   {
-   "key": "30th Celebration Mini Tin (2 Packs)",
+   "key": "30th Celebration Mini Tin (2 Packs) [Pokémon Tin | 30th-celebration-mini-tin]",
    "orders": 1,
    "revenue": 0.0
   }
