@@ -1,0 +1,52 @@
+name: dashboard-data
+# Runs on GitHub's servers (free for public repos) so the dashboard keeps
+# updating when every PC is off. Writes aggregate data only to data/.
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # fast: site health, GA4, Shopify attribution
+    - cron: "17 */6 * * *"   # slow: full SEO audit, Search Console, Bing, CrUX
+  workflow_dispatch:
+    inputs:
+      jobs: {description: "jobs to run (space separated)", default: "health ga4 shopify gsc bing crux audit"}
+permissions: {contents: write}
+concurrency: {group: dashboard-data, cancel-in-progress: false}
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GOOGLE_SEO_CLIENT_ID: ${{ secrets.GOOGLE_SEO_CLIENT_ID }}
+      GOOGLE_SEO_CLIENT_SECRET: ${{ secrets.GOOGLE_SEO_CLIENT_SECRET }}
+      GOOGLE_SEO_REFRESH_TOKEN: ${{ secrets.GOOGLE_SEO_REFRESH_TOKEN }}
+      GOOGLE_SA_JSON: ${{ secrets.GOOGLE_SA_JSON }}
+      BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
+      CRUX_API_KEY: ${{ secrets.CRUX_API_KEY }}
+      GOOGLE_CLOUD_API_KEY: ${{ secrets.GOOGLE_CLOUD_API_KEY }}
+      SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+      SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "collector\ndata\n.github", fetch-depth: 1}
+      - name: pick jobs
+        id: pick
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then J="${{ inputs.jobs }}";
+          elif [ "${{ github.event.schedule }}" = "17 */6 * * *" ]; then J="gsc bing crux audit";
+          else J="health ga4 shopify"; fi
+          echo "jobs=$J" >> "$GITHUB_OUTPUT"
+      - name: collect
+        run: |
+          for j in ${{ steps.pick.outputs.jobs }}; do
+            if [ "$j" = audit ]; then
+              python collector/hh_seo_audit.py "$RUNNER_TEMP/audit" > "$RUNNER_TEMP/audit.log" 2>&1 && python collector/collect.py audit "$RUNNER_TEMP/audit/audit.json" || echo "audit failed"; tail -2 "$RUNNER_TEMP/audit.log" || true
+            else
+              python collector/collect.py "$j" || true
+            fi
+          done
+      - name: save
+        run: |
+          git config user.name "hh-dashboard-bot"; git config user.email "noreply@holohunterz.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -qm "Dashboard data $(TZ=America/Los_Angeles date '+%b %-d %-I:%M %p PT') [${{ steps.pick.outputs.jobs }}]"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i*7)); done; exit 1
