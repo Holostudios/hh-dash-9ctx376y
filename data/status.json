@@ -6,10 +6,10 @@
   "last_ok_utc": "2026-12-16T16:48:11Z"
  },
  "ga4": {
-  "ok": false,
-  "note": "Google sign-in expired (HTTP 400); needs re-consent or service account",
-  "checked_utc": "2026-12-16T17:16:55Z",
-  "last_ok_utc": null
+  "ok": true,
+  "note": "",
+  "checked_utc": "2026-12-16T17:19:31Z",
+  "last_ok_utc": "2026-12-16T17:19:31Z"
  },
  "shopify": {
   "ok": true,
@@ -18,10 +18,10 @@
   "last_ok_utc": "2026-12-16T16:50:34Z"
  },
  "gsc": {
-  "ok": false,
-  "note": "Google sign-in expired (HTTP 400); needs re-consent or service account",
-  "checked_utc": "2026-12-16T17:16:55Z",
-  "last_ok_utc": null
+  "ok": true,
+  "note": "",
+  "checked_utc": "2026-12-16T17:19:39Z",
+  "last_ok_utc": "2026-12-16T17:19:39Z"
  },
  "bing": {
   "ok": true,
