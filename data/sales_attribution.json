@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-16T16:48:25Z",
+ "updated_utc": "2026-12-16T16:49:33Z",
  "range_days": 60,
  "orders_counted": 46,
  "by_source": [
@@ -163,6 +163,118 @@
    "key": "https://shopify.com/",
    "orders": 1,
    "revenue": 60.95
+  }
+ ],
+ "by_product": [
+  {
+   "key": "30th Celebration",
+   "orders": 2,
+   "revenue": 0.0
+  },
+  {
+   "key": "Abyss Eye (JPN)",
+   "orders": 1,
+   "revenue": 0.0
+  },
+  {
+   "key": "30th Celebration Pack",
+   "orders": 25,
+   "revenue": 0.0
+  },
+  {
+   "key": "Ascended Heroes",
+   "orders": 6,
+   "revenue": 0.0
+  },
+  {
+   "key": "Holo Hit Box",
+   "orders": 4,
+   "revenue": 0.0
+  },
+  {
+   "key": "Duck Race $1,000 Sealed Bundle!",
+   "orders": 2,
+   "revenue": 0.0
+  },
+  {
+   "key": "OP-13 - Carrying On His Will (JPN)",
+   "orders": 1,
+   "revenue": 0.0
+  },
+  {
+   "key": "Shipping Insurance (USA)",
+   "orders": 4,
+   "revenue": 0.0
+  },
+  {
+   "key": "EB-04 - Egghead Crisis (JPN)",
+   "orders": 4,
+   "revenue": 0.0
+  },
+  {
+   "key": "OP-16 - The Time Of Battle (JPN)",
+   "orders": 2,
+   "revenue": 0.0
+  },
+  {
+   "key": "30th Celebration Tech Sticker Collection",
+   "orders": 5,
+   "revenue": 0.0
+  },
+  {
+   "key": "Gem Vol. 3 (CHN)",
+   "orders": 1,
+   "revenue": 0.0
+  },
+  {
+   "key": "Gem Vol. 2 (CHN)",
+   "orders": 1,
+   "revenue": 0.0
+  },
+  {
+   "key": "BASE SHOP Limited Card Collection Vol. 1 (JPN)",
+   "orders": 1,
+   "revenue": 0.0
+  },
+  {
+   "key": "30th Celebration Premium Deck Set - Espeon & Umbreon (JPN)",
+   "orders": 1,
+   "revenue": 0.0
+  },
+  {
+   "key": "Gem Vol. 4 (CHN)",
+   "orders": 1,
+   "revenue": 0.0
+  },
+  {
+   "key": "30th Celebration (CHN)",
+   "orders": 1,
+   "revenue": 0.0
+  },
+  {
+   "key": "Ascended Heroes Tin (4 Packs)",
+   "orders": 2,
+   "revenue": 0.0
+  },
+  {
+   "key": "OP-14 - The Azure Sea's Seven (JPN)",
+   "orders": 1,
+   "revenue": 0.0
+  },
+  {
+   "key": "Terastal Gathering (CHN)",
+   "orders": 2,
+   "revenue": 0.0
+  },
+  {
+   "key": "Pitch Black Sleeved",
+   "orders": 2,
+   "revenue": 0.0
+  },
+  {
+   "key": "30th Celebration Mini Tin (2 Packs)",
+   "orders": 1,
+   "revenue": 0.0
   }
  ]
 }
