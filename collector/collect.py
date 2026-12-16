@@ -184,7 +184,7 @@ def shopify():
       nodes{createdAt sourceName test cancelledAt totalPriceSet{shopMoney{amount}} channelInformation{channelDefinition{handle channelName}}
       customerJourneySummary{daysToConversion momentsCount{count} firstVisit{source sourceType referrerUrl landingPage utmParameters{source medium campaign}}
         lastVisit{source sourceType referrerUrl landingPage utmParameters{source medium campaign}}}
-      lineItems(first:10){nodes{title quantity product{handle productType}}}}}}"""
+      lineItems(first:10){nodes{title quantity discountedTotalSet{shopMoney{amount}} product{handle productType}}}}}}"""
     orders, cur = [], None
     for _ in range(20):
         r = http(f"https://{SHOP}/admin/api/2025-10/graphql.json", {"query": q, "variables": {"c": cur, "q": f"created_at:>={since}"}}, H)
@@ -221,8 +221,8 @@ def shopify():
         add("by_day", o["createdAt"][:10], amt)
         for li in o["lineItems"]["nodes"]:
             pr = li.get("product") or {}
-            add("by_product", f'{li["title"][:60]} [{pr.get("productType") or "-"} | {pr.get("handle") or "-"}]', 0.0)
-    out = {"range_days": 60, "orders_counted": sum(v["orders"] for v in agg["by_day"].values())}
+            add("by_product", f'{li["title"][:60]} [{pr.get("productType") or "-"} | {pr.get("handle") or "-"}]', float(((li.get("discountedTotalSet") or {}).get("shopMoney") or {}).get("amount") or 0))
+    out = {"range_days": 60, "range_start": since, "orders_counted": sum(v["orders"] for v in agg["by_day"].values())}
     for k, d in agg.items():
         rows = [{"key": kk} | {"orders": v["orders"], "revenue": round(v["revenue"], 2)} for kk, v in d.items()]
         out[k] = sorted(rows, key=lambda r: r["key"]) if k == "by_day" else sorted(rows, key=lambda r: -r["revenue"])[:40]
