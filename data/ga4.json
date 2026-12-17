@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-16T23:47:55Z",
+ "updated_utc": "2026-12-17T00:32:41Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 1860.0,
-   "engagedSessions": 1757.0,
+   "sessions": 1984.0,
+   "engagedSessions": 1880.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -17,7 +17,7 @@
   },
   {
    "sessionDefaultChannelGroup": "Organic Search",
-   "sessions": 47.0,
+   "sessions": 48.0,
    "engagedSessions": 45.0,
    "ecommercePurchases": 1.0,
    "purchaseRevenue": 0.0
@@ -68,8 +68,8 @@
  "source_medium": [
   {
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 1860.0,
-   "engagedSessions": 1757.0,
+   "sessions": 1984.0,
+   "engagedSessions": 1880.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -82,7 +82,7 @@
   },
   {
    "sessionSourceMedium": "google / organic",
-   "sessions": 43.0,
+   "sessions": 44.0,
    "engagedSessions": 42.0,
    "ecommercePurchases": 1.0,
    "purchaseRevenue": 0.0
@@ -176,7 +176,7 @@
   {
    "sessionCampaignName": "(direct)",
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 1860.0,
+   "sessions": 1984.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -190,7 +190,7 @@
   {
    "sessionCampaignName": "(organic)",
    "sessionSourceMedium": "google / organic",
-   "sessions": 42.0,
+   "sessions": 43.0,
    "ecommercePurchases": 1.0,
    "purchaseRevenue": 0.0
   },
@@ -289,8 +289,8 @@
  "landing_pages": [
   {
    "landingPagePlusQueryString": "/",
-   "sessions": 235.0,
-   "engagedSessions": 231.0,
+   "sessions": 263.0,
+   "engagedSessions": 259.0,
    "ecommercePurchases": 2.0
   },
   {
@@ -408,6 +408,18 @@
    "ecommercePurchases": 0.0
   },
   {
+   "landingPagePlusQueryString": "/pages/contact",
+   "sessions": 29.0,
+   "engagedSessions": 29.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/pages/all-vaults",
+   "sessions": 25.0,
+   "engagedSessions": 25.0,
+   "ecommercePurchases": 0.0
+  },
+  {
    "landingPagePlusQueryString": "/pages/pokemon",
    "sessions": 25.0,
    "engagedSessions": 22.0,
@@ -426,6 +438,12 @@
    "ecommercePurchases": 0.0
   },
   {
+   "landingPagePlusQueryString": "/pages/one-piece-1",
+   "sessions": 21.0,
+   "engagedSessions": 18.0,
+   "ecommercePurchases": 0.0
+  },
+  {
    "landingPagePlusQueryString": "/blogs/news/how-to-play-disney-lorcana",
    "sessions": 19.0,
    "engagedSessions": 15.0,
@@ -438,9 +456,9 @@
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/pages/one-piece-1",
+   "landingPagePlusQueryString": "/pages/lorcana",
    "sessions": 18.0,
-   "engagedSessions": 15.0,
+   "engagedSessions": 17.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -450,19 +468,25 @@
    "ecommercePurchases": 0.0
   },
   {
+   "landingPagePlusQueryString": "/pages/faq",
+   "sessions": 16.0,
+   "engagedSessions": 16.0,
+   "ecommercePurchases": 0.0
+  },
+  {
    "landingPagePlusQueryString": "(not set)",
    "sessions": 15.0,
    "engagedSessions": 1.0,
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/blogs/pokemon/aura-seeker-set-guide",
-   "sessions": 14.0,
-   "engagedSessions": 13.0,
+   "landingPagePlusQueryString": "/pages/data-sharing-opt-out",
+   "sessions": 15.0,
+   "engagedSessions": 15.0,
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/pages/lorcana",
+   "landingPagePlusQueryString": "/blogs/pokemon/aura-seeker-set-guide",
    "sessions": 14.0,
    "engagedSessions": 13.0,
    "ecommercePurchases": 0.0
@@ -622,30 +646,6 @@
    "sessions": 4.0,
    "engagedSessions": 4.0,
    "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/products/base-shop-limited-card-collection-vol-1",
-   "sessions": 4.0,
-   "engagedSessions": 4.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/products/lumiose-city-mini-tin-display-10-tins",
-   "sessions": 4.0,
-   "engagedSessions": 4.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/products/phantasmal-flames-sleeved-10-packs",
-   "sessions": 4.0,
-   "engagedSessions": 4.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/products/psa-10-venusaur-15-celebrations-classic-collection",
-   "sessions": 4.0,
-   "engagedSessions": 4.0,
-   "ecommercePurchases": 0.0
   }
  ],
  "daily": [
@@ -756,8 +756,8 @@
   },
   {
    "date": "20261216",
-   "sessions": 1105.0,
-   "totalUsers": 1094.0,
+   "sessions": 1229.0,
+   "totalUsers": 1215.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   }
@@ -765,19 +765,19 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 8759.0
+   "eventCount": 9005.0
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2415.0
+   "eventCount": 2420.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 2001.0
+   "eventCount": 2124.0
   },
   {
    "eventName": "first_visit",
-   "eventCount": 1836.0
+   "eventCount": 1957.0
   },
   {
    "eventName": "view_item",
@@ -789,7 +789,7 @@
   },
   {
    "eventName": "scroll",
-   "eventCount": 612.0
+   "eventCount": 616.0
   },
   {
    "eventName": "view_cart",
@@ -840,9 +840,9 @@
    "eventCount": 4.0
   }
  ],
- "realtime_active_users": 167,
+ "realtime_active_users": 195,
  "tracking_health": {
-  "page_view": 8759.0,
+  "page_view": 9005.0,
   "view_item": 1007.0,
   "add_to_cart": 74.0,
   "begin_checkout": 16.0,
