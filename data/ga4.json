@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-17T05:47:42Z",
+ "updated_utc": "2026-12-17T06:32:46Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 3758.0,
-   "engagedSessions": 3618.0,
+   "sessions": 4115.0,
+   "engagedSessions": 3996.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -68,8 +68,8 @@
  "source_medium": [
   {
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 3758.0,
-   "engagedSessions": 3618.0,
+   "sessions": 4115.0,
+   "engagedSessions": 3996.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -183,7 +183,7 @@
   {
    "sessionCampaignName": "(direct)",
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 3758.0,
+   "sessions": 4115.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -303,8 +303,8 @@
  "landing_pages": [
   {
    "landingPagePlusQueryString": "/",
-   "sessions": 475.0,
-   "engagedSessions": 467.0,
+   "sessions": 476.0,
+   "engagedSessions": 468.0,
    "ecommercePurchases": 2.0
   },
   {
@@ -320,9 +320,33 @@
    "ecommercePurchases": 0.0
   },
   {
+   "landingPagePlusQueryString": "/pages/reviews",
+   "sessions": 140.0,
+   "engagedSessions": 140.0,
+   "ecommercePurchases": 0.0
+  },
+  {
    "landingPagePlusQueryString": "/collections/all",
    "sessions": 139.0,
    "engagedSessions": 139.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/policies/privacy-policy",
+   "sessions": 139.0,
+   "engagedSessions": 139.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/pages/flash-deals",
+   "sessions": 138.0,
+   "engagedSessions": 138.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/pages/queue",
+   "sessions": 138.0,
+   "engagedSessions": 138.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -332,9 +356,21 @@
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/pages/flash-deals",
-   "sessions": 135.0,
-   "engagedSessions": 135.0,
+   "landingPagePlusQueryString": "/pages/pokemon",
+   "sessions": 117.0,
+   "engagedSessions": 114.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/pages/one-piece-1",
+   "sessions": 110.0,
+   "engagedSessions": 107.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/pages/this-page-does-not-exist-hh404",
+   "sessions": 108.0,
+   "engagedSessions": 107.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -344,15 +380,15 @@
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/products/battle-partners-booster-pack-live-ripz",
-   "sessions": 105.0,
+   "landingPagePlusQueryString": "/pages/lorcana",
+   "sessions": 106.0,
    "engagedSessions": 105.0,
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/pages/lorcana",
-   "sessions": 100.0,
-   "engagedSessions": 99.0,
+   "landingPagePlusQueryString": "/products/battle-partners-booster-pack-live-ripz",
+   "sessions": 105.0,
+   "engagedSessions": 105.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -362,33 +398,33 @@
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/pages/reviews",
-   "sessions": 95.0,
-   "engagedSessions": 95.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/policies/privacy-policy",
-   "sessions": 94.0,
-   "engagedSessions": 94.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/pages/queue",
+   "landingPagePlusQueryString": "/pages/faq",
    "sessions": 93.0,
    "engagedSessions": 93.0,
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/pages/faq",
+   "landingPagePlusQueryString": "/policies/refund-policy",
    "sessions": 92.0,
    "engagedSessions": 92.0,
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/pages/this-page-does-not-exist-hh404",
+   "landingPagePlusQueryString": "/policies/terms-of-service",
    "sessions": 92.0,
    "engagedSessions": 92.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/policies/contact-information",
+   "sessions": 91.0,
+   "engagedSessions": 91.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/policies/shipping-policy",
+   "sessions": 91.0,
+   "engagedSessions": 91.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -404,21 +440,9 @@
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/pages/pokemon",
-   "sessions": 74.0,
-   "engagedSessions": 71.0,
-   "ecommercePurchases": 0.0
-  },
-  {
    "landingPagePlusQueryString": "/products/pitch-black-vault",
    "sessions": 74.0,
    "engagedSessions": 74.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/pages/one-piece-1",
-   "sessions": 73.0,
-   "engagedSessions": 70.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -488,33 +512,9 @@
    "ecommercePurchases": 1.0
   },
   {
-   "landingPagePlusQueryString": "/policies/terms-of-service",
-   "sessions": 47.0,
-   "engagedSessions": 47.0,
-   "ecommercePurchases": 0.0
-  },
-  {
    "landingPagePlusQueryString": "/pages/contact",
    "sessions": 46.0,
    "engagedSessions": 46.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/policies/refund-policy",
-   "sessions": 46.0,
-   "engagedSessions": 46.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/policies/shipping-policy",
-   "sessions": 46.0,
-   "engagedSessions": 46.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/policies/contact-information",
-   "sessions": 45.0,
-   "engagedSessions": 45.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -531,8 +531,8 @@
   },
   {
    "landingPagePlusQueryString": "/products/duck-race-sealed-bundle",
-   "sessions": 24.0,
-   "engagedSessions": 15.0,
+   "sessions": 31.0,
+   "engagedSessions": 22.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -770,8 +770,8 @@
   },
   {
    "date": "20261216",
-   "sessions": 3002.0,
-   "totalUsers": 2933.0,
+   "sessions": 3329.0,
+   "totalUsers": 3364.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   }
@@ -779,15 +779,15 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 12564.0
+   "eventCount": 13425.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 3851.0
+   "eventCount": 4282.0
   },
   {
    "eventName": "first_visit",
-   "eventCount": 3673.0
+   "eventCount": 4104.0
   },
   {
    "eventName": "user_engagement",
@@ -795,7 +795,7 @@
   },
   {
    "eventName": "view_item",
-   "eventCount": 1213.0
+   "eventCount": 1220.0
   },
   {
    "eventName": "view_item_list",
@@ -803,7 +803,7 @@
   },
   {
    "eventName": "scroll",
-   "eventCount": 760.0
+   "eventCount": 761.0
   },
   {
    "eventName": "view_cart",
@@ -854,10 +854,10 @@
    "eventCount": 4.0
   }
  ],
- "realtime_active_users": 6,
+ "realtime_active_users": 0,
  "tracking_health": {
-  "page_view": 12564.0,
-  "view_item": 1213.0,
+  "page_view": 13425.0,
+  "view_item": 1220.0,
   "add_to_cart": 93.0,
   "begin_checkout": 16.0,
   "purchase": 4.0
