@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-17T13:32:50Z",
+ "updated_utc": "2026-12-17T14:17:44Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 4187.0,
-   "engagedSessions": 4063.0,
+   "sessions": 4190.0,
+   "engagedSessions": 4067.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -68,8 +68,8 @@
  "source_medium": [
   {
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4187.0,
-   "engagedSessions": 4063.0,
+   "sessions": 4190.0,
+   "engagedSessions": 4067.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -197,7 +197,7 @@
   {
    "sessionCampaignName": "(direct)",
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4187.0,
+   "sessions": 4190.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -331,8 +331,8 @@
  "landing_pages": [
   {
    "landingPagePlusQueryString": "/",
-   "sessions": 485.0,
-   "engagedSessions": 476.0,
+   "sessions": 486.0,
+   "engagedSessions": 477.0,
    "ecommercePurchases": 2.0
   },
   {
@@ -546,15 +546,15 @@
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/products/eevee-heroes-booster-pack-kor-live-ripz",
+   "landingPagePlusQueryString": "/blogs/pokemon/delta-reign-set-guide-v-next",
    "sessions": 36.0,
-   "engagedSessions": 36.0,
+   "engagedSessions": 26.0,
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/blogs/pokemon/delta-reign-set-guide-v-next",
-   "sessions": 35.0,
-   "engagedSessions": 25.0,
+   "landingPagePlusQueryString": "/products/eevee-heroes-booster-pack-kor-live-ripz",
+   "sessions": 36.0,
+   "engagedSessions": 36.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -577,8 +577,8 @@
   },
   {
    "landingPagePlusQueryString": "/?hr_test=1",
-   "sessions": 19.0,
-   "engagedSessions": 19.0,
+   "sessions": 20.0,
+   "engagedSessions": 20.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -805,8 +805,8 @@
   },
   {
    "date": "20261217",
-   "sessions": 7.0,
-   "totalUsers": 6.0,
+   "sessions": 10.0,
+   "totalUsers": 9.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   }
@@ -814,19 +814,19 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 13654.0
+   "eventCount": 13674.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4353.0
+   "eventCount": 4356.0
   },
   {
    "eventName": "first_visit",
-   "eventCount": 4165.0
+   "eventCount": 4167.0
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2527.0
+   "eventCount": 2535.0
   },
   {
    "eventName": "view_item",
@@ -834,7 +834,7 @@
   },
   {
    "eventName": "view_item_list",
-   "eventCount": 946.0
+   "eventCount": 947.0
   },
   {
    "eventName": "scroll",
@@ -891,7 +891,7 @@
  ],
  "realtime_active_users": 1,
  "tracking_health": {
-  "page_view": 13654.0,
+  "page_view": 13674.0,
   "view_item": 1226.0,
   "add_to_cart": 94.0,
   "begin_checkout": 16.0,
