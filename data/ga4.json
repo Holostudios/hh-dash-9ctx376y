@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-17T14:17:44Z",
+ "updated_utc": "2026-12-17T15:02:41Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 4190.0,
-   "engagedSessions": 4067.0,
+   "sessions": 4192.0,
+   "engagedSessions": 4070.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -68,8 +68,8 @@
  "source_medium": [
   {
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4190.0,
-   "engagedSessions": 4067.0,
+   "sessions": 4192.0,
+   "engagedSessions": 4070.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -197,7 +197,7 @@
   {
    "sessionCampaignName": "(direct)",
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4190.0,
+   "sessions": 4192.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -331,8 +331,8 @@
  "landing_pages": [
   {
    "landingPagePlusQueryString": "/",
-   "sessions": 486.0,
-   "engagedSessions": 477.0,
+   "sessions": 487.0,
+   "engagedSessions": 478.0,
    "ecommercePurchases": 2.0
   },
   {
@@ -577,8 +577,8 @@
   },
   {
    "landingPagePlusQueryString": "/?hr_test=1",
-   "sessions": 20.0,
-   "engagedSessions": 20.0,
+   "sessions": 21.0,
+   "engagedSessions": 21.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -805,8 +805,8 @@
   },
   {
    "date": "20261217",
-   "sessions": 10.0,
-   "totalUsers": 9.0,
+   "sessions": 12.0,
+   "totalUsers": 11.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   }
@@ -814,19 +814,19 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 13674.0
+   "eventCount": 13680.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4356.0
+   "eventCount": 4358.0
   },
   {
    "eventName": "first_visit",
-   "eventCount": 4167.0
+   "eventCount": 4168.0
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2535.0
+   "eventCount": 2537.0
   },
   {
    "eventName": "view_item",
@@ -834,7 +834,7 @@
   },
   {
    "eventName": "view_item_list",
-   "eventCount": 947.0
+   "eventCount": 948.0
   },
   {
    "eventName": "scroll",
@@ -889,9 +889,9 @@
    "eventCount": 4.0
   }
  ],
- "realtime_active_users": 1,
+ "realtime_active_users": 2,
  "tracking_health": {
-  "page_view": 13674.0,
+  "page_view": 13680.0,
   "view_item": 1226.0,
   "add_to_cart": 94.0,
   "begin_checkout": 16.0,
