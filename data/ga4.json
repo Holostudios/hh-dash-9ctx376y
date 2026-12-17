@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-17T07:17:42Z",
+ "updated_utc": "2026-12-17T08:02:46Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 4175.0,
-   "engagedSessions": 4045.0,
+   "sessions": 4178.0,
+   "engagedSessions": 4050.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -38,8 +38,8 @@
   },
   {
    "sessionDefaultChannelGroup": "Organic Video",
-   "sessions": 5.0,
-   "engagedSessions": 5.0,
+   "sessions": 6.0,
+   "engagedSessions": 6.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -68,8 +68,8 @@
  "source_medium": [
   {
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4175.0,
-   "engagedSessions": 4045.0,
+   "sessions": 4178.0,
+   "engagedSessions": 4050.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -117,6 +117,13 @@
   },
   {
    "sessionSourceMedium": "ig / social",
+   "sessions": 2.0,
+   "engagedSessions": 2.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionSourceMedium": "youtube / ",
    "sessions": 2.0,
    "engagedSessions": 2.0,
    "ecommercePurchases": 0.0,
@@ -172,13 +179,6 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionSourceMedium": "youtube / ",
-   "sessions": 1.0,
-   "engagedSessions": 1.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
    "sessionSourceMedium": "youtube / desc",
    "sessions": 1.0,
    "engagedSessions": 1.0,
@@ -197,7 +197,7 @@
   {
    "sessionCampaignName": "(direct)",
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4175.0,
+   "sessions": 4178.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -244,6 +244,13 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionCampaignName": "",
+   "sessionSourceMedium": "youtube / ",
+   "sessions": 2.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionCampaignName": "(referral)",
    "sessionSourceMedium": "ig / social",
    "sessions": 2.0,
@@ -267,13 +274,6 @@
   {
    "sessionCampaignName": "",
    "sessionSourceMedium": "hrcheck3 / qa",
-   "sessions": 1.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "",
-   "sessionSourceMedium": "youtube / ",
    "sessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -576,6 +576,12 @@
    "ecommercePurchases": 0.0
   },
   {
+   "landingPagePlusQueryString": "/?hr_test=1",
+   "sessions": 19.0,
+   "engagedSessions": 19.0,
+   "ecommercePurchases": 0.0
+  },
+  {
    "landingPagePlusQueryString": "/blogs/news/how-to-play-disney-lorcana",
    "sessions": 19.0,
    "engagedSessions": 15.0,
@@ -585,12 +591,6 @@
    "landingPagePlusQueryString": "/blogs/news/how-to-play-one-piece-card-game",
    "sessions": 18.0,
    "engagedSessions": 15.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/?hr_test=1",
-   "sessions": 17.0,
-   "engagedSessions": 17.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -798,8 +798,8 @@
   },
   {
    "date": "20261216",
-   "sessions": 3377.0,
-   "totalUsers": 3414.0,
+   "sessions": 3381.0,
+   "totalUsers": 3416.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   }
@@ -807,19 +807,19 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 13554.0
+   "eventCount": 13562.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4337.0
+   "eventCount": 4340.0
   },
   {
    "eventName": "first_visit",
-   "eventCount": 4154.0
+   "eventCount": 4156.0
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2488.0
+   "eventCount": 2490.0
   },
   {
    "eventName": "view_item",
@@ -882,9 +882,9 @@
    "eventCount": 4.0
   }
  ],
- "realtime_active_users": 0,
+ "realtime_active_users": 1,
  "tracking_health": {
-  "page_view": 13554.0,
+  "page_view": 13562.0,
   "view_item": 1220.0,
   "add_to_cart": 93.0,
   "begin_checkout": 16.0,
