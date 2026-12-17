@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-17T16:02:48Z",
+ "updated_utc": "2026-12-17T16:47:50Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
@@ -38,8 +38,8 @@
   },
   {
    "sessionDefaultChannelGroup": "Organic Video",
-   "sessions": 8.0,
-   "engagedSessions": 8.0,
+   "sessions": 9.0,
+   "engagedSessions": 9.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -102,6 +102,13 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionSourceMedium": "youtube / ",
+   "sessions": 5.0,
+   "engagedSessions": 5.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionSourceMedium": "bing / organic",
    "sessions": 4.0,
    "engagedSessions": 3.0,
@@ -110,13 +117,6 @@
   },
   {
    "sessionSourceMedium": "shop_app / referral",
-   "sessions": 4.0,
-   "engagedSessions": 4.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionSourceMedium": "youtube / ",
    "sessions": 4.0,
    "engagedSessions": 4.0,
    "ecommercePurchases": 0.0,
@@ -232,7 +232,7 @@
   {
    "sessionCampaignName": "",
    "sessionSourceMedium": "youtube / ",
-   "sessions": 4.0,
+   "sessions": 5.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -331,8 +331,8 @@
  "landing_pages": [
   {
    "landingPagePlusQueryString": "/",
-   "sessions": 487.0,
-   "engagedSessions": 478.0,
+   "sessions": 488.0,
+   "engagedSessions": 479.0,
    "ecommercePurchases": 2.0
   },
   {
@@ -805,7 +805,7 @@
   },
   {
    "date": "20261217",
-   "sessions": 13.0,
+   "sessions": 15.0,
    "totalUsers": 12.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -814,11 +814,11 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 13684.0
+   "eventCount": 13688.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4359.0
+   "eventCount": 4361.0
   },
   {
    "eventName": "first_visit",
@@ -891,7 +891,7 @@
  ],
  "realtime_active_users": 0,
  "tracking_health": {
-  "page_view": 13684.0,
+  "page_view": 13688.0,
   "view_item": 1226.0,
   "add_to_cart": 94.0,
   "begin_checkout": 16.0,
