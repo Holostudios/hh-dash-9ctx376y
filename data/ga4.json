@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-17T10:32:42Z",
+ "updated_utc": "2026-12-17T11:17:47Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
@@ -31,7 +31,7 @@
   },
   {
    "sessionDefaultChannelGroup": "Unassigned",
-   "sessions": 10.0,
+   "sessions": 11.0,
    "engagedSessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -96,7 +96,7 @@
   },
   {
    "sessionSourceMedium": "(not set)",
-   "sessions": 7.0,
+   "sessions": 8.0,
    "engagedSessions": 0.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -225,7 +225,7 @@
   {
    "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "(not set)",
-   "sessions": 7.0,
+   "sessions": 8.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -331,7 +331,7 @@
  "landing_pages": [
   {
    "landingPagePlusQueryString": "/",
-   "sessions": 481.0,
+   "sessions": 482.0,
    "engagedSessions": 473.0,
    "ecommercePurchases": 2.0
   },
@@ -802,16 +802,23 @@
    "totalUsers": 3422.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
+  },
+  {
+   "date": "20261217",
+   "sessions": 2.0,
+   "totalUsers": 2.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
   }
  ],
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 13582.0
+   "eventCount": 13600.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4347.0
+   "eventCount": 4348.0
   },
   {
    "eventName": "first_visit",
@@ -819,15 +826,15 @@
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2495.0
+   "eventCount": 2503.0
   },
   {
    "eventName": "view_item",
-   "eventCount": 1223.0
+   "eventCount": 1225.0
   },
   {
    "eventName": "view_item_list",
-   "eventCount": 944.0
+   "eventCount": 945.0
   },
   {
    "eventName": "scroll",
@@ -847,7 +854,7 @@
   },
   {
    "eventName": "form_start",
-   "eventCount": 94.0
+   "eventCount": 95.0
   },
   {
    "eventName": "add_to_cart",
@@ -882,10 +889,10 @@
    "eventCount": 4.0
   }
  ],
- "realtime_active_users": 4,
+ "realtime_active_users": 1,
  "tracking_health": {
-  "page_view": 13582.0,
-  "view_item": 1223.0,
+  "page_view": 13600.0,
+  "view_item": 1225.0,
   "add_to_cart": 93.0,
   "begin_checkout": 16.0,
   "purchase": 4.0
