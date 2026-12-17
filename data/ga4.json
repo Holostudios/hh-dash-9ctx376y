@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-17T01:17:47Z",
+ "updated_utc": "2026-12-17T01:55:03Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 2463.0,
-   "engagedSessions": 2359.0,
+   "sessions": 2776.0,
+   "engagedSessions": 2672.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -68,8 +68,8 @@
  "source_medium": [
   {
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 2463.0,
-   "engagedSessions": 2359.0,
+   "sessions": 2776.0,
+   "engagedSessions": 2672.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -176,7 +176,7 @@
   {
    "sessionCampaignName": "(direct)",
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 2463.0,
+   "sessions": 2776.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -289,8 +289,8 @@
  "landing_pages": [
   {
    "landingPagePlusQueryString": "/",
-   "sessions": 288.0,
-   "engagedSessions": 284.0,
+   "sessions": 294.0,
+   "engagedSessions": 290.0,
    "ecommercePurchases": 2.0
   },
   {
@@ -301,56 +301,74 @@
   },
   {
    "landingPagePlusQueryString": "/cart",
-   "sessions": 106.0,
-   "engagedSessions": 105.0,
+   "sessions": 114.0,
+   "engagedSessions": 113.0,
    "ecommercePurchases": 0.0
   },
   {
    "landingPagePlusQueryString": "/collections/all",
-   "sessions": 103.0,
-   "engagedSessions": 103.0,
+   "sessions": 112.0,
+   "engagedSessions": 112.0,
    "ecommercePurchases": 0.0
   },
   {
    "landingPagePlusQueryString": "/products/30th-celebration-pack",
-   "sessions": 102.0,
-   "engagedSessions": 102.0,
+   "sessions": 111.0,
+   "engagedSessions": 111.0,
    "ecommercePurchases": 0.0
   },
   {
    "landingPagePlusQueryString": "/collections",
-   "sessions": 89.0,
-   "engagedSessions": 84.0,
+   "sessions": 95.0,
+   "engagedSessions": 90.0,
    "ecommercePurchases": 0.0
   },
   {
    "landingPagePlusQueryString": "/collections/bundles",
-   "sessions": 78.0,
-   "engagedSessions": 72.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/collections/bounty-packz",
-   "sessions": 69.0,
-   "engagedSessions": 65.0,
+   "sessions": 84.0,
+   "engagedSessions": 78.0,
    "ecommercePurchases": 0.0
   },
   {
    "landingPagePlusQueryString": "/products/battle-partners-booster-pack-live-ripz",
-   "sessions": 68.0,
-   "engagedSessions": 68.0,
+   "sessions": 77.0,
+   "engagedSessions": 77.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/collections/bounty-packz",
+   "sessions": 75.0,
+   "engagedSessions": 71.0,
    "ecommercePurchases": 0.0
   },
   {
    "landingPagePlusQueryString": "/pages/pokemon",
-   "sessions": 66.0,
-   "engagedSessions": 63.0,
+   "sessions": 71.0,
+   "engagedSessions": 68.0,
    "ecommercePurchases": 0.0
   },
   {
    "landingPagePlusQueryString": "/pages/one-piece-1",
-   "sessions": 63.0,
+   "sessions": 64.0,
+   "engagedSessions": 61.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/products/pitch-black-vault",
+   "sessions": 62.0,
+   "engagedSessions": 62.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/products/30th-celebration-vault",
+   "sessions": 61.0,
    "engagedSessions": 60.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/products/ascended-heroes-vault-bounty",
+   "sessions": 61.0,
+   "engagedSessions": 61.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -361,44 +379,68 @@
   },
   {
    "landingPagePlusQueryString": "/pages/lorcana",
-   "sessions": 57.0,
-   "engagedSessions": 56.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/products/pitch-black-vault",
-   "sessions": 57.0,
-   "engagedSessions": 57.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/products/30th-celebration-vault",
-   "sessions": 55.0,
-   "engagedSessions": 54.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/products/ascended-heroes-vault-bounty",
-   "sessions": 55.0,
-   "engagedSessions": 55.0,
+   "sessions": 60.0,
+   "engagedSessions": 59.0,
    "ecommercePurchases": 0.0
   },
   {
    "landingPagePlusQueryString": "/collections/vault-bounty",
+   "sessions": 58.0,
+   "engagedSessions": 58.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/blogs/news",
+   "sessions": 53.0,
+   "engagedSessions": 47.0,
+   "ecommercePurchases": 1.0
+  },
+  {
+   "landingPagePlusQueryString": "/products/stack-the-meter-prismatic-evolutions-4-packs",
+   "sessions": 53.0,
+   "engagedSessions": 53.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/products/ascended-heroes-10-packs",
    "sessions": 52.0,
    "engagedSessions": 52.0,
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/blogs/news",
-   "sessions": 51.0,
-   "engagedSessions": 45.0,
-   "ecommercePurchases": 1.0
+   "landingPagePlusQueryString": "/search?q=pokemon",
+   "sessions": 52.0,
+   "engagedSessions": 52.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/search?q=zzqqxxnone",
+   "sessions": 52.0,
+   "engagedSessions": 52.0,
+   "ecommercePurchases": 0.0
   },
   {
    "landingPagePlusQueryString": "/collections/english-booster-boxes",
-   "sessions": 46.0,
-   "engagedSessions": 46.0,
+   "sessions": 51.0,
+   "engagedSessions": 51.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/pages/reviews",
+   "sessions": 48.0,
+   "engagedSessions": 48.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/pages/faq",
+   "sessions": 47.0,
+   "engagedSessions": 47.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/policies/terms-of-service",
+   "sessions": 47.0,
+   "engagedSessions": 47.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -420,69 +462,51 @@
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/pages/faq",
-   "sessions": 46.0,
-   "engagedSessions": 46.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/products/ascended-heroes-10-packs",
-   "sessions": 46.0,
-   "engagedSessions": 46.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/products/stack-the-meter-prismatic-evolutions-4-packs",
-   "sessions": 46.0,
-   "engagedSessions": 46.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/search?q=pokemon",
-   "sessions": 46.0,
-   "engagedSessions": 46.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/search?q=zzqqxxnone",
-   "sessions": 46.0,
-   "engagedSessions": 46.0,
-   "ecommercePurchases": 0.0
-  },
-  {
    "landingPagePlusQueryString": "/pages/flash-deals",
-   "sessions": 44.0,
-   "engagedSessions": 44.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/pages/reviews",
-   "sessions": 37.0,
-   "engagedSessions": 37.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/policies/privacy-policy",
-   "sessions": 35.0,
-   "engagedSessions": 35.0,
+   "sessions": 46.0,
+   "engagedSessions": 46.0,
    "ecommercePurchases": 0.0
   },
   {
    "landingPagePlusQueryString": "/pages/queue",
-   "sessions": 32.0,
-   "engagedSessions": 32.0,
+   "sessions": 46.0,
+   "engagedSessions": 46.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/pages/this-page-does-not-exist-hh404",
+   "sessions": 46.0,
+   "engagedSessions": 46.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/policies/privacy-policy",
+   "sessions": 46.0,
+   "engagedSessions": 46.0,
    "ecommercePurchases": 0.0
   },
   {
    "landingPagePlusQueryString": "/policies/refund-policy",
-   "sessions": 32.0,
-   "engagedSessions": 32.0,
+   "sessions": 46.0,
+   "engagedSessions": 46.0,
    "ecommercePurchases": 0.0
   },
   {
    "landingPagePlusQueryString": "/policies/shipping-policy",
-   "sessions": 23.0,
-   "engagedSessions": 23.0,
+   "sessions": 46.0,
+   "engagedSessions": 46.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/policies/contact-information",
+   "sessions": 45.0,
+   "engagedSessions": 45.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/products/eevee-heroes-booster-pack-kor-live-ripz",
+   "sessions": 24.0,
+   "engagedSessions": 24.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -504,21 +528,9 @@
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/products/eevee-heroes-booster-pack-kor-live-ripz",
-   "sessions": 19.0,
-   "engagedSessions": 19.0,
-   "ecommercePurchases": 0.0
-  },
-  {
    "landingPagePlusQueryString": "/blogs/news/how-to-play-one-piece-card-game",
    "sessions": 18.0,
    "engagedSessions": 15.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/policies/terms-of-service",
-   "sessions": 16.0,
-   "engagedSessions": 16.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -552,21 +564,15 @@
    "ecommercePurchases": 0.0
   },
   {
+   "landingPagePlusQueryString": "/blogs/pokemon/delta-reign-set-guide-v-next",
+   "sessions": 10.0,
+   "engagedSessions": 9.0,
+   "ecommercePurchases": 0.0
+  },
+  {
    "landingPagePlusQueryString": "/?hh_off=now",
    "sessions": 9.0,
    "engagedSessions": 7.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/blogs/pokemon/delta-reign-set-guide-v-next",
-   "sessions": 9.0,
-   "engagedSessions": 8.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/pages/this-page-does-not-exist-hh404",
-   "sessions": 9.0,
-   "engagedSessions": 9.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -639,12 +645,6 @@
    "landingPagePlusQueryString": "/pages/reviews?view=draft-op18",
    "sessions": 6.0,
    "engagedSessions": 6.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/products/prismatic-evolutions-accessory-pouch-special-collection",
-   "sessions": 6.0,
-   "engagedSessions": 4.0,
    "ecommercePurchases": 0.0
   }
  ],
@@ -756,8 +756,8 @@
   },
   {
    "date": "20261216",
-   "sessions": 1707.0,
-   "totalUsers": 1691.0,
+   "sessions": 2018.0,
+   "totalUsers": 2004.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   }
@@ -765,43 +765,43 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 9993.0
+   "eventCount": 10627.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 2600.0
+   "eventCount": 2914.0
+  },
+  {
+   "eventName": "first_visit",
+   "eventCount": 2744.0
   },
   {
    "eventName": "user_engagement",
    "eventCount": 2438.0
   },
   {
-   "eventName": "first_visit",
-   "eventCount": 2432.0
-  },
-  {
    "eventName": "view_item",
-   "eventCount": 1013.0
+   "eventCount": 1066.0
   },
   {
    "eventName": "view_item_list",
-   "eventCount": 812.0
+   "eventCount": 845.0
   },
   {
    "eventName": "scroll",
-   "eventCount": 631.0
+   "eventCount": 640.0
   },
   {
    "eventName": "view_cart",
-   "eventCount": 125.0
+   "eventCount": 127.0
   },
   {
    "eventName": "search",
-   "eventCount": 106.0
+   "eventCount": 118.0
   },
   {
    "eventName": "view_search_results",
-   "eventCount": 106.0
+   "eventCount": 118.0
   },
   {
    "eventName": "form_start",
@@ -840,10 +840,10 @@
    "eventCount": 4.0
   }
  ],
- "realtime_active_users": 102,
+ "realtime_active_users": 74,
  "tracking_health": {
-  "page_view": 9993.0,
-  "view_item": 1013.0,
+  "page_view": 10627.0,
+  "view_item": 1066.0,
   "add_to_cart": 74.0,
   "begin_checkout": 16.0,
   "purchase": 4.0
