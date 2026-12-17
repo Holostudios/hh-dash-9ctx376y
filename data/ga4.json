@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-17T06:32:46Z",
+ "updated_utc": "2026-12-17T07:17:42Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 4115.0,
-   "engagedSessions": 3996.0,
+   "sessions": 4175.0,
+   "engagedSessions": 4045.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -31,15 +31,15 @@
   },
   {
    "sessionDefaultChannelGroup": "Unassigned",
-   "sessions": 8.0,
-   "engagedSessions": 2.0,
+   "sessions": 10.0,
+   "engagedSessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
   {
    "sessionDefaultChannelGroup": "Organic Video",
-   "sessions": 4.0,
-   "engagedSessions": 4.0,
+   "sessions": 5.0,
+   "engagedSessions": 5.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -68,8 +68,8 @@
  "source_medium": [
   {
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4115.0,
-   "engagedSessions": 3996.0,
+   "sessions": 4175.0,
+   "engagedSessions": 4045.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -96,7 +96,7 @@
   },
   {
    "sessionSourceMedium": "(not set)",
-   "sessions": 6.0,
+   "sessions": 7.0,
    "engagedSessions": 0.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -151,6 +151,13 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionSourceMedium": "hrcheck3 / qa",
+   "sessions": 1.0,
+   "engagedSessions": 1.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionSourceMedium": "images.search.yahoo.com / referral",
    "sessions": 1.0,
    "engagedSessions": 1.0,
@@ -177,13 +184,20 @@
    "engagedSessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
+  },
+  {
+   "sessionSourceMedium": "youtube / qa_test",
+   "sessions": 1.0,
+   "engagedSessions": 1.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
   }
  ],
  "campaigns": [
   {
    "sessionCampaignName": "(direct)",
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4115.0,
+   "sessions": 4175.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -211,7 +225,7 @@
   {
    "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "(not set)",
-   "sessions": 6.0,
+   "sessions": 7.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -246,6 +260,13 @@
   {
    "sessionCampaignName": "",
    "sessionSourceMedium": "hrcheck / qa",
+   "sessions": 1.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionCampaignName": "",
+   "sessionSourceMedium": "hrcheck3 / qa",
    "sessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -298,13 +319,20 @@
    "sessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
+  },
+  {
+   "sessionCampaignName": "seo24_test_3",
+   "sessionSourceMedium": "youtube / qa_test",
+   "sessions": 1.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
   }
  ],
  "landing_pages": [
   {
    "landingPagePlusQueryString": "/",
-   "sessions": 476.0,
-   "engagedSessions": 468.0,
+   "sessions": 478.0,
+   "engagedSessions": 470.0,
    "ecommercePurchases": 2.0
   },
   {
@@ -320,21 +348,21 @@
    "ecommercePurchases": 0.0
   },
   {
+   "landingPagePlusQueryString": "/collections/all",
+   "sessions": 141.0,
+   "engagedSessions": 141.0,
+   "ecommercePurchases": 0.0
+  },
+  {
    "landingPagePlusQueryString": "/pages/reviews",
    "sessions": 140.0,
    "engagedSessions": 140.0,
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/collections/all",
-   "sessions": 139.0,
-   "engagedSessions": 139.0,
-   "ecommercePurchases": 0.0
-  },
-  {
    "landingPagePlusQueryString": "/policies/privacy-policy",
-   "sessions": 139.0,
-   "engagedSessions": 139.0,
+   "sessions": 140.0,
+   "engagedSessions": 140.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -347,6 +375,12 @@
    "landingPagePlusQueryString": "/pages/queue",
    "sessions": 138.0,
    "engagedSessions": 138.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/pages/this-page-does-not-exist-hh404",
+   "sessions": 138.0,
+   "engagedSessions": 137.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -364,12 +398,6 @@
   {
    "landingPagePlusQueryString": "/pages/one-piece-1",
    "sessions": 110.0,
-   "engagedSessions": 107.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/pages/this-page-does-not-exist-hh404",
-   "sessions": 108.0,
    "engagedSessions": 107.0,
    "ecommercePurchases": 0.0
   },
@@ -404,25 +432,25 @@
    "ecommercePurchases": 0.0
   },
   {
+   "landingPagePlusQueryString": "/policies/terms-of-service",
+   "sessions": 93.0,
+   "engagedSessions": 93.0,
+   "ecommercePurchases": 0.0
+  },
+  {
    "landingPagePlusQueryString": "/policies/refund-policy",
    "sessions": 92.0,
    "engagedSessions": 92.0,
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/policies/terms-of-service",
+   "landingPagePlusQueryString": "/policies/shipping-policy",
    "sessions": 92.0,
    "engagedSessions": 92.0,
    "ecommercePurchases": 0.0
   },
   {
    "landingPagePlusQueryString": "/policies/contact-information",
-   "sessions": 91.0,
-   "engagedSessions": 91.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/policies/shipping-policy",
    "sessions": 91.0,
    "engagedSessions": 91.0,
    "ecommercePurchases": 0.0
@@ -513,8 +541,8 @@
   },
   {
    "landingPagePlusQueryString": "/pages/contact",
-   "sessions": 46.0,
-   "engagedSessions": 46.0,
+   "sessions": 47.0,
+   "engagedSessions": 47.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -557,6 +585,12 @@
    "landingPagePlusQueryString": "/blogs/news/how-to-play-one-piece-card-game",
    "sessions": 18.0,
    "engagedSessions": 15.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/?hr_test=1",
+   "sessions": 17.0,
+   "engagedSessions": 17.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -653,12 +687,6 @@
    "landingPagePlusQueryString": "/blogs/one-piece",
    "sessions": 6.0,
    "engagedSessions": 5.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/collections/japanese-one-piece-bundles",
-   "sessions": 6.0,
-   "engagedSessions": 1.0,
    "ecommercePurchases": 0.0
   }
  ],
@@ -770,8 +798,8 @@
   },
   {
    "date": "20261216",
-   "sessions": 3329.0,
-   "totalUsers": 3364.0,
+   "sessions": 3377.0,
+   "totalUsers": 3414.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   }
@@ -779,19 +807,19 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 13425.0
+   "eventCount": 13554.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4282.0
+   "eventCount": 4337.0
   },
   {
    "eventName": "first_visit",
-   "eventCount": 4104.0
+   "eventCount": 4154.0
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2480.0
+   "eventCount": 2488.0
   },
   {
    "eventName": "view_item",
@@ -799,11 +827,11 @@
   },
   {
    "eventName": "view_item_list",
-   "eventCount": 936.0
+   "eventCount": 943.0
   },
   {
    "eventName": "scroll",
-   "eventCount": 761.0
+   "eventCount": 764.0
   },
   {
    "eventName": "view_cart",
@@ -856,7 +884,7 @@
  ],
  "realtime_active_users": 0,
  "tracking_health": {
-  "page_view": 13425.0,
+  "page_view": 13554.0,
   "view_item": 1220.0,
   "add_to_cart": 93.0,
   "begin_checkout": 16.0,
