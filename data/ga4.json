@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-17T19:55:56Z",
+ "updated_utc": "2026-12-17T20:47:44Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 4193.0,
-   "engagedSessions": 4072.0,
+   "sessions": 4180.0,
+   "engagedSessions": 4033.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -17,8 +17,8 @@
   },
   {
    "sessionDefaultChannelGroup": "Organic Search",
-   "sessions": 49.0,
-   "engagedSessions": 46.0,
+   "sessions": 50.0,
+   "engagedSessions": 47.0,
    "ecommercePurchases": 1.0,
    "purchaseRevenue": 0.0
   },
@@ -30,13 +30,6 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionDefaultChannelGroup": "Unassigned",
-   "sessions": 12.0,
-   "engagedSessions": 3.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
    "sessionDefaultChannelGroup": "Organic Video",
    "sessions": 10.0,
    "engagedSessions": 10.0,
@@ -44,9 +37,16 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionDefaultChannelGroup": "Cross-network",
-   "sessions": 3.0,
+   "sessionDefaultChannelGroup": "Unassigned",
+   "sessions": 7.0,
    "engagedSessions": 3.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Cross-network",
+   "sessions": 2.0,
+   "engagedSessions": 2.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -68,8 +68,8 @@
  "source_medium": [
   {
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4193.0,
-   "engagedSessions": 4072.0,
+   "sessions": 4180.0,
+   "engagedSessions": 4033.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -82,8 +82,8 @@
   },
   {
    "sessionSourceMedium": "google / organic",
-   "sessions": 45.0,
-   "engagedSessions": 43.0,
+   "sessions": 46.0,
+   "engagedSessions": 44.0,
    "ecommercePurchases": 1.0,
    "purchaseRevenue": 0.0
   },
@@ -96,15 +96,8 @@
   },
   {
    "sessionSourceMedium": "(not set)",
-   "sessions": 9.0,
+   "sessions": 4.0,
    "engagedSessions": 0.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionSourceMedium": "youtube / ",
-   "sessions": 6.0,
-   "engagedSessions": 6.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -123,9 +116,23 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionSourceMedium": "(data not available)",
+   "sessionSourceMedium": "youtube / ",
    "sessions": 3.0,
    "engagedSessions": 3.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionSourceMedium": "youtube / (not set)",
+   "sessions": 3.0,
+   "engagedSessions": 3.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionSourceMedium": "(data not available)",
+   "sessions": 2.0,
+   "engagedSessions": 2.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -197,7 +204,7 @@
   {
    "sessionCampaignName": "(direct)",
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4193.0,
+   "sessions": 4180.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -211,7 +218,7 @@
   {
    "sessionCampaignName": "(organic)",
    "sessionSourceMedium": "google / organic",
-   "sessions": 44.0,
+   "sessions": 45.0,
    "ecommercePurchases": 1.0,
    "purchaseRevenue": 0.0
   },
@@ -225,14 +232,7 @@
   {
    "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "(not set)",
-   "sessions": 9.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "",
-   "sessionSourceMedium": "youtube / ",
-   "sessions": 6.0,
+   "sessions": 4.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -251,9 +251,23 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionCampaignName": "",
+   "sessionSourceMedium": "youtube / ",
+   "sessions": 3.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionCampaignName": "(not set)",
+   "sessionSourceMedium": "youtube / (not set)",
+   "sessions": 3.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionCampaignName": "(cross-network)",
    "sessionSourceMedium": "(data not available)",
-   "sessions": 3.0,
+   "sessions": 2.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -272,21 +286,21 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionCampaignName": "",
+   "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "hrcheck / qa",
    "sessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
   {
-   "sessionCampaignName": "",
+   "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "hrcheck3 / qa",
    "sessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
   {
-   "sessionCampaignName": "",
+   "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "youtube / desc",
    "sessions": 1.0,
    "ecommercePurchases": 0.0,
@@ -331,7 +345,7 @@
  "landing_pages": [
   {
    "landingPagePlusQueryString": "/",
-   "sessions": 488.0,
+   "sessions": 486.0,
    "engagedSessions": 479.0,
    "ecommercePurchases": 2.0
   },
@@ -386,13 +400,13 @@
   {
    "landingPagePlusQueryString": "/pages/this-page-does-not-exist-hh404",
    "sessions": 138.0,
-   "engagedSessions": 137.0,
+   "engagedSessions": 138.0,
    "ecommercePurchases": 0.0
   },
   {
    "landingPagePlusQueryString": "/pages/pokemon",
-   "sessions": 117.0,
-   "engagedSessions": 114.0,
+   "sessions": 116.0,
+   "engagedSessions": 113.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -415,8 +429,8 @@
   },
   {
    "landingPagePlusQueryString": "/products/battle-partners-booster-pack-live-ripz",
-   "sessions": 105.0,
-   "engagedSessions": 105.0,
+   "sessions": 106.0,
+   "engagedSessions": 106.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -457,14 +471,14 @@
   },
   {
    "landingPagePlusQueryString": "/collections/bounty-packz",
-   "sessions": 87.0,
-   "engagedSessions": 83.0,
+   "sessions": 86.0,
+   "engagedSessions": 82.0,
    "ecommercePurchases": 0.0
   },
   {
    "landingPagePlusQueryString": "/pages/all-vaults",
-   "sessions": 84.0,
-   "engagedSessions": 84.0,
+   "sessions": 85.0,
+   "engagedSessions": 85.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -498,6 +512,12 @@
    "ecommercePurchases": 0.0
   },
   {
+   "landingPagePlusQueryString": "/collections/english-booster-boxes",
+   "sessions": 64.0,
+   "engagedSessions": 64.0,
+   "ecommercePurchases": 0.0
+  },
+  {
    "landingPagePlusQueryString": "/pages/data-sharing-opt-out",
    "sessions": 64.0,
    "engagedSessions": 64.0,
@@ -510,19 +530,13 @@
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/search?q=pokemon",
-   "sessions": 64.0,
-   "engagedSessions": 64.0,
-   "ecommercePurchases": 0.0
-  },
-  {
    "landingPagePlusQueryString": "/search?q=zzqqxxnone",
    "sessions": 64.0,
    "engagedSessions": 64.0,
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/collections/english-booster-boxes",
+   "landingPagePlusQueryString": "/search?q=pokemon",
    "sessions": 63.0,
    "engagedSessions": 63.0,
    "ecommercePurchases": 0.0
@@ -595,7 +609,7 @@
   },
   {
    "landingPagePlusQueryString": "(not set)",
-   "sessions": 15.0,
+   "sessions": 17.0,
    "engagedSessions": 1.0,
    "ecommercePurchases": 0.0
   },
@@ -798,7 +812,7 @@
   },
   {
    "date": "20261216",
-   "sessions": 3389.0,
+   "sessions": 3430.0,
    "totalUsers": 3422.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
