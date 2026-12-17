@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-17T12:47:41Z",
+ "updated_utc": "2026-12-17T13:32:50Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
@@ -38,8 +38,15 @@
   },
   {
    "sessionDefaultChannelGroup": "Organic Video",
-   "sessions": 7.0,
-   "engagedSessions": 7.0,
+   "sessions": 8.0,
+   "engagedSessions": 8.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Cross-network",
+   "sessions": 3.0,
+   "engagedSessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -47,13 +54,6 @@
    "sessionDefaultChannelGroup": "Organic Social",
    "sessions": 2.0,
    "engagedSessions": 2.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionDefaultChannelGroup": "Cross-network",
-   "sessions": 1.0,
-   "engagedSessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -117,6 +117,13 @@
   },
   {
    "sessionSourceMedium": "youtube / ",
+   "sessions": 4.0,
+   "engagedSessions": 4.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionSourceMedium": "(data not available)",
    "sessions": 3.0,
    "engagedSessions": 3.0,
    "ecommercePurchases": 0.0,
@@ -133,13 +140,6 @@
    "sessionSourceMedium": "youtube.com / referral",
    "sessions": 2.0,
    "engagedSessions": 2.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionSourceMedium": "(data not available)",
-   "sessions": 1.0,
-   "engagedSessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -230,6 +230,13 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionCampaignName": "",
+   "sessionSourceMedium": "youtube / ",
+   "sessions": 4.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "shop_app / referral",
    "sessions": 4.0,
@@ -244,8 +251,8 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionCampaignName": "",
-   "sessionSourceMedium": "youtube / ",
+   "sessionCampaignName": "(cross-network)",
+   "sessionSourceMedium": "(data not available)",
    "sessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -281,13 +288,6 @@
   {
    "sessionCampaignName": "",
    "sessionSourceMedium": "youtube / desc",
-   "sessions": 1.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "(cross-network)",
-   "sessionSourceMedium": "(data not available)",
    "sessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -331,8 +331,8 @@
  "landing_pages": [
   {
    "landingPagePlusQueryString": "/",
-   "sessions": 483.0,
-   "engagedSessions": 474.0,
+   "sessions": 485.0,
+   "engagedSessions": 476.0,
    "ecommercePurchases": 2.0
   },
   {
@@ -648,6 +648,12 @@
    "ecommercePurchases": 0.0
   },
   {
+   "landingPagePlusQueryString": "/blogs/news/luffy-leads-12-new-card-releases-based-on-wt100-poll-results",
+   "sessions": 7.0,
+   "engagedSessions": 7.0,
+   "ecommercePurchases": 0.0
+  },
+  {
    "landingPagePlusQueryString": "/blogs/one-piece/op-18-the-dominance-of-god-set-guide",
    "sessions": 7.0,
    "engagedSessions": 7.0,
@@ -667,12 +673,6 @@
   },
   {
    "landingPagePlusQueryString": "/blogs/news/jacob-frank-wins-disney-lorcana-world-championship",
-   "sessions": 6.0,
-   "engagedSessions": 6.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/blogs/news/luffy-leads-12-new-card-releases-based-on-wt100-poll-results",
    "sessions": 6.0,
    "engagedSessions": 6.0,
    "ecommercePurchases": 0.0
@@ -805,8 +805,8 @@
   },
   {
    "date": "20261217",
-   "sessions": 3.0,
-   "totalUsers": 3.0,
+   "sessions": 7.0,
+   "totalUsers": 6.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   }
@@ -814,19 +814,19 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 13640.0
+   "eventCount": 13654.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4349.0
+   "eventCount": 4353.0
   },
   {
    "eventName": "first_visit",
-   "eventCount": 4163.0
+   "eventCount": 4165.0
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2523.0
+   "eventCount": 2527.0
   },
   {
    "eventName": "view_item",
@@ -889,9 +889,9 @@
    "eventCount": 4.0
   }
  ],
- "realtime_active_users": 2,
+ "realtime_active_users": 1,
  "tracking_health": {
-  "page_view": 13640.0,
+  "page_view": 13654.0,
   "view_item": 1226.0,
   "add_to_cart": 94.0,
   "begin_checkout": 16.0,
