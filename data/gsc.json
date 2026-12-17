@@ -1,16 +1,16 @@
 {
- "updated_utc": "2026-12-16T21:45:24Z",
+ "updated_utc": "2026-12-17T04:17:48Z",
  "range": [
-  "2026-11-16",
-  "2026-12-14"
+  "2026-11-17",
+  "2026-12-15"
  ],
  "queries": [
   {
    "query": "holo hunters",
-   "clicks": 16,
-   "impressions": 182,
-   "ctr": 0.08791208791208792,
-   "position": 1.1153846153846154
+   "clicks": 18,
+   "impressions": 184,
+   "ctr": 0.09782608695652174,
+   "position": 1.1141304347826086
   },
   {
    "query": "holohunterz",
@@ -18,6 +18,13 @@
    "impressions": 43,
    "ctr": 0.27906976744186046,
    "position": 1.255813953488372
+  },
+  {
+   "query": "holo hunter",
+   "clicks": 2,
+   "impressions": 109,
+   "ctr": 0.01834862385321101,
+   "position": 4.825688073394495
   },
   {
    "query": "holo hunterz",
@@ -32,13 +39,6 @@
    "impressions": 12,
    "ctr": 0.08333333333333333,
    "position": 5.25
-  },
-  {
-   "query": "holo hunter",
-   "clicks": 1,
-   "impressions": 108,
-   "ctr": 0.009259259259259259,
-   "position": 4.824074074074074
   },
   {
    "query": "holohunter",
@@ -330,9 +330,16 @@
   {
    "query": "delta reign chase cards",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 5,
    "ctr": 0,
-   "position": 34.75
+   "position": 38
+  },
+  {
+   "query": "delta reign elite trainer box hits",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
   },
   {
    "query": "delta reign expansion",
@@ -365,16 +372,16 @@
   {
    "query": "delta reign hits",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 40
+   "position": 44
   },
   {
    "query": "delta reign japanese card list",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 59
+   "position": 59.333333333333336
   },
   {
    "query": "delta reign leaks pokemon",
@@ -389,6 +396,20 @@
    "impressions": 2,
    "ctr": 0,
    "position": 22.5
+  },
+  {
+   "query": "delta reign pack trick",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "query": "delta reign pack trick tcg",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
   },
   {
    "query": "delta reign pokemon card trick",
@@ -519,9 +540,9 @@
   {
    "query": "dominance of god pull rates",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 9
+   "position": 9.5
   },
   {
    "query": "eevee accessory pouch",
@@ -557,6 +578,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 37
+  },
+  {
+   "query": "espeon ex and umbreon ex 30th celebration premium deck set",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 55
   },
   {
    "query": "hit op 18",
@@ -1154,6 +1182,13 @@
    "position": 52
   },
   {
+   "query": "one piece round 1 promo",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 37
+  },
+  {
    "query": "one piece rules",
    "clicks": 0,
    "impressions": 1,
@@ -1233,9 +1268,9 @@
   {
    "query": "op18 card list",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 6,
    "ctr": 0,
-   "position": 46.8
+   "position": 46
   },
   {
    "query": "op18 cards list",
@@ -1264,6 +1299,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 10
+  },
+  {
+   "query": "op18 pull rate",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8.5
   },
   {
    "query": "op18 pull rates",
@@ -1476,6 +1518,13 @@
    "position": 52
   },
   {
+   "query": "pokemon delta reign chase cards",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 44
+  },
+  {
    "query": "pokemon delta reign leaks",
    "clicks": 0,
    "impressions": 1,
@@ -1630,6 +1679,13 @@
    "position": 72
   },
   {
+   "query": "pokémon tcg lumiose city mini tin display",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52
+  },
+  {
    "query": "premium deck set espeon & umbreon japanese",
    "clicks": 0,
    "impressions": 1,
@@ -1698,85 +1754,29 @@
    "impressions": 1,
    "ctr": 0,
    "position": 67
-  },
-  {
-   "query": "prismatic pouch",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 63
-  },
-  {
-   "query": "prismatic pouch collection",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 59
-  },
-  {
-   "query": "psa 10",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 6
-  },
-  {
-   "query": "psa 10 moltres zapdos articuno",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 22
-  },
-  {
-   "query": "psa 10 pikachu v union",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 16
-  },
-  {
-   "query": "psa 10 tag team moltres zapdos articuno",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 11
-  },
-  {
-   "query": "psa 10 venusaur",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 12
-  },
-  {
-   "query": "pull rate op18",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 9.25
   }
  ],
  "pages": [
   {
    "page": "https://holohunterz.com/",
-   "clicks": 38,
-   "impressions": 595,
-   "ctr": 0.06386554621848739,
-   "position": 5.223529411764706
+   "clicks": 41,
+   "impressions": 602,
+   "ctr": 0.0681063122923588,
+   "position": 5.275747508305648
   },
   {
    "page": "https://holohunterz.com/blogs/pokemon/delta-reign-set-guide",
-   "clicks": 5,
-   "impressions": 434,
-   "ctr": 0.01152073732718894,
-   "position": 16.29953917050691
+   "clicks": 6,
+   "impressions": 472,
+   "ctr": 0.012711864406779662,
+   "position": 16.025423728813557
   },
   {
    "page": "https://holohunterz.com/blogs/one-piece/op-18-the-dominance-of-god-card-list-chase-cards",
    "clicks": 4,
-   "impressions": 173,
-   "ctr": 0.023121387283236993,
-   "position": 12.971098265895954
+   "impressions": 200,
+   "ctr": 0.02,
+   "position": 12.505
   },
   {
    "page": "https://holohunterz.com/blogs/pokemon/aura-seeker-set-guide",
@@ -1802,9 +1802,9 @@
   {
    "page": "https://holohunterz.com/collections/pack-battles",
    "clicks": 1,
-   "impressions": 63,
-   "ctr": 0.015873015873015872,
-   "position": 17.53968253968254
+   "impressions": 64,
+   "ctr": 0.015625,
+   "position": 17.40625
   },
   {
    "page": "https://holohunterz.com/collections/vault-bounty",
@@ -1830,9 +1830,9 @@
   {
    "page": "https://holohunterz.com/blogs/news",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 76
+   "position": 43.5
   },
   {
    "page": "https://holohunterz.com/blogs/news/how-to-play-disney-lorcana",
@@ -2005,9 +2005,9 @@
   {
    "page": "https://holohunterz.com/pages/contact",
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 9,
    "ctr": 0,
-   "position": 37
+   "position": 33.55555555555556
   },
   {
    "page": "https://holohunterz.com/pages/faq",
@@ -2033,30 +2033,30 @@
   {
    "page": "https://holohunterz.com/pages/one-piece-1",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 8,
    "ctr": 0,
-   "position": 5.857142857142857
+   "position": 11.125
   },
   {
    "page": "https://holohunterz.com/pages/pokemon",
    "clicks": 0,
-   "impressions": 41,
+   "impressions": 42,
    "ctr": 0,
-   "position": 2.926829268292683
+   "position": 3.0952380952380953
   },
   {
    "page": "https://holohunterz.com/pages/reviews",
    "clicks": 0,
-   "impressions": 17,
+   "impressions": 18,
    "ctr": 0,
-   "position": 7.294117647058823
+   "position": 7.444444444444445
   },
   {
    "page": "https://holohunterz.com/policies/contact-information",
    "clicks": 0,
-   "impressions": 12,
+   "impressions": 13,
    "ctr": 0,
-   "position": 23.916666666666668
+   "position": 22.846153846153847
   },
   {
    "page": "https://holohunterz.com/policies/privacy-policy",
@@ -2096,9 +2096,9 @@
   {
    "page": "https://holohunterz.com/products/30th-celebration-premium-deck-set-espeon-umbreon-jpn",
    "clicks": 0,
-   "impressions": 34,
+   "impressions": 36,
    "ctr": 0,
-   "position": 52.88235294117647
+   "position": 51.52777777777778
   },
   {
    "page": "https://holohunterz.com/products/30th-celebration-tech-sticker-collection-alolan-exeggutor",
@@ -2127,6 +2127,13 @@
    "impressions": 13,
    "ctr": 0,
    "position": 12.538461538461538
+  },
+  {
+   "page": "https://holohunterz.com/products/base-shop-limited-card-collection-vol-1?variant=53956048224619&country=NO&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
   },
   {
    "page": "https://holohunterz.com/products/black-bolt-booster-pack-jpn-live-ripz",
@@ -2159,16 +2166,16 @@
   {
    "page": "https://holohunterz.com/products/gem-vol-6-booster-pack-chn-live-ripz",
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 10,
    "ctr": 0,
-   "position": 5.777777777777778
+   "position": 5.5
   },
   {
    "page": "https://holohunterz.com/products/holo-hit-box",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 6,
    "ctr": 0,
-   "position": 8
+   "position": 7.666666666666667
   },
   {
    "page": "https://holohunterz.com/products/holohunterz",
@@ -2194,9 +2201,9 @@
   {
    "page": "https://holohunterz.com/products/lumiose-city-mini-tin-display-10-tins",
    "clicks": 0,
-   "impressions": 16,
+   "impressions": 17,
    "ctr": 0,
-   "position": 47.4375
+   "position": 47.705882352941174
   },
   {
    "page": "https://holohunterz.com/products/mega-brave-japanese-pokemon-booster-pack",
@@ -2253,6 +2260,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 8
+  },
+  {
+   "page": "https://holohunterz.com/products/pack-battle-30th-celebrations-3-packs?variant=54828062638443&country=SE&currency=SEK",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
   },
   {
    "page": "https://holohunterz.com/products/paldea-evolved-etb",
@@ -2346,6 +2360,13 @@
    "position": 19.870967741935484
   },
   {
+   "page": "https://holohunterz.com/products/round1-promo-pack-jpn",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 37
+  },
+  {
    "page": "https://holohunterz.com/products/saikyo-jump-promo-pack-2026-jpn",
    "clicks": 0,
    "impressions": 4,
@@ -2384,6 +2405,20 @@
  "image_queries": [
   {
    "query": "30th celebration espeon",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 88
+  },
+  {
+   "query": "30th celebration espeon ex and umbreon ex premium deck set",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 50
+  },
+  {
+   "query": "30th celebration espeon umbreon",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -2476,9 +2511,16 @@
   {
    "query": "delta reign hit rates",
    "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 84
+  },
+  {
+   "query": "delta reign pull chances",
+   "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 86
+   "position": 87
   },
   {
    "query": "delta reign pull rate",
@@ -2700,9 +2742,9 @@
   {
    "query": "op 18 chase",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 40
+   "position": 42.5
   },
   {
    "query": "op 18 leader alt art",
@@ -3143,16 +3185,16 @@
   {
    "page": "https://holohunterz.com/blogs/one-piece/op-18-the-dominance-of-god-card-list-chase-cards",
    "clicks": 0,
-   "impressions": 62,
+   "impressions": 66,
    "ctr": 0,
-   "position": 48.61290322580645
+   "position": 49.166666666666664
   },
   {
    "page": "https://holohunterz.com/blogs/pokemon/delta-reign-set-guide",
    "clicks": 0,
-   "impressions": 21,
+   "impressions": 25,
    "ctr": 0,
-   "position": 68
+   "position": 69
   },
   {
    "page": "https://holohunterz.com/collections/bounty-packz",
@@ -3227,16 +3269,16 @@
   {
    "page": "https://holohunterz.com/products/30th-celebration-premium-deck-set-espeon-umbreon-jpn",
    "clicks": 0,
-   "impressions": 53,
+   "impressions": 57,
    "ctr": 0,
-   "position": 62.75471698113208
+   "position": 63.43859649122807
   },
   {
    "page": "https://holohunterz.com/products/ascended-heroes-10-packs",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 29.5
+   "position": 38
   },
   {
    "page": "https://holohunterz.com/products/ascended-heroes-deluxe-pin-collection-1",
@@ -3251,6 +3293,13 @@
    "impressions": 4,
    "ctr": 0,
    "position": 53.25
+  },
+  {
+   "page": "https://holohunterz.com/products/blue-sky-stream-korean-pokemon-booster-pack",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42
   },
   {
    "page": "https://holohunterz.com/products/chaos-rising-sleeved-10-packs",
@@ -3297,9 +3346,9 @@
   {
    "page": "https://holohunterz.com/products/paldea-friends-mini-tin-5-pack",
    "clicks": 0,
-   "impressions": 48,
+   "impressions": 49,
    "ctr": 0,
-   "position": 71.4375
+   "position": 70.34693877551021
   },
   {
    "page": "https://holohunterz.com/products/psa-10-eevee-snorlax-gx-066-tag-bolt-jpn",
@@ -3519,29 +3568,43 @@
    "impressions": 105,
    "ctr": 0.01904761904761905,
    "position": 14.295238095238096
+  },
+  {
+   "date": "2026-12-15",
+   "clicks": 4,
+   "impressions": 87,
+   "ctr": 0.04597701149425287,
+   "position": 12.459770114942529
   }
  ],
  "countries": [
   {
    "country": "usa",
-   "clicks": 34,
-   "impressions": 1013,
-   "ctr": 0.03356367226061204,
-   "position": 13.573543928923987
+   "clicks": 36,
+   "impressions": 1058,
+   "ctr": 0.034026465028355386,
+   "position": 13.578449905482042
   },
   {
    "country": "aus",
    "clicks": 3,
-   "impressions": 79,
-   "ctr": 0.0379746835443038,
-   "position": 13.50632911392405
+   "impressions": 80,
+   "ctr": 0.0375,
+   "position": 13.45
   },
   {
    "country": "esp",
    "clicks": 3,
-   "impressions": 19,
-   "ctr": 0.15789473684210525,
-   "position": 5.526315789473684
+   "impressions": 21,
+   "ctr": 0.14285714285714285,
+   "position": 5.333333333333333
+  },
+  {
+   "country": "gbr",
+   "clicks": 2,
+   "impressions": 87,
+   "ctr": 0.022988505747126436,
+   "position": 15.942528735632184
   },
   {
    "country": "mex",
@@ -3574,16 +3637,9 @@
   {
    "country": "deu",
    "clicks": 1,
-   "impressions": 53,
-   "ctr": 0.018867924528301886,
-   "position": 10.283018867924529
-  },
-  {
-   "country": "gbr",
-   "clicks": 1,
-   "impressions": 80,
-   "ctr": 0.0125,
-   "position": 15.75
+   "impressions": 54,
+   "ctr": 0.018518518518518517,
+   "position": 11.037037037037036
   },
   {
    "country": "hun",
@@ -3595,9 +3651,9 @@
   {
    "country": "idn",
    "clicks": 1,
-   "impressions": 14,
-   "ctr": 0.07142857142857142,
-   "position": 7.285714285714286
+   "impressions": 15,
+   "ctr": 0.06666666666666667,
+   "position": 6.933333333333334
   },
   {
    "country": "nam",
@@ -3609,9 +3665,9 @@
   {
    "country": "nld",
    "clicks": 1,
-   "impressions": 44,
-   "ctr": 0.022727272727272728,
-   "position": 20.545454545454547
+   "impressions": 47,
+   "ctr": 0.02127659574468085,
+   "position": 20.595744680851062
   },
   {
    "country": "pak",
@@ -3621,18 +3677,25 @@
    "position": 37.45454545454545
   },
   {
+   "country": "prt",
+   "clicks": 1,
+   "impressions": 7,
+   "ctr": 0.14285714285714285,
+   "position": 8.571428571428571
+  },
+  {
    "country": "sgp",
    "clicks": 1,
-   "impressions": 34,
-   "ctr": 0.029411764705882353,
-   "position": 9.647058823529411
+   "impressions": 35,
+   "ctr": 0.02857142857142857,
+   "position": 9.6
   },
   {
    "country": "are",
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 9,
    "ctr": 0,
-   "position": 37.75
+   "position": 34.333333333333336
   },
   {
    "country": "arm",
@@ -3654,29 +3717,22 @@
    "impressions": 14,
    "ctr": 0,
    "position": 10.071428571428571
-  },
-  {
-   "country": "bfa",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 22
   }
  ],
  "devices": [
   {
    "device": "MOBILE",
-   "clicks": 39,
-   "impressions": 1496,
-   "ctr": 0.02606951871657754,
-   "position": 13.191176470588236
+   "clicks": 42,
+   "impressions": 1553,
+   "ctr": 0.02704443013522215,
+   "position": 13.019961365099807
   },
   {
    "device": "DESKTOP",
-   "clicks": 13,
-   "impressions": 507,
-   "ctr": 0.02564102564102564,
-   "position": 26.323471400394478
+   "clicks": 14,
+   "impressions": 537,
+   "ctr": 0.0260707635009311,
+   "position": 25.966480446927374
   },
   {
    "device": "TABLET",
@@ -3688,21 +3744,21 @@
  ],
  "brand_split": {
   "brand": {
-   "clicks": 32,
-   "impressions": 424
+   "clicks": 35,
+   "impressions": 427
   },
   "non_brand": {
    "clicks": 4,
-   "impressions": 428
+   "impressions": 430
   }
  },
  "striking_distance": [
   {
    "query": "holo hunter",
-   "clicks": 1,
-   "impressions": 108,
-   "ctr": 0.009259259259259259,
-   "position": 4.824074074074074
+   "clicks": 2,
+   "impressions": 109,
+   "ctr": 0.01834862385321101,
+   "position": 4.825688073394495
   },
   {
    "query": "pack battle pokemon",
