@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-17T12:02:46Z",
+ "updated_utc": "2026-12-17T12:47:41Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
@@ -331,8 +331,8 @@
  "landing_pages": [
   {
    "landingPagePlusQueryString": "/",
-   "sessions": 482.0,
-   "engagedSessions": 473.0,
+   "sessions": 483.0,
+   "engagedSessions": 474.0,
    "ecommercePurchases": 2.0
   },
   {
@@ -805,8 +805,8 @@
   },
   {
    "date": "20261217",
-   "sessions": 2.0,
-   "totalUsers": 2.0,
+   "sessions": 3.0,
+   "totalUsers": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   }
@@ -814,19 +814,19 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 13634.0
+   "eventCount": 13640.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4348.0
+   "eventCount": 4349.0
   },
   {
    "eventName": "first_visit",
-   "eventCount": 4162.0
+   "eventCount": 4163.0
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2518.0
+   "eventCount": 2523.0
   },
   {
    "eventName": "view_item",
@@ -889,9 +889,9 @@
    "eventCount": 4.0
   }
  ],
- "realtime_active_users": 1,
+ "realtime_active_users": 2,
  "tracking_health": {
-  "page_view": 13634.0,
+  "page_view": 13640.0,
   "view_item": 1226.0,
   "add_to_cart": 94.0,
   "begin_checkout": 16.0,

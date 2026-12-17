@@ -1,8 +1,8 @@
 {
- "updated_utc": "2026-12-17T12:02:50Z",
+ "updated_utc": "2026-12-17T12:47:45Z",
  "range_days": 60,
  "range_start": "2026-10-18",
- "orders_counted": 46,
+ "orders_counted": 58,
  "by_source": [
   {
    "key": "https://www.youtube.com/ (-)",
@@ -21,8 +21,8 @@
   },
   {
    "key": "direct / unknown (-)",
-   "orders": 2,
-   "revenue": 109.18
+   "orders": 14,
+   "revenue": 109.19
   },
   {
    "key": "google (seo)",
@@ -54,8 +54,8 @@
   },
   {
    "key": "(unknown)",
-   "orders": 2,
-   "revenue": 109.18
+   "orders": 14,
+   "revenue": 109.19
   },
   {
    "key": "/collections/pokemon-packs-live-openings",
@@ -88,13 +88,18 @@
    "key": "Shop",
    "orders": 1,
    "revenue": 30.15
+  },
+  {
+   "key": "458571153409",
+   "orders": 12,
+   "revenue": 0.01
   }
  ],
  "by_sale_type": [
   {
    "key": "sealed / other",
-   "orders": 31,
-   "revenue": 2594.32
+   "orders": 43,
+   "revenue": 2594.33
   },
   {
    "key": "live rip / break",
@@ -142,6 +147,11 @@
    "key": "2026-12-15",
    "orders": 1,
    "revenue": 0.0
+  },
+  {
+   "key": "2026-12-17",
+   "orders": 12,
+   "revenue": 0.01
   }
  ],
  "by_first_touch": [
@@ -157,8 +167,8 @@
   },
   {
    "key": "direct / unknown",
-   "orders": 2,
-   "revenue": 109.18
+   "orders": 14,
+   "revenue": 109.19
   },
   {
    "key": "yahoo",
@@ -281,6 +291,16 @@
    "key": "Shipping Insurance (USA) [Shipping Insurance | shipping-insurance]",
    "orders": 4,
    "revenue": 8.75
+  },
+  {
+   "key": "TEST - held bag (do not ship) [- | -]",
+   "orders": 1,
+   "revenue": 0.0
+  },
+  {
+   "key": "TEST - stream night bag (do not ship) [- | -]",
+   "orders": 11,
+   "revenue": 0.0
   }
  ]
 }
