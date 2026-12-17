@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-17T16:47:50Z",
+ "updated_utc": "2026-12-17T17:32:41Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
@@ -31,7 +31,7 @@
   },
   {
    "sessionDefaultChannelGroup": "Unassigned",
-   "sessions": 11.0,
+   "sessions": 12.0,
    "engagedSessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -96,7 +96,7 @@
   },
   {
    "sessionSourceMedium": "(not set)",
-   "sessions": 8.0,
+   "sessions": 9.0,
    "engagedSessions": 0.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -225,7 +225,7 @@
   {
    "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "(not set)",
-   "sessions": 8.0,
+   "sessions": 9.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -838,7 +838,7 @@
   },
   {
    "eventName": "scroll",
-   "eventCount": 766.0
+   "eventCount": 767.0
   },
   {
    "eventName": "view_cart",
