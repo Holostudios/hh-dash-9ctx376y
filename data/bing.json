@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-17T13:18:35Z",
+ "updated_utc": "2026-12-17T20:02:48Z",
  "queries": [
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -364,20 +364,20 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 4,
-   "Clicks": 0,
-   "Date": "2026-08-14",
-   "Impressions": 2,
-   "Query": "holohunting"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
    "AvgImpressionPosition": 2,
    "Clicks": 0,
    "Date": "2026-08-14",
    "Impressions": 2,
    "Query": "sp holohunterz post falls customer care number"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
+   "AvgImpressionPosition": 4,
+   "Clicks": 0,
+   "Date": "2026-08-14",
+   "Impressions": 2,
+   "Query": "holohunting"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -395,7 +395,7 @@
    "Clicks": 0,
    "Date": "2026-08-28",
    "Impressions": 2,
-   "Query": "holo.rip.com"
+   "Query": "holo holo pack"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -404,7 +404,7 @@
    "Clicks": 0,
    "Date": "2026-08-28",
    "Impressions": 2,
-   "Query": "holo holo pack"
+   "Query": "holo.rip.com"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -472,20 +472,20 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 4,
-   "Clicks": 0,
-   "Date": "2026-11-13",
-   "Impressions": 2,
-   "Query": "holohunt kaufen"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
    "AvgImpressionPosition": 7,
    "Clicks": 0,
    "Date": "2026-11-13",
    "Impressions": 2,
    "Query": "holohuntbox"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
+   "AvgImpressionPosition": 4,
+   "Clicks": 0,
+   "Date": "2026-11-13",
+   "Impressions": 2,
+   "Query": "holohunt kaufen"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -535,11 +535,11 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 9,
+   "AvgImpressionPosition": 8,
    "Clicks": 0,
    "Date": "2026-12-04",
    "Impressions": 2,
-   "Query": "delta reign pull rates"
+   "Query": "delta reign chase pulls"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -553,20 +553,20 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 8,
-   "Clicks": 0,
-   "Date": "2026-12-04",
-   "Impressions": 2,
-   "Query": "delta reign chase pulls"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
    "AvgImpressionPosition": 6,
    "Clicks": 0,
    "Date": "2026-12-04",
    "Impressions": 2,
    "Query": "delta reign pokwmon cards best card pull"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
+   "AvgImpressionPosition": 9,
+   "Clicks": 0,
+   "Date": "2026-12-04",
+   "Impressions": 2,
+   "Query": "delta reign pull rates"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -616,20 +616,20 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 1,
-   "Clicks": 0,
-   "Date": "2026-02-13",
-   "Impressions": 1,
-   "Query": "hoodhunterz"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
    "AvgImpressionPosition": 4,
    "Clicks": 0,
    "Date": "2026-02-13",
    "Impressions": 1,
    "Query": "brave stars - lucario booster box"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
+   "AvgImpressionPosition": 1,
+   "Clicks": 0,
+   "Date": "2026-02-13",
+   "Impressions": 1,
+   "Query": "hoodhunterz"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -647,7 +647,7 @@
    "Clicks": 0,
    "Date": "2026-02-20",
    "Impressions": 1,
-   "Query": "inferno x jpn"
+   "Query": "snow hazard booster pack jp"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -656,7 +656,16 @@
    "Clicks": 0,
    "Date": "2026-02-20",
    "Impressions": 1,
-   "Query": "snow hazard booster pack jp"
+   "Query": "inferno x jpn"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
+   "AvgImpressionPosition": 4,
+   "Clicks": 0,
+   "Date": "2026-02-27",
+   "Impressions": 1,
+   "Query": "crismon haze kor"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -679,15 +688,6 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 4,
-   "Clicks": 0,
-   "Date": "2026-02-27",
-   "Impressions": 1,
-   "Query": "crismon haze kor"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
    "AvgImpressionPosition": 10,
    "Clicks": 0,
    "Date": "2026-02-27",
@@ -697,11 +697,11 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 8,
+   "AvgImpressionPosition": 2,
    "Clicks": 0,
    "Date": "2026-03-06",
    "Impressions": 1,
-   "Query": "blasstoise jumbo boosster box"
+   "Query": "kor boster pack"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -715,11 +715,20 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 2,
+   "AvgImpressionPosition": 8,
    "Clicks": 0,
    "Date": "2026-03-06",
    "Impressions": 1,
-   "Query": "kor boster pack"
+   "Query": "blasstoise jumbo boosster box"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
+   "AvgImpressionPosition": 10,
+   "Clicks": 0,
+   "Date": "2026-03-13",
+   "Impressions": 1,
+   "Query": "giratina shadow of the blue sea hits"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -751,29 +760,11 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 10,
-   "Clicks": 0,
-   "Date": "2026-03-13",
-   "Impressions": 1,
-   "Query": "giratina shadow of the blue sea hits"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
    "AvgImpressionPosition": 5,
    "Clicks": 0,
    "Date": "2026-03-20",
    "Impressions": 1,
    "Query": "kor booster pack"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
-   "AvgImpressionPosition": 1,
-   "Clicks": 0,
-   "Date": "2026-03-27",
-   "Impressions": 1,
-   "Query": "hoodhunterz com"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -789,18 +780,18 @@
    "AvgClickPosition": -1,
    "AvgImpressionPosition": 1,
    "Clicks": 0,
-   "Date": "2026-04-03",
+   "Date": "2026-03-27",
    "Impressions": 1,
-   "Query": "hoodhunterz"
+   "Query": "hoodhunterz com"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 2,
+   "AvgImpressionPosition": 1,
    "Clicks": 0,
-   "Date": "2026-04-17",
+   "Date": "2026-04-03",
    "Impressions": 1,
-   "Query": "holohunterz giveawayshuffle deck reset for next giveawayclick to reveal your prize"
+   "Query": "hoodhunterz"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -810,6 +801,15 @@
    "Date": "2026-04-17",
    "Impressions": 1,
    "Query": "korean.peerless fighters booster box"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
+   "AvgImpressionPosition": 2,
+   "Clicks": 0,
+   "Date": "2026-04-17",
+   "Impressions": 1,
+   "Query": "holohunterz giveawayshuffle deck reset for next giveawayclick to reveal your prize"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -850,15 +850,6 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 8,
-   "Clicks": 0,
-   "Date": "2026-05-08",
-   "Impressions": 1,
-   "Query": "primordial arts cs3a jumbo pack venusar"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
    "AvgImpressionPosition": 5,
    "Clicks": 0,
    "Date": "2026-05-08",
@@ -877,11 +868,11 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 5,
+   "AvgImpressionPosition": 8,
    "Clicks": 0,
-   "Date": "2026-05-22",
+   "Date": "2026-05-08",
    "Impressions": 1,
-   "Query": "chinese venasaur packs"
+   "Query": "primordial arts cs3a jumbo pack venusar"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -891,6 +882,15 @@
    "Date": "2026-05-22",
    "Impressions": 1,
    "Query": "primordial arts venusaur [a] chij umbo pack"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
+   "AvgImpressionPosition": 5,
+   "Clicks": 0,
+   "Date": "2026-05-22",
+   "Impressions": 1,
+   "Query": "chinese venasaur packs"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -913,20 +913,20 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 6,
-   "Clicks": 0,
-   "Date": "2026-06-05",
-   "Impressions": 1,
-   "Query": "abyss eye booster pack cheap"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
    "AvgImpressionPosition": 10,
    "Clicks": 0,
    "Date": "2026-06-05",
    "Impressions": 1,
    "Query": "abyss eye packs"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
+   "AvgImpressionPosition": 6,
+   "Clicks": 0,
+   "Date": "2026-06-05",
+   "Impressions": 1,
+   "Query": "abyss eye booster pack cheap"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -958,20 +958,20 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 10,
-   "Clicks": 0,
-   "Date": "2026-06-19",
-   "Impressions": 1,
-   "Query": "venasaur jumbo pack"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
    "AvgImpressionPosition": 9,
    "Clicks": 0,
    "Date": "2026-06-19",
    "Impressions": 1,
    "Query": "sackhunterz"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
+   "AvgImpressionPosition": 10,
+   "Clicks": 0,
+   "Date": "2026-06-19",
+   "Impressions": 1,
+   "Query": "venasaur jumbo pack"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -1039,15 +1039,6 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 4,
-   "Clicks": 0,
-   "Date": "2026-08-07",
-   "Impressions": 1,
-   "Query": "holo pack"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
    "AvgImpressionPosition": 6,
    "Clicks": 0,
    "Date": "2026-08-07",
@@ -1066,20 +1057,11 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 9,
+   "AvgImpressionPosition": 4,
    "Clicks": 0,
-   "Date": "2026-08-14",
+   "Date": "2026-08-07",
    "Impressions": 1,
-   "Query": "holo hunting tcg"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
-   "AvgImpressionPosition": 2,
-   "Clicks": 0,
-   "Date": "2026-08-14",
-   "Impressions": 1,
-   "Query": "are hollyenhopperz a thing"
+   "Query": "holo pack"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -1102,6 +1084,24 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
+   "AvgImpressionPosition": 9,
+   "Clicks": 0,
+   "Date": "2026-08-14",
+   "Impressions": 1,
+   "Query": "holo hunting tcg"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
+   "AvgImpressionPosition": 2,
+   "Clicks": 0,
+   "Date": "2026-08-14",
+   "Impressions": 1,
+   "Query": "are hollyenhopperz a thing"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
    "AvgImpressionPosition": 2,
    "Clicks": 0,
    "Date": "2026-08-21",
@@ -1115,7 +1115,7 @@
    "Clicks": 0,
    "Date": "2026-08-21",
    "Impressions": 1,
-   "Query": "hunterz tcg"
+   "Query": "op pack rip buzz jpn"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -1124,7 +1124,7 @@
    "Clicks": 0,
    "Date": "2026-08-21",
    "Impressions": 1,
-   "Query": "op pack rip buzz jpn"
+   "Query": "hunterz tcg"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -1169,7 +1169,7 @@
    "Clicks": 0,
    "Date": "2026-08-28",
    "Impressions": 1,
-   "Query": "hanakezuripack"
+   "Query": "holo-hunters muncie, in"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -1187,25 +1187,7 @@
    "Clicks": 0,
    "Date": "2026-08-28",
    "Impressions": 1,
-   "Query": "holo-hunters muncie, in"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
-   "AvgImpressionPosition": 6,
-   "Clicks": 0,
-   "Date": "2026-09-04",
-   "Impressions": 1,
-   "Query": "holo ripper store"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
-   "AvgImpressionPosition": 8,
-   "Clicks": 0,
-   "Date": "2026-09-04",
-   "Impressions": 1,
-   "Query": "pack hunter jp mtg"
+   "Query": "hanakezuripack"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -1215,6 +1197,24 @@
    "Date": "2026-09-04",
    "Impressions": 1,
    "Query": "hoodhunterz"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
+   "AvgImpressionPosition": 8,
+   "Clicks": 0,
+   "Date": "2026-09-04",
+   "Impressions": 1,
+   "Query": "holocast bundles"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
+   "AvgImpressionPosition": 4,
+   "Clicks": 0,
+   "Date": "2026-09-04",
+   "Impressions": 1,
+   "Query": "abyss eye 10 pack blister box"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -1237,20 +1237,11 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 4,
-   "Clicks": 0,
-   "Date": "2026-09-04",
-   "Impressions": 1,
-   "Query": "abyss eye 10 pack blister box"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
    "AvgImpressionPosition": 8,
    "Clicks": 0,
    "Date": "2026-09-04",
    "Impressions": 1,
-   "Query": "holocast bundles"
+   "Query": "pack hunter jp mtg"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -1260,6 +1251,15 @@
    "Date": "2026-09-04",
    "Impressions": 1,
    "Query": "sop 17 jpn booster box"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
+   "AvgImpressionPosition": 6,
+   "Clicks": 0,
+   "Date": "2026-09-04",
+   "Impressions": 1,
+   "Query": "holo ripper store"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -1635,15 +1635,6 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 5,
-   "Clicks": 0,
-   "Date": "2026-02-20",
-   "Impressions": 2,
-   "Query": "https://holohunterz.com/products/white-flare-booster-pack-kor-live-ripz"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
    "AvgImpressionPosition": 7,
    "Clicks": 0,
    "Date": "2026-02-20",
@@ -1653,11 +1644,11 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 8,
+   "AvgImpressionPosition": 5,
    "Clicks": 0,
    "Date": "2026-02-20",
    "Impressions": 2,
-   "Query": "https://holohunterz.com/product-category/all1766658504/"
+   "Query": "https://holohunterz.com/products/white-flare-booster-pack-kor-live-ripz"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -1667,6 +1658,15 @@
    "Date": "2026-02-20",
    "Impressions": 2,
    "Query": "https://holohunterz.com/products/heat-wave-booster-pack-kor-live-ripz"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
+   "AvgImpressionPosition": 8,
+   "Clicks": 0,
+   "Date": "2026-02-20",
+   "Impressions": 2,
+   "Query": "https://holohunterz.com/product-category/all1766658504/"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -1725,20 +1725,20 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 6,
-   "Clicks": 0,
-   "Date": "2026-05-22",
-   "Impressions": 2,
-   "Query": "https://holohunterz.com/products/primordial-arts-venusaur-jumbo-booster-pack-live-ripz"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
    "AvgImpressionPosition": 4,
    "Clicks": 0,
    "Date": "2026-05-22",
    "Impressions": 2,
    "Query": "https://holohunterz.com/products/pokemon-151-booster-pack-kor-live-ripz"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
+   "AvgImpressionPosition": 6,
+   "Clicks": 0,
+   "Date": "2026-05-22",
+   "Impressions": 2,
+   "Query": "https://holohunterz.com/products/primordial-arts-venusaur-jumbo-booster-pack-live-ripz"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -1927,7 +1927,7 @@
    "Clicks": 0,
    "Date": "2026-02-20",
    "Impressions": 1,
-   "Query": "https://holohunterz.com/products/inferno-x-booster-pack-jpn-live-ripz"
+   "Query": "https://holohunterz.com/products/battle-region-booster-pack-kor-live-ripz"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -1936,7 +1936,7 @@
    "Clicks": 0,
    "Date": "2026-02-20",
    "Impressions": 1,
-   "Query": "https://holohunterz.com/products/paradigm-trigger-booster-pack-kor-live-ripz"
+   "Query": "https://holohunterz.com/products/inferno-x-booster-pack-jpn-live-ripz"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -1954,7 +1954,7 @@
    "Clicks": 0,
    "Date": "2026-02-20",
    "Impressions": 1,
-   "Query": "https://holohunterz.com/products/battle-region-booster-pack-kor-live-ripz"
+   "Query": "https://holohunterz.com/products/paradigm-trigger-booster-pack-kor-live-ripz"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -1968,11 +1968,11 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 7,
+   "AvgImpressionPosition": 4,
    "Clicks": 0,
    "Date": "2026-02-27",
    "Impressions": 1,
-   "Query": "https://holohunterz.com/products/jet-black-geist-spirit-booster-pack-kor-live-ripz"
+   "Query": "https://holohunterz.com/product/crimson-haze-kor-live-ripz/"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -1986,11 +1986,11 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 4,
+   "AvgImpressionPosition": 7,
    "Clicks": 0,
    "Date": "2026-02-27",
    "Impressions": 1,
-   "Query": "https://holohunterz.com/product/crimson-haze-kor-live-ripz/"
+   "Query": "https://holohunterz.com/products/jet-black-geist-spirit-booster-pack-kor-live-ripz"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2013,11 +2013,11 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 10,
+   "AvgImpressionPosition": 2,
    "Clicks": 0,
    "Date": "2026-03-13",
    "Impressions": 1,
-   "Query": "https://holohunterz.com/product/shadow-of-the-blue-sea-giratina-live-ripz/"
+   "Query": "https://holohunterz.com/products/vstar-universe-booster-pack-kor-live-ripz"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2031,11 +2031,11 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 2,
+   "AvgImpressionPosition": 10,
    "Clicks": 0,
    "Date": "2026-03-13",
    "Impressions": 1,
-   "Query": "https://holohunterz.com/products/vstar-universe-booster-pack-kor-live-ripz"
+   "Query": "https://holohunterz.com/product/shadow-of-the-blue-sea-giratina-live-ripz/"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2067,15 +2067,6 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 5,
-   "Clicks": 0,
-   "Date": "2026-03-27",
-   "Impressions": 1,
-   "Query": "https://holohunterz.com/collections"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
    "AvgImpressionPosition": 7,
    "Clicks": 0,
    "Date": "2026-03-27",
@@ -2090,6 +2081,15 @@
    "Date": "2026-03-27",
    "Impressions": 1,
    "Query": "https://holohunterz.com/products/legacy-of-the-master-sleeved-booster-pack-live-ripz"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
+   "AvgImpressionPosition": 5,
+   "Clicks": 0,
+   "Date": "2026-03-27",
+   "Impressions": 1,
+   "Query": "https://holohunterz.com/collections"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2116,7 +2116,7 @@
    "Clicks": 0,
    "Date": "2026-04-17",
    "Impressions": 1,
-   "Query": "https://holohunterz.com/collections/all?page=2"
+   "Query": "https://holohunterz.com/products/pokemon-peerless-fighter-booster-pack-kor-live-ripz"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2125,16 +2125,7 @@
    "Clicks": 0,
    "Date": "2026-04-17",
    "Impressions": 1,
-   "Query": "https://holohunterz.com/products/pokemon-peerless-fighter-booster-pack-kor-live-ripz"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
-   "AvgImpressionPosition": 5,
-   "Clicks": 0,
-   "Date": "2026-05-01",
-   "Impressions": 1,
-   "Query": "https://holohunterz.com/products/battle-region-booster-pack-kor-live-ripz"
+   "Query": "https://holohunterz.com/collections/all?page=2"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2148,6 +2139,15 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
+   "AvgImpressionPosition": 5,
+   "Clicks": 0,
+   "Date": "2026-05-01",
+   "Impressions": 1,
+   "Query": "https://holohunterz.com/products/battle-region-booster-pack-kor-live-ripz"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
    "AvgImpressionPosition": 10,
    "Clicks": 0,
    "Date": "2026-05-08",
@@ -2157,20 +2157,20 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 5,
-   "Clicks": 0,
-   "Date": "2026-05-29",
-   "Impressions": 1,
-   "Query": "https://holohunterz.com/collections/all?page=2"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
    "AvgImpressionPosition": 6,
    "Clicks": 0,
    "Date": "2026-05-29",
    "Impressions": 1,
    "Query": "https://holohunterz.com/products/pokemon-peerless-fighter-booster-pack-kor-live-ripz"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
+   "AvgImpressionPosition": 5,
+   "Clicks": 0,
+   "Date": "2026-05-29",
+   "Impressions": 1,
+   "Query": "https://holohunterz.com/collections/all?page=2"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2220,20 +2220,20 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 6,
-   "Clicks": 0,
-   "Date": "2026-07-10",
-   "Impressions": 1,
-   "Query": "https://holohunterz.com/products/abyss-eye-30-packs-pack-battle"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
    "AvgImpressionPosition": 4,
    "Clicks": 0,
    "Date": "2026-07-10",
    "Impressions": 1,
    "Query": "https://holohunterz.com/products/abyss-eye-jpn-live-ripz"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
+   "AvgImpressionPosition": 6,
+   "Clicks": 0,
+   "Date": "2026-07-10",
+   "Impressions": 1,
+   "Query": "https://holohunterz.com/products/abyss-eye-30-packs-pack-battle"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2328,6 +2328,15 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
+   "AvgImpressionPosition": 5,
+   "Clicks": 0,
+   "Date": "2026-09-04",
+   "Impressions": 1,
+   "Query": "https://holohunterz.com/products/op-17-the-worlds-strongest-warriors-jpn"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
    "AvgImpressionPosition": 8,
    "Clicks": 0,
    "Date": "2026-09-04",
@@ -2346,15 +2355,6 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 4,
-   "Clicks": 0,
-   "Date": "2026-09-04",
-   "Impressions": 1,
-   "Query": "https://holohunterz.com/products/abyss-eye-10-packs"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
    "AvgImpressionPosition": 8,
    "Clicks": 0,
    "Date": "2026-09-04",
@@ -2364,11 +2364,11 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 5,
+   "AvgImpressionPosition": 4,
    "Clicks": 0,
    "Date": "2026-09-04",
    "Impressions": 1,
-   "Query": "https://holohunterz.com/products/op-17-the-worlds-strongest-warriors-jpn"
+   "Query": "https://holohunterz.com/products/abyss-eye-10-packs"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2409,20 +2409,20 @@
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
-   "AvgImpressionPosition": 10,
-   "Clicks": 0,
-   "Date": "2026-10-09",
-   "Impressions": 1,
-   "Query": "https://holohunterz.com/collections/vault-bounty"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
    "AvgImpressionPosition": 9,
    "Clicks": 0,
    "Date": "2026-10-09",
    "Impressions": 1,
    "Query": "https://holohunterz.com/products/round1-promo-pack-jpn"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
+   "AvgImpressionPosition": 10,
+   "Clicks": 0,
+   "Date": "2026-10-09",
+   "Impressions": 1,
+   "Query": "https://holohunterz.com/collections/vault-bounty"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2485,15 +2485,6 @@
    "Clicks": 0,
    "Date": "2026-11-27",
    "Impressions": 1,
-   "Query": "https://holohunterz.com/products/saikyo-jump-promo-pack-2026-jpn"
-  },
-  {
-   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-   "AvgClickPosition": -1,
-   "AvgImpressionPosition": 6,
-   "Clicks": 0,
-   "Date": "2026-11-27",
-   "Impressions": 1,
    "Query": "https://holohunterz.com/products/pitch-black-vault"
   },
   {
@@ -2509,8 +2500,8 @@
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
    "AvgImpressionPosition": 6,
-   "Clicks": 1,
-   "Date": "2026-12-04",
+   "Clicks": 0,
+   "Date": "2026-11-27",
    "Impressions": 1,
    "Query": "https://holohunterz.com/products/saikyo-jump-promo-pack-2026-jpn"
   },
@@ -2518,10 +2509,10 @@
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
    "AvgClickPosition": -1,
    "AvgImpressionPosition": 6,
-   "Clicks": 0,
+   "Clicks": 1,
    "Date": "2026-12-04",
    "Impressions": 1,
-   "Query": "https://holohunterz.com/pages/one-piece-1"
+   "Query": "https://holohunterz.com/products/saikyo-jump-promo-pack-2026-jpn"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2549,6 +2540,15 @@
    "Date": "2026-12-04",
    "Impressions": 1,
    "Query": "https://holohunterz.com/products/ascended-heroes-10-packs"
+  },
+  {
+   "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+   "AvgClickPosition": -1,
+   "AvgImpressionPosition": 6,
+   "Clicks": 0,
+   "Date": "2026-12-04",
+   "Impressions": 1,
+   "Query": "https://holohunterz.com/pages/one-piece-1"
   },
   {
    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
