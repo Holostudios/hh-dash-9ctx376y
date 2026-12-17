@@ -1,8 +1,8 @@
 {
- "updated_utc": "2026-12-17T09:47:48Z",
+ "updated_utc": "2026-12-17T10:32:46Z",
  "range_days": 60,
  "range_start": "2026-10-18",
- "orders_counted": 48,
+ "orders_counted": 46,
  "by_source": [
   {
    "key": "https://www.youtube.com/ (-)",
@@ -21,7 +21,7 @@
   },
   {
    "key": "direct / unknown (-)",
-   "orders": 4,
+   "orders": 2,
    "revenue": 109.18
   },
   {
@@ -54,7 +54,7 @@
   },
   {
    "key": "(unknown)",
-   "orders": 4,
+   "orders": 2,
    "revenue": 109.18
   },
   {
@@ -88,17 +88,12 @@
    "key": "Shop",
    "orders": 1,
    "revenue": 30.15
-  },
-  {
-   "key": "458571153409",
-   "orders": 2,
-   "revenue": 0.0
   }
  ],
  "by_sale_type": [
   {
    "key": "sealed / other",
-   "orders": 33,
+   "orders": 31,
    "revenue": 2594.32
   },
   {
@@ -147,11 +142,6 @@
    "key": "2026-12-15",
    "orders": 1,
    "revenue": 0.0
-  },
-  {
-   "key": "2026-12-17",
-   "orders": 2,
-   "revenue": 0.0
   }
  ],
  "by_first_touch": [
@@ -167,7 +157,7 @@
   },
   {
    "key": "direct / unknown",
-   "orders": 4,
+   "orders": 2,
    "revenue": 109.18
   },
   {
@@ -291,11 +281,6 @@
    "key": "Shipping Insurance (USA) [Shipping Insurance | shipping-insurance]",
    "orders": 4,
    "revenue": 8.75
-  },
-  {
-   "key": "XP Prize Shelf TEST - Holo sleeve pack [XP Prize | xp-prize-shelf-test-holo-sleeve-pack]",
-   "orders": 2,
-   "revenue": 0.0
   }
  ]
 }
