@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-18T12:07:34Z",
- "audit_generated_utc": "2026-12-18T12:02:39Z",
+ "updated_utc": "2026-12-18T13:01:24Z",
+ "audit_generated_utc": "2026-12-18T12:55:26Z",
  "pages": 184,
  "pages_by_kind": {
   "products": 119,
@@ -308,7 +308,7 @@
   {
    "kind": "broken_image",
    "severity": "high",
-   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-dr-se-x10.webp?v=9207",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-dr-se-x10.webp?v=9208",
    "detail": "HTTP 404"
   },
   {
