@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-17T22:17:29Z",
- "audit_generated_utc": "2026-12-17T22:11:45Z",
+ "updated_utc": "2026-12-18T04:52:57Z",
+ "audit_generated_utc": "2026-12-18T04:47:40Z",
  "pages": 184,
  "pages_by_kind": {
   "products": 119,
@@ -9,7 +9,7 @@
   "blogs": 5,
   "articles": 15
  },
- "links_checked": 156,
+ "links_checked": 157,
  "images_checked": 5169,
  "totals": {
   "img_total": 9758,
@@ -53,6 +53,7 @@
  "schema_by_kind": {
   "products": {
    "Organization": 119,
+   "MerchantReturnPolicy": 119,
    "WebSite": 1,
    "SearchAction": 1,
    "BreadcrumbList": 118,
@@ -60,12 +61,17 @@
    "ProductGroup": 72,
    "Brand": 116,
    "Product": 116,
-   "Offer": 116
+   "Offer": 116,
+   "OfferShippingDetails": 116,
+   "DefinedRegion": 116,
+   "ShippingDeliveryTime": 116,
+   "QuantitativeValue": 116
   },
   "pages": {
    "BreadcrumbList": 9,
    "ListItem": 9,
    "Organization": 9,
+   "MerchantReturnPolicy": 9,
    "FAQPage": 1,
    "Question": 1,
    "Answer": 1
@@ -76,20 +82,23 @@
    "CollectionPage": 36,
    "WebSite": 36,
    "ItemList": 36,
-   "Organization": 36
+   "Organization": 36,
+   "MerchantReturnPolicy": 36
   },
   "blogs": {
    "Blog": 5,
    "Organization": 5,
    "BlogPosting": 4,
    "ItemList": 5,
-   "ListItem": 4
+   "ListItem": 4,
+   "MerchantReturnPolicy": 5
   },
   "articles": {
    "BreadcrumbList": 15,
    "ListItem": 15,
    "VideoObject": 2,
    "Organization": 15,
+   "MerchantReturnPolicy": 15,
    "FAQPage": 4,
    "Question": 4,
    "Answer": 4,
@@ -305,7 +314,7 @@
   {
    "kind": "broken_image",
    "severity": "high",
-   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-dr-se-x10.webp?v=8956",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-dr-se-x10.webp?v=9006",
    "detail": "HTTP 404"
   },
   {
