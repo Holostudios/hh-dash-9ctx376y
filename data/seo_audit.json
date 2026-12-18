@@ -1,18 +1,18 @@
 {
- "updated_utc": "2026-12-18T13:01:24Z",
- "audit_generated_utc": "2026-12-18T12:55:26Z",
- "pages": 184,
+ "updated_utc": "2026-12-18T19:38:51Z",
+ "audit_generated_utc": "2026-12-18T19:32:45Z",
+ "pages": 185,
  "pages_by_kind": {
   "products": 119,
   "pages": 9,
   "collections": 36,
   "blogs": 5,
-  "articles": 15
+  "articles": 16
  },
  "links_checked": 157,
- "images_checked": 5168,
+ "images_checked": 5169,
  "totals": {
-  "img_total": 9753,
+  "img_total": 9762,
   "img_no_alt": 16,
   "img_no_dimensions": 564
  },
@@ -94,29 +94,29 @@
    "MerchantReturnPolicy": 5
   },
   "articles": {
-   "BreadcrumbList": 15,
-   "ListItem": 15,
+   "BreadcrumbList": 16,
+   "ListItem": 16,
    "VideoObject": 2,
-   "Organization": 15,
-   "MerchantReturnPolicy": 15,
+   "Organization": 16,
+   "MerchantReturnPolicy": 16,
    "FAQPage": 4,
    "Question": 4,
    "Answer": 4,
-   "Article": 15,
-   "Person": 15,
+   "Article": 16,
+   "Person": 16,
    "ImageObject": 7,
-   "WebPage": 15
+   "WebPage": 16
   }
  },
  "issue_counts": {
   "img_alt_missing": 6,
-  "title_long": 2,
+  "title_long": 3,
   "broken_link": 1,
   "redirected_link": 3,
   "link_unverified": 18,
   "image_not_resized": 2,
   "broken_image": 1,
-  "article_few_internal_links": 1
+  "article_few_internal_links": 2
  },
  "issues": [
   {
@@ -166,6 +166,12 @@
    "severity": "low",
    "url": "https://holohunterz.com/blogs/news/exclusive-first-look-at-the-new-squirtle-wartortle-and-blastoise-cards-in-pokemon-tcg-s",
    "detail": "67 chars"
+  },
+  {
+   "kind": "title_long",
+   "severity": "low",
+   "url": "https://holohunterz.com/blogs/news/4-uniquely-rare-psa-10-pokemon-cards-from-1997-combine-for-a-towering-126-6k-in-recent-au",
+   "detail": "68 chars"
   },
   {
    "kind": "broken_link",
@@ -308,7 +314,7 @@
   {
    "kind": "broken_image",
    "severity": "high",
-   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-dr-se-x10.webp?v=9208",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-dr-se-x10.webp?v=9220",
    "detail": "HTTP 404"
   },
   {
@@ -321,6 +327,12 @@
    "kind": "article_few_internal_links",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/news/exclusive-first-look-at-the-new-squirtle-wartortle-and-blastoise-cards-in-pokemon-tcg-s",
+   "detail": "1 links to products/collections/guides in the post body"
+  },
+  {
+   "kind": "article_few_internal_links",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/4-uniquely-rare-psa-10-pokemon-cards-from-1997-combine-for-a-towering-126-6k-in-recent-au",
    "detail": "1 links to products/collections/guides in the post body"
   }
  ],
