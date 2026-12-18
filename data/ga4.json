@@ -1,9 +1,9 @@
 {
- "updated_utc": "2026-12-18T22:02:47Z",
+ "updated_utc": "2026-12-18T22:47:48Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 4185.0,
+   "sessions": 4186.0,
    "engagedSessions": 4037.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -24,8 +24,8 @@
   },
   {
    "sessionDefaultChannelGroup": "Organic Video",
-   "sessions": 18.0,
-   "engagedSessions": 17.0,
+   "sessions": 20.0,
+   "engagedSessions": 19.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -38,7 +38,7 @@
   },
   {
    "sessionDefaultChannelGroup": "Unassigned",
-   "sessions": 6.0,
+   "sessions": 7.0,
    "engagedSessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -61,7 +61,7 @@
  "source_medium": [
   {
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4185.0,
+   "sessions": 4186.0,
    "engagedSessions": 4037.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -95,6 +95,13 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionSourceMedium": "(not set)",
+   "sessions": 4.0,
+   "engagedSessions": 0.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionSourceMedium": "bing / organic",
    "sessions": 4.0,
    "engagedSessions": 3.0,
@@ -109,21 +116,14 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionSourceMedium": "(not set)",
-   "sessions": 3.0,
-   "engagedSessions": 0.0,
+   "sessionSourceMedium": "youtube / ",
+   "sessions": 4.0,
+   "engagedSessions": 4.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
   {
    "sessionSourceMedium": "ig / social",
-   "sessions": 2.0,
-   "engagedSessions": 2.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionSourceMedium": "youtube / ",
    "sessions": 2.0,
    "engagedSessions": 2.0,
    "ecommercePurchases": 0.0,
@@ -197,7 +197,7 @@
   {
    "sessionCampaignName": "(direct)",
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4185.0,
+   "sessions": 4186.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -230,6 +230,20 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionCampaignName": "",
+   "sessionSourceMedium": "youtube / ",
+   "sessions": 4.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionCampaignName": "(not set)",
+   "sessionSourceMedium": "(not set)",
+   "sessions": 4.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "shop_app / referral",
    "sessions": 4.0,
@@ -240,20 +254,6 @@
    "sessionCampaignName": "(organic)",
    "sessionSourceMedium": "bing / organic",
    "sessions": 4.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "(not set)",
-   "sessionSourceMedium": "(not set)",
-   "sessions": 3.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "",
-   "sessionSourceMedium": "youtube / ",
-   "sessions": 2.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -637,6 +637,12 @@
    "ecommercePurchases": 0.0
   },
   {
+   "landingPagePlusQueryString": "/pages/contact?view=my-wins",
+   "sessions": 9.0,
+   "engagedSessions": 9.0,
+   "ecommercePurchases": 0.0
+  },
+  {
    "landingPagePlusQueryString": "/blogs/pokemon",
    "sessions": 8.0,
    "engagedSessions": 8.0,
@@ -662,12 +668,6 @@
   },
   {
    "landingPagePlusQueryString": "/blogs/one-piece/op-18-the-dominance-of-god-set-guide",
-   "sessions": 7.0,
-   "engagedSessions": 7.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/pages/contact?view=my-wins",
    "sessions": 7.0,
    "engagedSessions": 7.0,
    "ecommercePurchases": 0.0
@@ -819,7 +819,7 @@
   },
   {
    "date": "20261218",
-   "sessions": 5.0,
+   "sessions": 8.0,
    "totalUsers": 4.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -828,11 +828,11 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 13784.0
+   "eventCount": 13806.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4377.0
+   "eventCount": 4380.0
   },
   {
    "eventName": "first_visit",
@@ -840,7 +840,7 @@
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2562.0
+   "eventCount": 2567.0
   },
   {
    "eventName": "view_item",
@@ -852,7 +852,7 @@
   },
   {
    "eventName": "scroll",
-   "eventCount": 774.0
+   "eventCount": 779.0
   },
   {
    "eventName": "view_cart",
@@ -905,7 +905,7 @@
  ],
  "realtime_active_users": 1,
  "tracking_health": {
-  "page_view": 13784.0,
+  "page_view": 13806.0,
   "view_item": 1226.0,
   "add_to_cart": 94.0,
   "begin_checkout": 16.0,
