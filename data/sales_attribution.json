@@ -1,8 +1,8 @@
 {
- "updated_utc": "2026-12-18T22:47:52Z",
+ "updated_utc": "2026-12-18T23:38:29Z",
  "range_days": 60,
  "range_start": "2026-10-19",
- "orders_counted": 64,
+ "orders_counted": 63,
  "by_source": [
   {
    "key": "https://www.youtube.com/ (-)",
@@ -11,8 +11,8 @@
   },
   {
    "key": "direct (-)",
-   "orders": 19,
-   "revenue": 1313.83
+   "orders": 18,
+   "revenue": 1268.59
   },
   {
    "key": "direct / unknown (-)",
@@ -49,8 +49,8 @@
   },
   {
    "key": "/collections/bounty-packz",
-   "orders": 4,
-   "revenue": 194.69
+   "orders": 3,
+   "revenue": 149.45
   },
   {
    "key": "/collections/one-piece-japanese",
@@ -81,8 +81,8 @@
  "by_channel": [
   {
    "key": "Online Store",
-   "orders": 45,
-   "revenue": 4046.51
+   "orders": 44,
+   "revenue": 4001.27
   },
   {
    "key": "458571153409",
@@ -108,16 +108,11 @@
   },
   {
    "key": "live rip / break",
-   "orders": 15,
-   "revenue": 1482.34
+   "orders": 14,
+   "revenue": 1437.1
   }
  ],
  "by_day": [
-  {
-   "key": "2026-10-19",
-   "orders": 1,
-   "revenue": 45.24
-  },
   {
    "key": "2026-10-22",
    "orders": 12,
@@ -172,8 +167,8 @@
   },
   {
    "key": "https://www.youtube.com/",
-   "orders": 20,
-   "revenue": 1801.49
+   "orders": 19,
+   "revenue": 1756.25
   },
   {
    "key": "direct / unknown",
@@ -229,8 +224,8 @@
   },
   {
    "key": "Holo Hit Box [Hit Box Entry | holo-hit-box]",
-   "orders": 4,
-   "revenue": 141.27
+   "orders": 3,
+   "revenue": 126.63
   },
   {
    "key": "OP-14 - The Azure Sea's Seven (JPN) [One Piece Booster Pack | op-14-the-azure-seas-seven-booster-pack-jpn-live-ripz]",
@@ -261,11 +256,6 @@
    "key": "30th Celebration [Pokémon Booster Pack | 30th-celebration-pack]",
    "orders": 2,
    "revenue": 40.49
-  },
-  {
-   "key": "30th Celebration Mini Tin (2 Packs) [Pokémon Tin | 30th-celebration-mini-tin]",
-   "orders": 1,
-   "revenue": 30.6
   },
   {
    "key": "Gem Vol. 2 (CHN) [Pokémon Booster Pack | gem-vol-2-s-chinese-booster-pack-live-ripz]",
