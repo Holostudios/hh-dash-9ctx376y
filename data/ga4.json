@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-18T01:47:41Z",
+ "updated_utc": "2026-12-18T02:32:56Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 4184.0,
-   "engagedSessions": 4035.0,
+   "sessions": 4185.0,
+   "engagedSessions": 4037.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -31,8 +31,8 @@
   },
   {
    "sessionDefaultChannelGroup": "Organic Video",
-   "sessions": 11.0,
-   "engagedSessions": 10.0,
+   "sessions": 12.0,
+   "engagedSessions": 11.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -68,8 +68,8 @@
  "source_medium": [
   {
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4184.0,
-   "engagedSessions": 4035.0,
+   "sessions": 4185.0,
+   "engagedSessions": 4037.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -95,6 +95,13 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionSourceMedium": "youtube / ",
+   "sessions": 5.0,
+   "engagedSessions": 4.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionSourceMedium": "(not set)",
    "sessions": 4.0,
    "engagedSessions": 0.0,
@@ -112,13 +119,6 @@
    "sessionSourceMedium": "shop_app / referral",
    "sessions": 4.0,
    "engagedSessions": 4.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionSourceMedium": "youtube / ",
-   "sessions": 4.0,
-   "engagedSessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -204,7 +204,7 @@
   {
    "sessionCampaignName": "(direct)",
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4184.0,
+   "sessions": 4185.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -232,7 +232,7 @@
   {
    "sessionCampaignName": "",
    "sessionSourceMedium": "youtube / ",
-   "sessions": 4.0,
+   "sessions": 5.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -819,7 +819,7 @@
   },
   {
    "date": "20261217",
-   "sessions": 19.0,
+   "sessions": 21.0,
    "totalUsers": 12.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -828,11 +828,11 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 13720.0
+   "eventCount": 13726.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4366.0
+   "eventCount": 4368.0
   },
   {
    "eventName": "first_visit",
@@ -905,7 +905,7 @@
  ],
  "realtime_active_users": 0,
  "tracking_health": {
-  "page_view": 13720.0,
+  "page_view": 13726.0,
   "view_item": 1226.0,
   "add_to_cart": 94.0,
   "begin_checkout": 16.0,
