@@ -2,20 +2,20 @@
  "site_health": {
   "ok": true,
   "note": "",
-  "checked_utc": "2026-12-18T12:32:45Z",
-  "last_ok_utc": "2026-12-18T12:32:45Z"
+  "checked_utc": "2026-12-18T13:17:33Z",
+  "last_ok_utc": "2026-12-18T13:17:33Z"
  },
  "ga4": {
   "ok": true,
   "note": "",
-  "checked_utc": "2026-12-18T12:32:59Z",
-  "last_ok_utc": "2026-12-18T12:32:59Z"
+  "checked_utc": "2026-12-18T13:17:47Z",
+  "last_ok_utc": "2026-12-18T13:17:47Z"
  },
  "shopify": {
   "ok": true,
   "note": "",
-  "checked_utc": "2026-12-18T12:33:03Z",
-  "last_ok_utc": "2026-12-18T12:33:03Z"
+  "checked_utc": "2026-12-18T13:17:51Z",
+  "last_ok_utc": "2026-12-18T13:17:51Z"
  },
  "gsc": {
   "ok": true,
