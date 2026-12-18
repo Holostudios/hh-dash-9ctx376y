@@ -20,25 +20,25 @@
  "gsc": {
   "ok": true,
   "note": "",
-  "checked_utc": "2026-12-18T05:31:39Z",
-  "last_ok_utc": "2026-12-18T05:31:39Z"
+  "checked_utc": "2026-12-18T12:02:26Z",
+  "last_ok_utc": "2026-12-18T12:02:26Z"
  },
  "bing": {
   "ok": true,
   "note": "",
-  "checked_utc": "2026-12-18T05:31:42Z",
-  "last_ok_utc": "2026-12-18T05:31:42Z"
+  "checked_utc": "2026-12-18T12:02:29Z",
+  "last_ok_utc": "2026-12-18T12:02:29Z"
  },
  "crux": {
   "ok": true,
   "note": "Not enough real Chrome visits yet for Google's Core Web Vitals report",
-  "checked_utc": "2026-12-18T05:31:44Z",
-  "last_ok_utc": "2026-12-18T05:31:44Z"
+  "checked_utc": "2026-12-18T12:02:31Z",
+  "last_ok_utc": "2026-12-18T12:02:31Z"
  },
  "seo_audit": {
   "ok": true,
-  "note": "35 issues",
-  "checked_utc": "2026-12-18T05:37:35Z",
-  "last_ok_utc": "2026-12-18T05:37:35Z"
+  "note": "34 issues",
+  "checked_utc": "2026-12-18T12:07:34Z",
+  "last_ok_utc": "2026-12-18T12:07:34Z"
  }
 }

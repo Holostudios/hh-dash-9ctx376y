@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-18T05:37:35Z",
- "audit_generated_utc": "2026-12-18T05:31:52Z",
+ "updated_utc": "2026-12-18T12:07:34Z",
+ "audit_generated_utc": "2026-12-18T12:02:39Z",
  "pages": 184,
  "pages_by_kind": {
   "products": 119,
@@ -10,9 +10,9 @@
   "articles": 15
  },
  "links_checked": 157,
- "images_checked": 5169,
+ "images_checked": 5168,
  "totals": {
-  "img_total": 9758,
+  "img_total": 9753,
   "img_no_alt": 16,
   "img_no_dimensions": 564
  },
@@ -113,7 +113,7 @@
   "title_long": 2,
   "broken_link": 1,
   "redirected_link": 3,
-  "link_unverified": 19,
+  "link_unverified": 18,
   "image_not_resized": 2,
   "broken_image": 1,
   "article_few_internal_links": 1
@@ -123,31 +123,31 @@
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/news",
-   "detail": "3 of 74 images have no alt text"
+   "detail": "3 of 73 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/one-piece",
-   "detail": "3 of 74 images have no alt text"
+   "detail": "3 of 73 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/pokemon",
-   "detail": "3 of 74 images have no alt text"
+   "detail": "3 of 73 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/guide-previews",
-   "detail": "3 of 74 images have no alt text"
+   "detail": "3 of 73 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/lorcana",
-   "detail": "3 of 74 images have no alt text"
+   "detail": "3 of 73 images have no alt text"
   },
   {
    "kind": "title_long",
@@ -196,12 +196,6 @@
    "severity": "low",
    "url": "https://www.disneylorcana.com/",
    "detail": "redirects to https://disneylorcana.com/en/"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://www.pokemoncenter-online.com/9900000008567.html",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
   },
   {
    "kind": "link_unverified",
@@ -314,7 +308,7 @@
   {
    "kind": "broken_image",
    "severity": "high",
-   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-dr-se-x10.webp?v=9006",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-dr-se-x10.webp?v=9207",
    "detail": "HTTP 404"
   },
   {
