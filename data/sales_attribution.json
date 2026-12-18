@@ -1,8 +1,8 @@
 {
- "updated_utc": "2026-12-18T21:18:03Z",
+ "updated_utc": "2026-12-18T22:02:51Z",
  "range_days": 60,
  "range_start": "2026-10-19",
- "orders_counted": 63,
+ "orders_counted": 64,
  "by_source": [
   {
    "key": "https://www.youtube.com/ (-)",
@@ -16,7 +16,7 @@
   },
   {
    "key": "direct / unknown (-)",
-   "orders": 19,
+   "orders": 20,
    "revenue": 201.19
   },
   {
@@ -44,7 +44,7 @@
   },
   {
    "key": "(unknown)",
-   "orders": 19,
+   "orders": 20,
    "revenue": 201.19
   },
   {
@@ -93,12 +93,17 @@
    "key": "Shop",
    "orders": 1,
    "revenue": 30.15
+  },
+  {
+   "key": "shopify_draft_order",
+   "orders": 1,
+   "revenue": 0.0
   }
  ],
  "by_sale_type": [
   {
    "key": "sealed / other",
-   "orders": 48,
+   "orders": 49,
    "revenue": 2686.33
   },
   {
@@ -155,7 +160,7 @@
   },
   {
    "key": "2026-12-18",
-   "orders": 5,
+   "orders": 6,
    "revenue": 92.0
   }
  ],
@@ -172,7 +177,7 @@
   },
   {
    "key": "direct / unknown",
-   "orders": 19,
+   "orders": 20,
    "revenue": 201.19
   },
   {
@@ -321,6 +326,11 @@
    "key": "HH TEST - Fraud Shield LOW path (do not ship) [- | -]",
    "orders": 1,
    "revenue": 1.0
+  },
+  {
+   "key": "HH TEST - competitor email check (do not ship) [- | -]",
+   "orders": 1,
+   "revenue": 0.0
   },
   {
    "key": "TEST - held bag (do not ship) [- | -]",
