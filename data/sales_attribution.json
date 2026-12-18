@@ -1,8 +1,8 @@
 {
- "updated_utc": "2026-12-18T19:02:54Z",
+ "updated_utc": "2026-12-18T19:47:50Z",
  "range_days": 60,
  "range_start": "2026-10-19",
- "orders_counted": 58,
+ "orders_counted": 63,
  "by_source": [
   {
    "key": "https://www.youtube.com/ (-)",
@@ -15,14 +15,14 @@
    "revenue": 1313.83
   },
   {
+   "key": "direct / unknown (-)",
+   "orders": 19,
+   "revenue": 201.19
+  },
+  {
    "key": "https://shopify.com/ (-)",
    "orders": 1,
    "revenue": 176.99
-  },
-  {
-   "key": "direct / unknown (-)",
-   "orders": 14,
-   "revenue": 109.19
   },
   {
    "key": "google (seo)",
@@ -43,6 +43,11 @@
    "revenue": 431.36
   },
   {
+   "key": "(unknown)",
+   "orders": 19,
+   "revenue": 201.19
+  },
+  {
    "key": "/collections/bounty-packz",
    "orders": 4,
    "revenue": 194.69
@@ -51,11 +56,6 @@
    "key": "/collections/one-piece-japanese",
    "orders": 2,
    "revenue": 117.35
-  },
-  {
-   "key": "(unknown)",
-   "orders": 14,
-   "revenue": 109.19
   },
   {
    "key": "/collections/pokemon-packs-live-openings",
@@ -85,21 +85,21 @@
    "revenue": 4046.51
   },
   {
+   "key": "458571153409",
+   "orders": 17,
+   "revenue": 92.01
+  },
+  {
    "key": "Shop",
    "orders": 1,
    "revenue": 30.15
-  },
-  {
-   "key": "458571153409",
-   "orders": 12,
-   "revenue": 0.01
   }
  ],
  "by_sale_type": [
   {
    "key": "sealed / other",
-   "orders": 43,
-   "revenue": 2594.33
+   "orders": 48,
+   "revenue": 2686.33
   },
   {
    "key": "live rip / break",
@@ -152,6 +152,11 @@
    "key": "2026-12-17",
    "orders": 12,
    "revenue": 0.01
+  },
+  {
+   "key": "2026-12-18",
+   "orders": 5,
+   "revenue": 92.0
   }
  ],
  "by_first_touch": [
@@ -167,8 +172,8 @@
   },
   {
    "key": "direct / unknown",
-   "orders": 14,
-   "revenue": 109.19
+   "orders": 19,
+   "revenue": 201.19
   },
   {
    "key": "yahoo",
@@ -243,6 +248,11 @@
    "revenue": 54.99
   },
   {
+   "key": "HH TEST - Refund minus fees check [- | -]",
+   "orders": 1,
+   "revenue": 50.0
+  },
+  {
    "key": "30th Celebration [Pokémon Booster Pack | 30th-celebration-pack]",
    "orders": 2,
    "revenue": 40.49
@@ -278,6 +288,16 @@
    "revenue": 22.95
   },
   {
+   "key": "HH TEST - competitor refund check 2 [- | -]",
+   "orders": 1,
+   "revenue": 20.0
+  },
+  {
+   "key": "HH TEST - refund email check [- | -]",
+   "orders": 1,
+   "revenue": 20.0
+  },
+  {
    "key": "Duck Race $1,000 Sealed Bundle! [Duck Race Entry | duck-race-sealed-bundle]",
    "orders": 2,
    "revenue": 19.98
@@ -291,6 +311,16 @@
    "key": "Shipping Insurance (USA) [Shipping Insurance | shipping-insurance]",
    "orders": 4,
    "revenue": 8.75
+  },
+  {
+   "key": "HH TEST - Fraud Shield MEDIUM path (do not ship) [- | -]",
+   "orders": 1,
+   "revenue": 1.0
+  },
+  {
+   "key": "HH TEST - Fraud Shield LOW path (do not ship) [- | -]",
+   "orders": 1,
+   "revenue": 1.0
   },
   {
    "key": "TEST - held bag (do not ship) [- | -]",
