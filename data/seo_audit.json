@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-18T19:38:51Z",
- "audit_generated_utc": "2026-12-18T19:32:45Z",
+ "updated_utc": "2026-12-18T22:12:34Z",
+ "audit_generated_utc": "2026-12-18T22:06:55Z",
  "pages": 185,
  "pages_by_kind": {
   "products": 119,
@@ -113,7 +113,7 @@
   "title_long": 3,
   "broken_link": 1,
   "redirected_link": 3,
-  "link_unverified": 18,
+  "link_unverified": 1,
   "image_not_resized": 2,
   "broken_image": 1,
   "article_few_internal_links": 2
@@ -204,108 +204,6 @@
    "detail": "redirects to https://disneylorcana.com/en/"
   },
   {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Emerald_Version",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Evolution_Special_II",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Evolution_Special_III",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Delta_Episode",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Rayquaza_ex_(Delta_Reign_84)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Storm_Emeralda_(TCG)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Delta_Reign_(TCG)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Legendary_Summit_(Delta_Reign_96)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Legendary_Pyroduct_(Delta_Reign_94)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Rayquaza_Cap_(Delta_Reign_100)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Kyogre_(Delta_Reign_26)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Zinnia's_Trust_(Delta_Reign_103)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Talonflame_ex_(Delta_Reign_88)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Aarune_(Delta_Reign_89)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Groudon_(Delta_Reign_53)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Legendary_Trench_(Delta_Reign_98)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
    "kind": "image_not_resized",
    "severity": "med",
    "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-bh-aura-pack-jp.webp?v=93772688585554528761797161609",
@@ -314,7 +212,7 @@
   {
    "kind": "broken_image",
    "severity": "high",
-   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-dr-se-x10.webp?v=9220",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-dr-se-x10.webp?v=9336",
    "detail": "HTTP 404"
   },
   {
