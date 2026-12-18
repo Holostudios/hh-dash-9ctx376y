@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-18T20:28:07Z",
+ "updated_utc": "2026-12-18T21:17:57Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
@@ -24,8 +24,8 @@
   },
   {
    "sessionDefaultChannelGroup": "Organic Video",
-   "sessions": 17.0,
-   "engagedSessions": 16.0,
+   "sessions": 18.0,
+   "engagedSessions": 17.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -123,6 +123,13 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionSourceMedium": "youtube / ",
+   "sessions": 2.0,
+   "engagedSessions": 2.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionSourceMedium": "youtube.com / referral",
    "sessions": 2.0,
    "engagedSessions": 2.0,
@@ -159,13 +166,6 @@
   },
   {
    "sessionSourceMedium": "search.brave.com / referral",
-   "sessions": 1.0,
-   "engagedSessions": 1.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionSourceMedium": "youtube / ",
    "sessions": 1.0,
    "engagedSessions": 1.0,
    "ecommercePurchases": 0.0,
@@ -251,6 +251,13 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionCampaignName": "",
+   "sessionSourceMedium": "youtube / ",
+   "sessions": 2.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionCampaignName": "(referral)",
    "sessionSourceMedium": "ig / social",
    "sessions": 2.0,
@@ -261,13 +268,6 @@
    "sessionCampaignName": "(referral)",
    "sessionSourceMedium": "youtube.com / referral",
    "sessions": 2.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "",
-   "sessionSourceMedium": "youtube / ",
-   "sessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -338,8 +338,8 @@
  "landing_pages": [
   {
    "landingPagePlusQueryString": "/",
-   "sessions": 485.0,
-   "engagedSessions": 479.0,
+   "sessions": 486.0,
+   "engagedSessions": 480.0,
    "ecommercePurchases": 2.0
   },
   {
@@ -542,8 +542,8 @@
   },
   {
    "landingPagePlusQueryString": "/blogs/news",
-   "sessions": 54.0,
-   "engagedSessions": 47.0,
+   "sessions": 55.0,
+   "engagedSessions": 48.0,
    "ecommercePurchases": 1.0
   },
   {
@@ -819,8 +819,8 @@
   },
   {
    "date": "20261218",
-   "sessions": 3.0,
-   "totalUsers": 3.0,
+   "sessions": 5.0,
+   "totalUsers": 4.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   }
@@ -828,19 +828,19 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 13778.0
+   "eventCount": 13784.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4375.0
+   "eventCount": 4377.0
   },
   {
    "eventName": "first_visit",
-   "eventCount": 4171.0
+   "eventCount": 4172.0
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2559.0
+   "eventCount": 2562.0
   },
   {
    "eventName": "view_item",
@@ -903,9 +903,9 @@
    "eventCount": 4.0
   }
  ],
- "realtime_active_users": 1,
+ "realtime_active_users": 0,
  "tracking_health": {
-  "page_view": 13778.0,
+  "page_view": 13784.0,
   "view_item": 1226.0,
   "add_to_cart": 94.0,
   "begin_checkout": 16.0,
