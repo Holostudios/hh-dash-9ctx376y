@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-18T06:32:59Z",
+ "updated_utc": "2026-12-18T07:17:56Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
@@ -31,8 +31,8 @@
   },
   {
    "sessionDefaultChannelGroup": "Organic Video",
-   "sessions": 12.0,
-   "engagedSessions": 11.0,
+   "sessions": 13.0,
+   "engagedSessions": 12.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -95,16 +95,16 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionSourceMedium": "(not set)",
-   "sessions": 5.0,
-   "engagedSessions": 0.0,
+   "sessionSourceMedium": "youtube / ",
+   "sessions": 6.0,
+   "engagedSessions": 5.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
   {
-   "sessionSourceMedium": "youtube / ",
+   "sessionSourceMedium": "(not set)",
    "sessions": 5.0,
-   "engagedSessions": 4.0,
+   "engagedSessions": 0.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -232,7 +232,7 @@
   {
    "sessionCampaignName": "",
    "sessionSourceMedium": "youtube / ",
-   "sessions": 5.0,
+   "sessions": 6.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -650,6 +650,12 @@
    "ecommercePurchases": 0.0
   },
   {
+   "landingPagePlusQueryString": "/pages/contact?view=my-wins",
+   "sessions": 8.0,
+   "engagedSessions": 5.0,
+   "ecommercePurchases": 0.0
+  },
+  {
    "landingPagePlusQueryString": "/products/ascended-heroes-1",
    "sessions": 8.0,
    "engagedSessions": 5.0,
@@ -671,12 +677,6 @@
    "landingPagePlusQueryString": "/blogs/one-piece/op-18-the-dominance-of-god-set-guide",
    "sessions": 7.0,
    "engagedSessions": 7.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/pages/contact?view=my-wins",
-   "sessions": 7.0,
-   "engagedSessions": 4.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -819,7 +819,7 @@
   },
   {
    "date": "20261217",
-   "sessions": 21.0,
+   "sessions": 22.0,
    "totalUsers": 12.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -828,11 +828,11 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 13740.0
+   "eventCount": 13742.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4368.0
+   "eventCount": 4369.0
   },
   {
    "eventName": "first_visit",
@@ -905,7 +905,7 @@
  ],
  "realtime_active_users": 0,
  "tracking_health": {
-  "page_view": 13740.0,
+  "page_view": 13742.0,
   "view_item": 1226.0,
   "add_to_cart": 94.0,
   "begin_checkout": 16.0,
