@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-18T11:02:47Z",
+ "updated_utc": "2026-12-18T11:47:47Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
@@ -38,7 +38,7 @@
   },
   {
    "sessionDefaultChannelGroup": "Unassigned",
-   "sessions": 9.0,
+   "sessions": 10.0,
    "engagedSessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -103,7 +103,7 @@
   },
   {
    "sessionSourceMedium": "(not set)",
-   "sessions": 6.0,
+   "sessions": 7.0,
    "engagedSessions": 0.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -239,7 +239,7 @@
   {
    "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "(not set)",
-   "sessions": 6.0,
+   "sessions": 7.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -549,7 +549,7 @@
   },
   {
    "landingPagePlusQueryString": "/blogs/news",
-   "sessions": 53.0,
+   "sessions": 54.0,
    "engagedSessions": 47.0,
    "ecommercePurchases": 1.0
   },
@@ -826,8 +826,8 @@
   },
   {
    "date": "20261218",
-   "sessions": 2.0,
-   "totalUsers": 2.0,
+   "sessions": 3.0,
+   "totalUsers": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   }
@@ -835,19 +835,19 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 13772.0
+   "eventCount": 13778.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4374.0
+   "eventCount": 4375.0
   },
   {
    "eventName": "first_visit",
-   "eventCount": 4170.0
+   "eventCount": 4171.0
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2558.0
+   "eventCount": 2559.0
   },
   {
    "eventName": "view_item",
@@ -855,7 +855,7 @@
   },
   {
    "eventName": "view_item_list",
-   "eventCount": 951.0
+   "eventCount": 952.0
   },
   {
    "eventName": "scroll",
@@ -912,7 +912,7 @@
  ],
  "realtime_active_users": 0,
  "tracking_health": {
-  "page_view": 13772.0,
+  "page_view": 13778.0,
   "view_item": 1226.0,
   "add_to_cart": 94.0,
   "begin_checkout": 16.0,
