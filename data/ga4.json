@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-18T19:47:47Z",
+ "updated_utc": "2026-12-18T20:28:07Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
@@ -17,8 +17,8 @@
   },
   {
    "sessionDefaultChannelGroup": "Organic Search",
-   "sessions": 50.0,
-   "engagedSessions": 47.0,
+   "sessions": 52.0,
+   "engagedSessions": 49.0,
    "ecommercePurchases": 1.0,
    "purchaseRevenue": 0.0
   },
@@ -38,15 +38,8 @@
   },
   {
    "sessionDefaultChannelGroup": "Unassigned",
-   "sessions": 10.0,
+   "sessions": 6.0,
    "engagedSessions": 3.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionDefaultChannelGroup": "Cross-network",
-   "sessions": 2.0,
-   "engagedSessions": 2.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -82,8 +75,8 @@
   },
   {
    "sessionSourceMedium": "google / organic",
-   "sessions": 46.0,
-   "engagedSessions": 44.0,
+   "sessions": 48.0,
+   "engagedSessions": 46.0,
    "ecommercePurchases": 1.0,
    "purchaseRevenue": 0.0
   },
@@ -95,16 +88,9 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionSourceMedium": "youtube / ",
-   "sessions": 10.0,
-   "engagedSessions": 9.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionSourceMedium": "(not set)",
-   "sessions": 7.0,
-   "engagedSessions": 0.0,
+   "sessionSourceMedium": "youtube / (not set)",
+   "sessions": 12.0,
+   "engagedSessions": 11.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -123,16 +109,9 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionSourceMedium": "youtube / (not set)",
+   "sessionSourceMedium": "(not set)",
    "sessions": 3.0,
-   "engagedSessions": 3.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionSourceMedium": "(data not available)",
-   "sessions": 2.0,
-   "engagedSessions": 2.0,
+   "engagedSessions": 0.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -186,6 +165,20 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionSourceMedium": "youtube / ",
+   "sessions": 1.0,
+   "engagedSessions": 1.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionSourceMedium": "youtube / (none)",
+   "sessions": 1.0,
+   "engagedSessions": 1.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionSourceMedium": "youtube / desc",
    "sessions": 1.0,
    "engagedSessions": 1.0,
@@ -218,7 +211,7 @@
   {
    "sessionCampaignName": "(organic)",
    "sessionSourceMedium": "google / organic",
-   "sessions": 45.0,
+   "sessions": 47.0,
    "ecommercePurchases": 1.0,
    "purchaseRevenue": 0.0
   },
@@ -230,16 +223,9 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionCampaignName": "",
-   "sessionSourceMedium": "youtube / ",
-   "sessions": 10.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
    "sessionCampaignName": "(not set)",
-   "sessionSourceMedium": "(not set)",
-   "sessions": 7.0,
+   "sessionSourceMedium": "youtube / (not set)",
+   "sessions": 12.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -259,15 +245,8 @@
   },
   {
    "sessionCampaignName": "(not set)",
-   "sessionSourceMedium": "youtube / (not set)",
+   "sessionSourceMedium": "(not set)",
    "sessions": 3.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "(cross-network)",
-   "sessionSourceMedium": "(data not available)",
-   "sessions": 2.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -282,6 +261,20 @@
    "sessionCampaignName": "(referral)",
    "sessionSourceMedium": "youtube.com / referral",
    "sessions": 2.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionCampaignName": "",
+   "sessionSourceMedium": "youtube / ",
+   "sessions": 1.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionCampaignName": "(direct)",
+   "sessionSourceMedium": "youtube / (none)",
+   "sessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -345,7 +338,7 @@
  "landing_pages": [
   {
    "landingPagePlusQueryString": "/",
-   "sessions": 486.0,
+   "sessions": 485.0,
    "engagedSessions": 479.0,
    "ecommercePurchases": 2.0
   },
@@ -596,6 +589,12 @@
    "ecommercePurchases": 0.0
   },
   {
+   "landingPagePlusQueryString": "(not set)",
+   "sessions": 19.0,
+   "engagedSessions": 1.0,
+   "ecommercePurchases": 0.0
+  },
+  {
    "landingPagePlusQueryString": "/blogs/news/how-to-play-disney-lorcana",
    "sessions": 19.0,
    "engagedSessions": 15.0,
@@ -605,12 +604,6 @@
    "landingPagePlusQueryString": "/blogs/news/how-to-play-one-piece-card-game",
    "sessions": 18.0,
    "engagedSessions": 15.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "(not set)",
-   "sessions": 17.0,
-   "engagedSessions": 1.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -635,12 +628,6 @@
    "landingPagePlusQueryString": "/collections/pokemon-packs-live-openings",
    "sessions": 11.0,
    "engagedSessions": 10.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/pages/contact?view=my-wins",
-   "sessions": 10.0,
-   "engagedSessions": 7.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -675,6 +662,12 @@
   },
   {
    "landingPagePlusQueryString": "/blogs/one-piece/op-18-the-dominance-of-god-set-guide",
+   "sessions": 7.0,
+   "engagedSessions": 7.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/pages/contact?view=my-wins",
    "sessions": 7.0,
    "engagedSessions": 7.0,
    "ecommercePurchases": 0.0
