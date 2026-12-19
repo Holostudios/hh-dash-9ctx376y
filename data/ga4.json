@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-19T12:17:45Z",
+ "updated_utc": "2026-12-19T13:02:49Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
@@ -24,8 +24,8 @@
   },
   {
    "sessionDefaultChannelGroup": "Organic Video",
-   "sessions": 23.0,
-   "engagedSessions": 22.0,
+   "sessions": 24.0,
+   "engagedSessions": 23.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -96,8 +96,8 @@
   },
   {
    "sessionSourceMedium": "youtube / ",
-   "sessions": 7.0,
-   "engagedSessions": 7.0,
+   "sessions": 8.0,
+   "engagedSessions": 8.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -232,7 +232,7 @@
   {
    "sessionCampaignName": "",
    "sessionSourceMedium": "youtube / ",
-   "sessions": 7.0,
+   "sessions": 8.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -625,15 +625,15 @@
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/collections/pokemon-packs-live-openings",
-   "sessions": 11.0,
-   "engagedSessions": 10.0,
+   "landingPagePlusQueryString": "/pages/contact?view=my-wins",
+   "sessions": 12.0,
+   "engagedSessions": 12.0,
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/pages/contact?view=my-wins",
+   "landingPagePlusQueryString": "/collections/pokemon-packs-live-openings",
    "sessions": 11.0,
-   "engagedSessions": 11.0,
+   "engagedSessions": 10.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -823,16 +823,23 @@
    "totalUsers": 5.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
+  },
+  {
+   "date": "20261219",
+   "sessions": 1.0,
+   "totalUsers": 1.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
   }
  ],
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 13816.0
+   "eventCount": 13818.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4384.0
+   "eventCount": 4385.0
   },
   {
    "eventName": "first_visit",
@@ -852,7 +859,7 @@
   },
   {
    "eventName": "scroll",
-   "eventCount": 780.0
+   "eventCount": 781.0
   },
   {
    "eventName": "view_cart",
@@ -905,7 +912,7 @@
  ],
  "realtime_active_users": 0,
  "tracking_health": {
-  "page_view": 13816.0,
+  "page_view": 13818.0,
   "view_item": 1226.0,
   "add_to_cart": 94.0,
   "begin_checkout": 16.0,
