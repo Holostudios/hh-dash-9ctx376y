@@ -1,52 +1,52 @@
 {
- "updated_utc": "2026-12-19T04:17:33Z",
+ "updated_utc": "2026-12-19T04:56:55Z",
  "checks": [
   {
    "path": "/",
    "status": 200,
-   "seconds": 0.44
+   "seconds": 0.29
   },
   {
    "path": "/sitemap.xml",
    "status": 200,
-   "seconds": 0.11
+   "seconds": 0.13
   },
   {
    "path": "/robots.txt",
    "status": 200,
-   "seconds": 0.16,
+   "seconds": 0.13,
    "lists_image_sitemap": true
   },
   {
    "path": "/image-sitemap.xml",
    "status": 200,
-   "seconds": 0.27,
+   "seconds": 0.29,
    "images": 6054
   },
   {
    "path": "/llms.txt",
    "status": 200,
-   "seconds": 0.17
+   "seconds": 0.1
   },
   {
    "path": "/blogs/news",
    "status": 200,
-   "seconds": 0.7
+   "seconds": 0.67
   },
   {
    "path": "/blogs/pokemon",
    "status": 200,
-   "seconds": 0.47
+   "seconds": 0.26
   },
   {
    "path": "/blogs/one-piece",
    "status": 200,
-   "seconds": 0.28
+   "seconds": 0.48
   },
   {
    "path": "/collections/all",
    "status": 200,
-   "seconds": 0.44
+   "seconds": 0.39
   }
  ]
 }
