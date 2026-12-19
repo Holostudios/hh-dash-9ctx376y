@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-19T19:45:29Z",
+ "updated_utc": "2026-12-19T20:32:44Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
    "sessions": 4194.0,
-   "engagedSessions": 4048.0,
+   "engagedSessions": 4049.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -38,7 +38,7 @@
   },
   {
    "sessionDefaultChannelGroup": "Unassigned",
-   "sessions": 7.0,
+   "sessions": 5.0,
    "engagedSessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -62,7 +62,7 @@
   {
    "sessionSourceMedium": "(direct) / (none)",
    "sessions": 4194.0,
-   "engagedSessions": 4048.0,
+   "engagedSessions": 4049.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -81,30 +81,16 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionSourceMedium": "youtube / (not set)",
+   "sessions": 19.0,
+   "engagedSessions": 18.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionSourceMedium": "chatgpt.com / ai-assistant",
    "sessions": 16.0,
    "engagedSessions": 16.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionSourceMedium": "youtube / (not set)",
-   "sessions": 12.0,
-   "engagedSessions": 11.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionSourceMedium": "youtube / ",
-   "sessions": 9.0,
-   "engagedSessions": 9.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionSourceMedium": "(not set)",
-   "sessions": 4.0,
-   "engagedSessions": 0.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -123,7 +109,21 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionSourceMedium": "(not set)",
+   "sessions": 2.0,
+   "engagedSessions": 0.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionSourceMedium": "ig / social",
+   "sessions": 2.0,
+   "engagedSessions": 2.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionSourceMedium": "youtube / ",
    "sessions": 2.0,
    "engagedSessions": 2.0,
    "ecommercePurchases": 0.0,
@@ -216,30 +216,16 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionCampaignName": "(not set)",
+   "sessionSourceMedium": "youtube / (not set)",
+   "sessions": 19.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionCampaignName": "(ai-assistant)",
    "sessionSourceMedium": "chatgpt.com / ai-assistant",
    "sessions": 16.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "(not set)",
-   "sessionSourceMedium": "youtube / (not set)",
-   "sessions": 12.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "",
-   "sessionSourceMedium": "youtube / ",
-   "sessions": 9.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "(not set)",
-   "sessionSourceMedium": "(not set)",
-   "sessions": 4.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -254,6 +240,20 @@
    "sessionCampaignName": "(organic)",
    "sessionSourceMedium": "bing / organic",
    "sessions": 4.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionCampaignName": "",
+   "sessionSourceMedium": "youtube / ",
+   "sessions": 2.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionCampaignName": "(not set)",
+   "sessionSourceMedium": "(not set)",
+   "sessions": 2.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -542,7 +542,7 @@
   },
   {
    "landingPagePlusQueryString": "/blogs/news",
-   "sessions": 57.0,
+   "sessions": 56.0,
    "engagedSessions": 50.0,
    "ecommercePurchases": 1.0
   },
@@ -590,7 +590,7 @@
   },
   {
    "landingPagePlusQueryString": "(not set)",
-   "sessions": 19.0,
+   "sessions": 20.0,
    "engagedSessions": 1.0,
    "ecommercePurchases": 0.0
   },
