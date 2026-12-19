@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19T12:28:54Z",
- "audit_generated_utc": "2026-12-19T12:23:34Z",
+ "updated_utc": "2026-12-19T19:09:05Z",
+ "audit_generated_utc": "2026-12-19T19:02:42Z",
  "pages": 186,
  "pages_by_kind": {
   "products": 119,
@@ -10,9 +10,9 @@
   "articles": 17
  },
  "links_checked": 193,
- "images_checked": 5180,
+ "images_checked": 5179,
  "totals": {
-  "img_total": 9776,
+  "img_total": 9771,
   "img_no_alt": 28,
   "img_no_dimensions": 543
  },
@@ -111,9 +111,9 @@
  "issue_counts": {
   "img_alt_missing": 7,
   "title_long": 3,
-  "broken_link": 3,
+  "broken_link": 1,
   "redirected_link": 4,
-  "link_unverified": 1,
+  "link_unverified": 20,
   "image_not_resized": 11,
   "article_few_internal_links": 3,
   "dead_ranked_url": 1
@@ -129,31 +129,31 @@
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/news",
-   "detail": "3 of 75 images have no alt text"
+   "detail": "3 of 74 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/one-piece",
-   "detail": "3 of 75 images have no alt text"
+   "detail": "3 of 74 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/pokemon",
-   "detail": "3 of 75 images have no alt text"
+   "detail": "3 of 74 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/guide-previews",
-   "detail": "3 of 75 images have no alt text"
+   "detail": "3 of 74 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/lorcana",
-   "detail": "3 of 75 images have no alt text"
+   "detail": "3 of 74 images have no alt text"
   },
   {
    "kind": "title_long",
@@ -210,16 +210,118 @@
    "detail": "redirects to https://disneylorcana.com/en/"
   },
   {
-   "kind": "broken_link",
-   "severity": "high",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Kyogre_(MEP_Promo_117",
-   "detail": "HTTP 404 on 1 page(s), e.g. ['https://holohunterz.com/blogs/pokemon/delta-reign-set-guide-v-next']"
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Emerald_Version",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
   },
   {
-   "kind": "broken_link",
-   "severity": "high",
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Evolution_Special_II",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Evolution_Special_III",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Delta_Episode",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Rayquaza_ex_(Delta_Reign_84)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Storm_Emeralda_(TCG)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Delta_Reign_(TCG)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Legendary_Summit_(Delta_Reign_96)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Legendary_Pyroduct_(Delta_Reign_94)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Rayquaza_Cap_(Delta_Reign_100)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Kyogre_(Delta_Reign_26)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Zinnia's_Trust_(Delta_Reign_103)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Talonflame_ex_(Delta_Reign_88)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Aarune_(Delta_Reign_89)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Groudon_(Delta_Reign_53)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Kyogre_(MEP_Promo_117",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
    "url": "https://bulbapedia.bulbagarden.net/wiki/Delta_Reign_(TCG",
-   "detail": "HTTP 404 on 1 page(s), e.g. ['https://holohunterz.com/blogs/pokemon/delta-reign-set-guide-v-next']"
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Legendary_Trench_(Delta_Reign_98)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
   },
   {
    "kind": "redirected_link",
@@ -318,5 +420,5 @@
    "detail": "404 but Google showed it 4 times in 28 days; 301 it to the live page"
   }
  ],
- "score": 96.0
+ "score": 97.0
 }
