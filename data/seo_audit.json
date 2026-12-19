@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-18T22:12:34Z",
- "audit_generated_utc": "2026-12-18T22:06:55Z",
+ "updated_utc": "2026-12-19T04:53:28Z",
+ "audit_generated_utc": "2026-12-19T04:47:45Z",
  "pages": 185,
  "pages_by_kind": {
   "products": 119,
@@ -9,12 +9,12 @@
   "blogs": 5,
   "articles": 16
  },
- "links_checked": 157,
- "images_checked": 5169,
+ "links_checked": 194,
+ "images_checked": 5161,
  "totals": {
-  "img_total": 9762,
+  "img_total": 9741,
   "img_no_alt": 16,
-  "img_no_dimensions": 564
+  "img_no_dimensions": 543
  },
  "endpoints": {
   "/robots.txt": {
@@ -88,15 +88,15 @@
   "blogs": {
    "Blog": 5,
    "Organization": 5,
-   "BlogPosting": 4,
+   "BlogPosting": 3,
    "ItemList": 5,
-   "ListItem": 4,
+   "ListItem": 3,
    "MerchantReturnPolicy": 5
   },
   "articles": {
    "BreadcrumbList": 16,
    "ListItem": 16,
-   "VideoObject": 2,
+   "VideoObject": 1,
    "Organization": 16,
    "MerchantReturnPolicy": 16,
    "FAQPage": 4,
@@ -111,11 +111,10 @@
  "issue_counts": {
   "img_alt_missing": 6,
   "title_long": 3,
-  "broken_link": 1,
-  "redirected_link": 3,
+  "broken_link": 3,
+  "redirected_link": 4,
   "link_unverified": 1,
-  "image_not_resized": 2,
-  "broken_image": 1,
+  "image_not_resized": 11,
   "article_few_internal_links": 2
  },
  "issues": [
@@ -159,7 +158,7 @@
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/pokemon/pokemon-30th-celebration-set-guide",
-   "detail": "1 of 230 images have no alt text"
+   "detail": "1 of 237 images have no alt text"
   },
   {
    "kind": "title_long",
@@ -204,16 +203,82 @@
    "detail": "redirects to https://disneylorcana.com/en/"
   },
   {
-   "kind": "image_not_resized",
-   "severity": "med",
-   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-bh-aura-pack-jp.webp?v=93772688585554528761797161609",
-   "detail": "643 KB full-size file on 5 page(s); add &width= so the CDN resizes it"
+   "kind": "broken_link",
+   "severity": "high",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Kyogre_(MEP_Promo_117",
+   "detail": "HTTP 404 on 1 page(s), e.g. ['https://holohunterz.com/blogs/pokemon/delta-reign-set-guide-v-next']"
   },
   {
-   "kind": "broken_image",
+   "kind": "broken_link",
    "severity": "high",
-   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-dr-se-x10.webp?v=9336",
-   "detail": "HTTP 404"
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Delta_Reign_(TCG",
+   "detail": "HTTP 404 on 1 page(s), e.g. ['https://holohunterz.com/blogs/pokemon/delta-reign-set-guide-v-next']"
+  },
+  {
+   "kind": "redirected_link",
+   "severity": "low",
+   "url": "https://billsarchive.com/articles/30th-celebration-pull-rates.html",
+   "detail": "redirects to https://billsarchive.com/30th-celebration.html#pull-rates"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-bh-aura-pack-jp.webp?v=144126317410558225231797649740",
+   "detail": "650 KB full-size file on 5 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-guide-prod-op18-dp13.webp",
+   "detail": "506 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-guide-prod-30th-booster-bundle.webp",
+   "detail": "525 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-guide-prod-30th-etb.webp",
+   "detail": "577 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-guide-prod-30th-pc-etb.webp",
+   "detail": "576 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-guide-prod-30th-poster.webp",
+   "detail": "646 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-guide-prod-30th-ex-box.webp",
+   "detail": "566 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-guide-prod-30th-figure.webp",
+   "detail": "786 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-guide-prod-30th-ditto.webp",
+   "detail": "720 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://cdn.shopify.com/s/files/1/0886/7463/2043/files/hh-guide-prod-30th-battle-deck.webp",
+   "detail": "875 KB full-size file on 1 page(s); add &width= so the CDN resizes it"
   },
   {
    "kind": "image_not_resized",
@@ -234,5 +299,5 @@
    "detail": "1 links to products/collections/guides in the post body"
   }
  ],
- "score": 98.0
+ "score": 97.0
 }
