@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-19T16:32:46Z",
+ "updated_utc": "2026-12-19T17:17:53Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 4193.0,
-   "engagedSessions": 4047.0,
+   "sessions": 4194.0,
+   "engagedSessions": 4048.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -24,8 +24,8 @@
   },
   {
    "sessionDefaultChannelGroup": "Organic Video",
-   "sessions": 24.0,
-   "engagedSessions": 23.0,
+   "sessions": 25.0,
+   "engagedSessions": 24.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -61,8 +61,8 @@
  "source_medium": [
   {
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4193.0,
-   "engagedSessions": 4047.0,
+   "sessions": 4194.0,
+   "engagedSessions": 4048.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -96,8 +96,8 @@
   },
   {
    "sessionSourceMedium": "youtube / ",
-   "sessions": 8.0,
-   "engagedSessions": 8.0,
+   "sessions": 9.0,
+   "engagedSessions": 9.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -197,7 +197,7 @@
   {
    "sessionCampaignName": "(direct)",
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4193.0,
+   "sessions": 4194.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -232,7 +232,7 @@
   {
    "sessionCampaignName": "",
    "sessionSourceMedium": "youtube / ",
-   "sessions": 8.0,
+   "sessions": 9.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -338,8 +338,8 @@
  "landing_pages": [
   {
    "landingPagePlusQueryString": "/",
-   "sessions": 486.0,
-   "engagedSessions": 480.0,
+   "sessions": 487.0,
+   "engagedSessions": 481.0,
    "ecommercePurchases": 2.0
   },
   {
@@ -613,6 +613,12 @@
    "ecommercePurchases": 0.0
   },
   {
+   "landingPagePlusQueryString": "/pages/contact?view=my-wins",
+   "sessions": 13.0,
+   "engagedSessions": 13.0,
+   "ecommercePurchases": 0.0
+  },
+  {
    "landingPagePlusQueryString": "/collections/english-one-piece-live-ripz",
    "sessions": 12.0,
    "engagedSessions": 8.0,
@@ -622,12 +628,6 @@
    "landingPagePlusQueryString": "/collections/english-pokemon-bundles",
    "sessions": 12.0,
    "engagedSessions": 7.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/pages/contact?view=my-wins",
-   "sessions": 12.0,
-   "engagedSessions": 12.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -826,8 +826,8 @@
   },
   {
    "date": "20261219",
-   "sessions": 7.0,
-   "totalUsers": 7.0,
+   "sessions": 9.0,
+   "totalUsers": 8.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   }
@@ -835,19 +835,19 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 13828.0
+   "eventCount": 13846.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4391.0
+   "eventCount": 4393.0
   },
   {
    "eventName": "first_visit",
-   "eventCount": 4178.0
+   "eventCount": 4179.0
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2573.0
+   "eventCount": 2583.0
   },
   {
    "eventName": "view_item",
@@ -855,11 +855,11 @@
   },
   {
    "eventName": "view_item_list",
-   "eventCount": 952.0
+   "eventCount": 954.0
   },
   {
    "eventName": "scroll",
-   "eventCount": 786.0
+   "eventCount": 788.0
   },
   {
    "eventName": "view_cart",
@@ -912,7 +912,7 @@
  ],
  "realtime_active_users": 0,
  "tracking_health": {
-  "page_view": 13828.0,
+  "page_view": 13846.0,
   "view_item": 1226.0,
   "add_to_cart": 94.0,
   "begin_checkout": 16.0,
