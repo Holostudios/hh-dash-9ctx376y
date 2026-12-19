@@ -1,19 +1,19 @@
 {
- "updated_utc": "2026-12-19T05:28:07Z",
- "audit_generated_utc": "2026-12-19T05:22:59Z",
- "pages": 185,
+ "updated_utc": "2026-12-19T12:08:12Z",
+ "audit_generated_utc": "2026-12-19T12:02:46Z",
+ "pages": 186,
  "pages_by_kind": {
   "products": 119,
   "pages": 9,
   "collections": 36,
   "blogs": 5,
-  "articles": 16
+  "articles": 17
  },
- "links_checked": 194,
- "images_checked": 5161,
+ "links_checked": 193,
+ "images_checked": 5180,
  "totals": {
-  "img_total": 9741,
-  "img_no_alt": 16,
+  "img_total": 9776,
+  "img_no_alt": 28,
   "img_no_dimensions": 543
  },
  "endpoints": {
@@ -94,59 +94,66 @@
    "MerchantReturnPolicy": 5
   },
   "articles": {
-   "BreadcrumbList": 16,
-   "ListItem": 16,
+   "BreadcrumbList": 17,
+   "ListItem": 17,
    "VideoObject": 1,
-   "Organization": 16,
-   "MerchantReturnPolicy": 16,
+   "Organization": 17,
+   "MerchantReturnPolicy": 17,
    "FAQPage": 4,
    "Question": 4,
    "Answer": 4,
-   "Article": 16,
-   "Person": 16,
+   "Article": 17,
+   "Person": 17,
    "ImageObject": 7,
-   "WebPage": 16
+   "WebPage": 17
   }
  },
  "issue_counts": {
-  "img_alt_missing": 6,
+  "img_alt_missing": 7,
   "title_long": 3,
   "broken_link": 1,
   "redirected_link": 4,
   "link_unverified": 20,
   "image_not_resized": 11,
-  "article_few_internal_links": 2
+  "article_few_internal_links": 3,
+  "dead_ranked_url": 1
  },
  "issues": [
   {
    "kind": "img_alt_missing",
    "severity": "med",
+   "url": "https://holohunterz.com/",
+   "detail": "12 of 120 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
    "url": "https://holohunterz.com/blogs/news",
-   "detail": "3 of 73 images have no alt text"
+   "detail": "3 of 75 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/one-piece",
-   "detail": "3 of 73 images have no alt text"
+   "detail": "3 of 75 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/pokemon",
-   "detail": "3 of 73 images have no alt text"
+   "detail": "3 of 75 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/guide-previews",
-   "detail": "3 of 73 images have no alt text"
+   "detail": "3 of 75 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/lorcana",
-   "detail": "3 of 73 images have no alt text"
+   "detail": "3 of 75 images have no alt text"
   },
   {
    "kind": "title_long",
@@ -399,7 +406,19 @@
    "severity": "med",
    "url": "https://holohunterz.com/blogs/news/4-uniquely-rare-psa-10-pokemon-cards-from-1997-combine-for-a-towering-126-6k-in-recent-au",
    "detail": "1 links to products/collections/guides in the post body"
+  },
+  {
+   "kind": "article_few_internal_links",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/pokemon-tcg-live-offers-holiday-cosmetic-rewards",
+   "detail": "1 links to products/collections/guides in the post body"
+  },
+  {
+   "kind": "dead_ranked_url",
+   "severity": "high",
+   "url": "https://holohunterz.com/products/shipping-insurance",
+   "detail": "404 but Google showed it 4 times in 28 days; 301 it to the live page"
   }
  ],
- "score": 98.0
+ "score": 97.0
 }
