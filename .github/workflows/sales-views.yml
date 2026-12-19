@@ -1,0 +1,18 @@
+name: sales-views
+# The studio PC republishes index.html every hour from an engine whose Shopify snapshot is old.
+# After each publish, put the latest daily Shopify sales views (data/shopify_views.json) back in.
+on:
+  push:
+    branches: [main]
+    paths: ["index.html"]
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: dashboard-data, cancel-in-progress: false}
+jobs:
+  inject:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1}
+      - run: bash collector/save.sh views-inject

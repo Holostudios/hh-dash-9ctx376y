@@ -5,9 +5,10 @@ on:
   schedule:
     - cron: "7,37 * * * *"   # fast: site health, GA4, Shopify attribution (off the busy :00/:30 marks)
     - cron: "23 */6 * * *"   # slow: full SEO audit, Search Console, Bing, CrUX
+    - cron: "17 13 * * *"    # daily 5:17 AM PT: Shopify sales views for the Master Dashboard (shopify_views.py)
   workflow_dispatch:
     inputs:
-      jobs: {description: "jobs to run (space separated)", default: "health ga4 shopify gsc bing crux audit"}
+      jobs: {description: "jobs to run (space separated)", default: "health ga4 shopify gsc bing crux audit views"}
 permissions: {contents: write, id-token: write}
 concurrency: {group: dashboard-data, cancel-in-progress: false}
 jobs:
@@ -42,6 +43,7 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then J="${{ inputs.jobs }}";
           elif [ "${{ github.event.schedule }}" = "23 */6 * * *" ]; then J="gsc bing crux audit";
+          elif [ "${{ github.event.schedule }}" = "17 13 * * *" ]; then J="views";
           else J="health ga4 shopify"; fi
           echo "jobs=$J" >> "$GITHUB_OUTPUT"
       - name: collect
@@ -49,16 +51,13 @@ jobs:
           GOOGLE_ACCESS_TOKEN: ${{ steps.gauth.outputs.access_token }}
         run: |
           for j in ${{ steps.pick.outputs.jobs }}; do
-            if [ "$j" = audit ]; then
+            if [ "$j" = views ]; then
+              python collector/shopify_views.py fetch || echo "views failed"
+            elif [ "$j" = audit ]; then
               python collector/hh_seo_audit.py "$RUNNER_TEMP/audit" > "$RUNNER_TEMP/audit.log" 2>&1 && python collector/collect.py audit "$RUNNER_TEMP/audit/audit.json" || echo "audit failed"; tail -2 "$RUNNER_TEMP/audit.log" || true
             else
               python collector/collect.py "$j" || true
             fi
           done
       - name: save
-        run: |
-          git config user.name "hh-dashboard-bot"; git config user.email "noreply@holohunterz.com"
-          git add data
-          git diff --cached --quiet && exit 0
-          git commit -qm "Dashboard data $(TZ=America/Los_Angeles date '+%b %-d %-I:%M %p PT') [${{ steps.pick.outputs.jobs }}]"
-          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i*7)); done; exit 1
+        run: bash collector/save.sh "${{ steps.pick.outputs.jobs }}"
