@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-18T23:51:51Z",
+ "updated_utc": "2026-12-19T00:32:54Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
@@ -24,8 +24,8 @@
   },
   {
    "sessionDefaultChannelGroup": "Organic Video",
-   "sessions": 20.0,
-   "engagedSessions": 19.0,
+   "sessions": 21.0,
+   "engagedSessions": 20.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -95,6 +95,13 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionSourceMedium": "youtube / ",
+   "sessions": 5.0,
+   "engagedSessions": 5.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionSourceMedium": "(not set)",
    "sessions": 4.0,
    "engagedSessions": 0.0,
@@ -110,13 +117,6 @@
   },
   {
    "sessionSourceMedium": "shop_app / referral",
-   "sessions": 4.0,
-   "engagedSessions": 4.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionSourceMedium": "youtube / ",
    "sessions": 4.0,
    "engagedSessions": 4.0,
    "ecommercePurchases": 0.0,
@@ -232,7 +232,7 @@
   {
    "sessionCampaignName": "",
    "sessionSourceMedium": "youtube / ",
-   "sessions": 4.0,
+   "sessions": 5.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -631,15 +631,15 @@
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/?hh_off=now",
-   "sessions": 9.0,
-   "engagedSessions": 7.0,
+   "landingPagePlusQueryString": "/pages/contact?view=my-wins",
+   "sessions": 10.0,
+   "engagedSessions": 10.0,
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/pages/contact?view=my-wins",
+   "landingPagePlusQueryString": "/?hh_off=now",
    "sessions": 9.0,
-   "engagedSessions": 9.0,
+   "engagedSessions": 7.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -819,7 +819,7 @@
   },
   {
    "date": "20261218",
-   "sessions": 8.0,
+   "sessions": 9.0,
    "totalUsers": 4.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -828,11 +828,11 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 13806.0
+   "eventCount": 13808.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4380.0
+   "eventCount": 4381.0
   },
   {
    "eventName": "first_visit",
@@ -905,7 +905,7 @@
  ],
  "realtime_active_users": 0,
  "tracking_health": {
-  "page_view": 13806.0,
+  "page_view": 13808.0,
   "view_item": 1226.0,
   "add_to_cart": 94.0,
   "begin_checkout": 16.0,
