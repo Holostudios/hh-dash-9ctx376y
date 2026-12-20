@@ -1,17 +1,17 @@
 {
- "updated_utc": "2026-12-20T20:17:47Z",
+ "updated_utc": "2026-12-20T21:02:46Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 4198.0,
-   "engagedSessions": 4056.0,
+   "sessions": 4192.0,
+   "engagedSessions": 4046.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
   {
    "sessionDefaultChannelGroup": "Organic Shopping",
-   "sessions": 70.0,
-   "engagedSessions": 66.0,
+   "sessions": 71.0,
+   "engagedSessions": 67.0,
    "ecommercePurchases": 3.0,
    "purchaseRevenue": 2.89
   },
@@ -38,15 +38,8 @@
   },
   {
    "sessionDefaultChannelGroup": "Unassigned",
-   "sessions": 6.0,
+   "sessions": 5.0,
    "engagedSessions": 3.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionDefaultChannelGroup": "Cross-network",
-   "sessions": 2.0,
-   "engagedSessions": 2.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -54,6 +47,13 @@
    "sessionDefaultChannelGroup": "Organic Social",
    "sessions": 2.0,
    "engagedSessions": 2.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionDefaultChannelGroup": "Cross-network",
+   "sessions": 1.0,
+   "engagedSessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -68,8 +68,8 @@
  "source_medium": [
   {
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4198.0,
-   "engagedSessions": 4056.0,
+   "sessions": 4192.0,
+   "engagedSessions": 4046.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -82,15 +82,15 @@
   },
   {
    "sessionSourceMedium": "google / organic",
-   "sessions": 48.0,
-   "engagedSessions": 46.0,
+   "sessions": 49.0,
+   "engagedSessions": 47.0,
    "ecommercePurchases": 1.0,
    "purchaseRevenue": 0.0
   },
   {
    "sessionSourceMedium": "youtube / (not set)",
-   "sessions": 19.0,
-   "engagedSessions": 18.0,
+   "sessions": 25.0,
+   "engagedSessions": 23.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -98,13 +98,6 @@
    "sessionSourceMedium": "chatgpt.com / ai-assistant",
    "sessions": 16.0,
    "engagedSessions": 16.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionSourceMedium": "youtube / ",
-   "sessions": 6.0,
-   "engagedSessions": 5.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -124,15 +117,8 @@
   },
   {
    "sessionSourceMedium": "(not set)",
-   "sessions": 3.0,
-   "engagedSessions": 0.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionSourceMedium": "(data not available)",
    "sessions": 2.0,
-   "engagedSessions": 2.0,
+   "engagedSessions": 0.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -147,6 +133,13 @@
    "sessionSourceMedium": "youtube.com / referral",
    "sessions": 2.0,
    "engagedSessions": 2.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionSourceMedium": "(data not available)",
+   "sessions": 1.0,
+   "engagedSessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -211,7 +204,7 @@
   {
    "sessionCampaignName": "(direct)",
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4198.0,
+   "sessions": 4192.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -232,7 +225,7 @@
   {
    "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "youtube / (not set)",
-   "sessions": 19.0,
+   "sessions": 25.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -240,13 +233,6 @@
    "sessionCampaignName": "(ai-assistant)",
    "sessionSourceMedium": "chatgpt.com / ai-assistant",
    "sessions": 16.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "",
-   "sessionSourceMedium": "youtube / ",
-   "sessions": 6.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -267,13 +253,6 @@
   {
    "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "(not set)",
-   "sessions": 3.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "(cross-network)",
-   "sessionSourceMedium": "(data not available)",
    "sessions": 2.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -289,6 +268,20 @@
    "sessionCampaignName": "(referral)",
    "sessionSourceMedium": "youtube.com / referral",
    "sessions": 2.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionCampaignName": "Shopping Free Listings",
+   "sessionSourceMedium": "google / organic",
+   "sessions": 2.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionCampaignName": "(cross-network)",
+   "sessionSourceMedium": "(data not available)",
+   "sessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -330,13 +323,6 @@
   {
    "sessionCampaignName": "(referral)",
    "sessionSourceMedium": "search.brave.com / referral",
-   "sessions": 1.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "Shopping Free Listings",
-   "sessionSourceMedium": "google / organic",
    "sessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -592,6 +578,12 @@
    "ecommercePurchases": 0.0
   },
   {
+   "landingPagePlusQueryString": "(not set)",
+   "sessions": 22.0,
+   "engagedSessions": 1.0,
+   "ecommercePurchases": 0.0
+  },
+  {
    "landingPagePlusQueryString": "/?hr_test=1",
    "sessions": 22.0,
    "engagedSessions": 22.0,
@@ -607,12 +599,6 @@
    "landingPagePlusQueryString": "/products/pitch-black-sleeved",
    "sessions": 22.0,
    "engagedSessions": 21.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "(not set)",
-   "sessions": 20.0,
-   "engagedSessions": 1.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -938,7 +924,7 @@
    "eventCount": 4.0
   }
  ],
- "realtime_active_users": 0,
+ "realtime_active_users": 1,
  "tracking_health": {
   "page_view": 13876.0,
   "view_item": 1228.0,
