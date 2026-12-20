@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-20T00:32:45Z",
+ "updated_utc": "2026-12-20T01:17:45Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
@@ -24,7 +24,7 @@
   },
   {
    "sessionDefaultChannelGroup": "Organic Video",
-   "sessions": 26.0,
+   "sessions": 27.0,
    "engagedSessions": 25.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -110,7 +110,7 @@
   },
   {
    "sessionSourceMedium": "youtube / ",
-   "sessions": 3.0,
+   "sessions": 4.0,
    "engagedSessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -230,6 +230,13 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionCampaignName": "",
+   "sessionSourceMedium": "youtube / ",
+   "sessions": 4.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "shop_app / referral",
    "sessions": 4.0,
@@ -240,13 +247,6 @@
    "sessionCampaignName": "(organic)",
    "sessionSourceMedium": "bing / organic",
    "sessions": 4.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "",
-   "sessionSourceMedium": "youtube / ",
-   "sessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -826,7 +826,7 @@
   },
   {
    "date": "20261219",
-   "sessions": 11.0,
+   "sessions": 12.0,
    "totalUsers": 9.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -839,7 +839,7 @@
   },
   {
    "eventName": "session_start",
-   "eventCount": 4395.0
+   "eventCount": 4396.0
   },
   {
    "eventName": "first_visit",
@@ -847,7 +847,7 @@
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2583.0
+   "eventCount": 2584.0
   },
   {
    "eventName": "view_item",
