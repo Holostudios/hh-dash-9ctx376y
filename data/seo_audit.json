@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-20T19:08:11Z",
- "audit_generated_utc": "2026-12-20T19:02:46Z",
+ "updated_utc": "2026-12-20T21:48:20Z",
+ "audit_generated_utc": "2026-12-20T21:42:51Z",
  "pages": 186,
  "pages_by_kind": {
   "products": 119,
@@ -9,7 +9,7 @@
   "blogs": 5,
   "articles": 17
  },
- "links_checked": 193,
+ "links_checked": 194,
  "images_checked": 5177,
  "totals": {
   "img_total": 9761,
@@ -112,7 +112,7 @@
   "img_alt_missing": 7,
   "title_long": 3,
   "broken_link": 1,
-  "redirected_link": 6,
+  "redirected_link": 5,
   "link_unverified": 20,
   "image_not_resized": 11,
   "article_few_internal_links": 3,
@@ -206,20 +206,8 @@
   {
    "kind": "redirected_link",
    "severity": "low",
-   "url": "https://www.youtube.com/watch?v=w1B4mefjdbs",
-   "detail": "redirects to https://www.youtube.com/shorts/w1B4mefjdbs"
-  },
-  {
-   "kind": "redirected_link",
-   "severity": "low",
    "url": "https://www.disneylorcana.com/",
    "detail": "redirects to https://disneylorcana.com/en/"
-  },
-  {
-   "kind": "redirected_link",
-   "severity": "low",
-   "url": "https://www.youtube.com/watch?v=70mkg6Okcok",
-   "detail": "redirects to https://www.youtube.com/shorts/70mkg6Okcok"
   },
   {
    "kind": "link_unverified",
@@ -316,6 +304,12 @@
    "severity": "low",
    "url": "https://bulbapedia.bulbagarden.net/wiki/Groudon_(Delta_Reign_53)",
    "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "redirected_link",
+   "severity": "low",
+   "url": "https://www.youtube.com/watch?v=MEm2HRIDHEQ",
+   "detail": "redirects to https://www.youtube.com/shorts/MEm2HRIDHEQ"
   },
   {
    "kind": "link_unverified",
