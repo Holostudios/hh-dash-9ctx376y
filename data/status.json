@@ -2,43 +2,43 @@
  "site_health": {
   "ok": true,
   "note": "",
-  "checked_utc": "2026-12-20T03:17:30Z",
-  "last_ok_utc": "2026-12-20T03:17:30Z"
+  "checked_utc": "2026-12-20T04:02:28Z",
+  "last_ok_utc": "2026-12-20T04:02:28Z"
  },
  "ga4": {
   "ok": true,
   "note": "",
-  "checked_utc": "2026-12-20T03:17:44Z",
-  "last_ok_utc": "2026-12-20T03:17:44Z"
+  "checked_utc": "2026-12-20T04:02:43Z",
+  "last_ok_utc": "2026-12-20T04:02:43Z"
  },
  "shopify": {
   "ok": true,
   "note": "",
-  "checked_utc": "2026-12-20T03:17:49Z",
-  "last_ok_utc": "2026-12-20T03:17:49Z"
+  "checked_utc": "2026-12-20T04:02:46Z",
+  "last_ok_utc": "2026-12-20T04:02:46Z"
  },
  "gsc": {
   "ok": true,
   "note": "",
-  "checked_utc": "2026-12-19T21:26:06Z",
-  "last_ok_utc": "2026-12-19T21:26:06Z"
+  "checked_utc": "2026-12-20T04:02:47Z",
+  "last_ok_utc": "2026-12-20T04:02:47Z"
  },
  "bing": {
   "ok": true,
   "note": "",
-  "checked_utc": "2026-12-19T21:26:09Z",
-  "last_ok_utc": "2026-12-19T21:26:09Z"
+  "checked_utc": "2026-12-20T04:02:51Z",
+  "last_ok_utc": "2026-12-20T04:02:51Z"
  },
  "crux": {
   "ok": true,
   "note": "Not enough real Chrome visits yet for Google's Core Web Vitals report",
-  "checked_utc": "2026-12-19T21:26:11Z",
-  "last_ok_utc": "2026-12-19T21:26:11Z"
+  "checked_utc": "2026-12-20T04:02:53Z",
+  "last_ok_utc": "2026-12-20T04:02:53Z"
  },
  "seo_audit": {
   "ok": true,
-  "note": "51 issues",
-  "checked_utc": "2026-12-19T21:32:12Z",
-  "last_ok_utc": "2026-12-19T21:32:12Z"
+  "note": "50 issues",
+  "checked_utc": "2026-12-20T04:08:36Z",
+  "last_ok_utc": "2026-12-20T04:08:36Z"
  }
 }

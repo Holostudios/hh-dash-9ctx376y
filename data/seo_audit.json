@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19T21:32:12Z",
- "audit_generated_utc": "2026-12-19T21:26:19Z",
+ "updated_utc": "2026-12-20T04:08:36Z",
+ "audit_generated_utc": "2026-12-20T04:03:01Z",
  "pages": 186,
  "pages_by_kind": {
   "products": 119,
@@ -112,7 +112,7 @@
   "img_alt_missing": 7,
   "title_long": 3,
   "broken_link": 1,
-  "redirected_link": 5,
+  "redirected_link": 4,
   "link_unverified": 20,
   "image_not_resized": 11,
   "article_few_internal_links": 3,
@@ -304,12 +304,6 @@
    "severity": "low",
    "url": "https://bulbapedia.bulbagarden.net/wiki/Groudon_(Delta_Reign_53)",
    "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "redirected_link",
-   "severity": "low",
-   "url": "https://www.youtube.com/watch?v=MEm2HRIDHEQ",
-   "detail": "redirects to https://www.youtube.com/shorts/MEm2HRIDHEQ"
   },
   {
    "kind": "link_unverified",
