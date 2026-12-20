@@ -5,14 +5,6 @@
 "gran": "day",
 "series": [
 {
-"x": "2026-12-13",
-"sales": 0,
-"orders": 0,
-"sessions": 71,
-"carts": 9,
-"done": 0
-},
-{
 "x": "2026-12-14",
 "sales": 0,
 "orders": 2,
@@ -54,31 +46,39 @@
 },
 {
 "x": "2026-12-19",
+"sales": 4.29,
+"orders": 2,
+"sessions": 53,
+"carts": 0,
+"done": 0
+},
+{
+"x": "2026-12-20",
 "sales": 0,
 "orders": 0,
-"sessions": 34,
+"sessions": 5,
 "carts": 0,
 "done": 0
 }
 ],
 "totals": {
-"total": 10.52,
-"orders": 25,
-"aov": 0.42,
-"sessions": 4097
+"total": 14.81,
+"orders": 27,
+"aov": 0.55,
+"sessions": 4050
 },
 "prev": {
 "total": 0.0,
 "orders": 4,
 "aov": 0.0,
-"sessions": 1315
+"sessions": 1265
 },
 "channels": [
 {
 "name": "YouTube",
 "rev": 0,
 "orders": 0,
-"sessions": 2.0,
+"sessions": 1.0,
 "carts": 0,
 "checkouts": 0,
 "completed": 0,
@@ -87,20 +87,20 @@
 },
 {
 "name": "Direct",
-"rev": 10.52,
-"orders": 25.0,
-"sessions": 4095.0,
-"carts": 134.0,
-"checkouts": 13.0,
-"completed": 8.0,
-"conv": 0.002,
+"rev": 14.81,
+"orders": 26.0,
+"sessions": 4098.0,
+"carts": 129.0,
+"checkouts": 12.0,
+"completed": 7.0,
+"conv": 0.0017,
 "rps": 0.0
 },
 {
 "name": "Organic Search",
 "rev": 0,
 "orders": 0,
-"sessions": 8.0,
+"sessions": 9.0,
 "carts": 0,
 "checkouts": 0,
 "completed": 0,
@@ -111,7 +111,7 @@
 "name": "Shop App",
 "rev": 0,
 "orders": 0,
-"sessions": 4.0,
+"sessions": 13.0,
 "carts": 0,
 "checkouts": 1.0,
 "completed": 0,
@@ -120,25 +120,25 @@
 }
 ],
 "funnel": {
-"sessions": 4109.0,
-"carts": 134.0,
-"checkouts": 14.0,
-"completed": 8.0
+"sessions": 4121.0,
+"carts": 129.0,
+"checkouts": 13.0,
+"completed": 7.0
 },
-"avgconv": 0.0019469457288878072,
+"avgconv": 0.0016986168405726766,
 "content": [
 {
 "path": "/",
 "type": "Homepage",
 "rev": 0,
 "orders": 0,
-"sessions": 2073,
+"sessions": 2066,
 "carts": 68,
 "checkouts": 16,
 "completed": 8,
-"conv": 0.003859141341051616,
+"conv": 0.003872216844143272,
 "rps": 0.0,
-"atc": 0.0328,
+"atc": 0.0329,
 "why": [
 "3.3× avg conv"
 ]
@@ -196,7 +196,7 @@
 "type": "Blog Post",
 "rev": 0,
 "orders": 0,
-"sessions": 235,
+"sessions": 234,
 "carts": 1,
 "checkouts": 0,
 "completed": 0,
@@ -277,7 +277,7 @@
 "type": "Product Page",
 "rev": 0,
 "orders": 0,
-"sessions": 142,
+"sessions": 144,
 "carts": 0,
 "checkouts": 0,
 "completed": 0,
@@ -353,8 +353,8 @@
 ]
 },
 {
-"path": "/search",
-"type": "Page",
+"path": "/collections/bounty-packz",
+"type": "Collection",
 "rev": 0,
 "orders": 0,
 "sessions": 136,
@@ -369,8 +369,8 @@
 ]
 },
 {
-"path": "/collections/bounty-packz",
-"type": "Collection",
+"path": "/search",
+"type": "Page",
 "rev": 0,
 "orders": 0,
 "sessions": 136,
@@ -539,14 +539,6 @@
 "label": "Last 30 days",
 "gran": "day",
 "series": [
-{
-"x": "2026-11-20",
-"sales": 0,
-"orders": 0,
-"sessions": 9,
-"carts": 0,
-"done": 0
-},
 {
 "x": "2026-11-21",
 "sales": 0,
@@ -773,24 +765,32 @@
 },
 {
 "x": "2026-12-19",
+"sales": 4.29,
+"orders": 2,
+"sessions": 53,
+"carts": 0,
+"done": 0
+},
+{
+"x": "2026-12-20",
 "sales": 0,
 "orders": 0,
-"sessions": 34,
+"sessions": 5,
 "carts": 0,
 "done": 0
 }
 ],
 "totals": {
-"total": 10.52,
-"orders": 31,
-"aov": 0.34,
-"sessions": 8591
+"total": 14.81,
+"orders": 33,
+"aov": 0.45,
+"sessions": 8606
 },
 "prev": {
-"total": 3961.42,
-"orders": 47,
-"aov": 84.29,
-"sessions": 551
+"total": 2412.88,
+"orders": 35,
+"aov": 68.94,
+"sessions": 477
 },
 "channels": [
 {
@@ -806,9 +806,9 @@
 },
 {
 "name": "Direct",
-"rev": 10.52,
-"orders": 29.0,
-"sessions": 8487.0,
+"rev": 14.81,
+"orders": 31.0,
+"sessions": 8489.0,
 "carts": 201.0,
 "checkouts": 22.0,
 "completed": 10.0,
@@ -819,7 +819,7 @@
 "name": "Organic Search",
 "rev": 0,
 "orders": 0,
-"sessions": 67.0,
+"sessions": 68.0,
 "carts": 0,
 "checkouts": 0,
 "completed": 0,
@@ -830,7 +830,7 @@
 "name": "Shop App",
 "rev": 0,
 "orders": 0,
-"sessions": 10.0,
+"sessions": 19.0,
 "carts": 0,
 "checkouts": 2.0,
 "completed": 0,
@@ -861,25 +861,25 @@
 }
 ],
 "funnel": {
-"sessions": 8594.0,
+"sessions": 8606.0,
 "carts": 203.0,
 "checkouts": 24.0,
 "completed": 10.0
 },
-"avgconv": 0.0011636025133814289,
+"avgconv": 0.0011619800139437602,
 "content": [
 {
 "path": "/",
 "type": "Homepage",
 "rev": 0,
 "orders": 0,
-"sessions": 2073,
+"sessions": 2066,
 "carts": 68,
 "checkouts": 16,
 "completed": 8,
-"conv": 0.003859141341051616,
+"conv": 0.003872216844143272,
 "rps": 0.0,
-"atc": 0.0328,
+"atc": 0.0329,
 "why": [
 "3.3× avg conv"
 ]
@@ -937,7 +937,7 @@
 "type": "Blog Post",
 "rev": 0,
 "orders": 0,
-"sessions": 235,
+"sessions": 234,
 "carts": 1,
 "checkouts": 0,
 "completed": 0,
@@ -1018,7 +1018,7 @@
 "type": "Product Page",
 "rev": 0,
 "orders": 0,
-"sessions": 142,
+"sessions": 144,
 "carts": 0,
 "checkouts": 0,
 "completed": 0,
@@ -1094,8 +1094,8 @@
 ]
 },
 {
-"path": "/search",
-"type": "Page",
+"path": "/collections/bounty-packz",
+"type": "Collection",
 "rev": 0,
 "orders": 0,
 "sessions": 136,
@@ -1110,8 +1110,8 @@
 ]
 },
 {
-"path": "/collections/bounty-packz",
-"type": "Collection",
+"path": "/search",
+"type": "Page",
 "rev": 0,
 "orders": 0,
 "sessions": 136,
@@ -1273,9 +1273,9 @@
 "products": [
 {
 "title": "(custom / deleted item)",
-"rev": 10.52,
-"orders": 17,
-"qty": 17
+"rev": 14.81,
+"orders": 19,
+"qty": 27
 },
 {
 "title": "Gem Vol. 6 (CHN)",
@@ -1345,6 +1345,17 @@
 "qa": false
 },
 {
+"src": "youtube",
+"med": "product_shelf",
+"camp": "sag_organic",
+"ref": "direct",
+"sessions": 4,
+"carts": 1,
+"completed": 0,
+"conv": 0.0,
+"qa": false
+},
+{
 "src": "shop_app",
 "med": "referral",
 "camp": "",
@@ -1372,17 +1383,6 @@
 "camp": "",
 "ref": "instagram",
 "sessions": 4,
-"carts": 1,
-"completed": 0,
-"conv": 0.0,
-"qa": false
-},
-{
-"src": "youtube",
-"med": "product_shelf",
-"camp": "sag_organic",
-"ref": "direct",
-"sessions": 2,
 "carts": 1,
 "completed": 0,
 "conv": 0.0,
@@ -1427,14 +1427,6 @@
 "label": "Last 90 days",
 "gran": "day",
 "series": [
-{
-"x": "2026-09-20",
-"sales": 67.38,
-"orders": 1,
-"sessions": 29,
-"carts": 7,
-"done": 1
-},
 {
 "x": "2026-09-21",
 "sales": 2606.32,
@@ -2149,37 +2141,45 @@
 },
 {
 "x": "2026-12-19",
+"sales": 4.29,
+"orders": 2,
+"sessions": 53,
+"carts": 0,
+"done": 0
+},
+{
+"x": "2026-12-20",
 "sales": 0,
 "orders": 0,
-"sessions": 34,
+"sessions": 5,
 "carts": 0,
 "done": 0
 }
 ],
 "totals": {
-"total": 27937.25,
-"orders": 348,
-"aov": 80.28,
-"sessions": 18595
+"total": 27874.16,
+"orders": 349,
+"aov": 79.87,
+"sessions": 18590
 },
 "prev": null,
 "channels": [
 {
 "name": "YouTube",
-"rev": 16768.53,
-"orders": 163.0,
-"sessions": 517.0,
-"carts": 194.0,
-"checkouts": 163.0,
-"completed": 133.0,
-"conv": 0.2573,
-"rps": 32.43
+"rev": 16701.15,
+"orders": 162.0,
+"sessions": 508.0,
+"carts": 187.0,
+"checkouts": 160.0,
+"completed": 132.0,
+"conv": 0.2598,
+"rps": 32.88
 },
 {
 "name": "Direct",
-"rev": 4281.62,
-"orders": 84.0,
-"sessions": 17710.0,
+"rev": 4285.91,
+"orders": 86.0,
+"sessions": 17704.0,
 "carts": 427.0,
 "checkouts": 166.0,
 "completed": 111.0,
@@ -2201,23 +2201,23 @@
 "name": "Organic Search",
 "rev": 704.93,
 "orders": 9.0,
-"sessions": 282.0,
+"sessions": 283.0,
 "carts": 20.0,
 "checkouts": 20.0,
 "completed": 11.0,
-"conv": 0.039,
-"rps": 2.5
+"conv": 0.0389,
+"rps": 2.49
 },
 {
 "name": "Shop App",
 "rev": 712.77,
 "orders": 10.0,
-"sessions": 50.0,
+"sessions": 59.0,
 "carts": 17.0,
 "checkouts": 4.0,
 "completed": 2.0,
-"conv": 0.04,
-"rps": 14.26
+"conv": 0.0339,
+"rps": 12.08
 },
 {
 "name": "Social",
@@ -2243,25 +2243,25 @@
 }
 ],
 "funnel": {
-"sessions": 18586.0,
-"carts": 659.0,
-"checkouts": 353.0,
-"completed": 257.0
+"sessions": 18581.0,
+"carts": 652.0,
+"checkouts": 350.0,
+"completed": 256.0
 },
-"avgconv": 0.013827612181211665,
+"avgconv": 0.01377751466551854,
 "content": [
 {
 "path": "/",
 "type": "Homepage",
-"rev": 20298.71,
-"orders": 228,
-"sessions": 7357,
-"carts": 357,
-"checkouts": 225,
-"completed": 175,
-"conv": 0.023786869647954328,
+"rev": 20231.33,
+"orders": 227,
+"sessions": 7341,
+"carts": 350,
+"checkouts": 222,
+"completed": 174,
+"conv": 0.023702492848385777,
 "rps": 2.76,
-"atc": 0.0485,
+"atc": 0.0477,
 "why": [
 "Revenue leader",
 "1.7× avg conv"
@@ -2304,13 +2304,13 @@
 "type": "Collection",
 "rev": 707.86,
 "orders": 11,
-"sessions": 194,
+"sessions": 193,
 "carts": 20,
 "checkouts": 20,
 "completed": 12,
-"conv": 0.061855670103092786,
-"rps": 3.65,
-"atc": 0.1031,
+"conv": 0.06217616580310881,
+"rps": 3.67,
+"atc": 0.1036,
 "why": [
 "4.5× avg conv"
 ]
@@ -2545,13 +2545,13 @@
 "type": "Product Page",
 "rev": 38.48,
 "orders": 1,
-"sessions": 612,
+"sessions": 610,
 "carts": 22,
 "checkouts": 5,
 "completed": 2,
-"conv": 0.0032679738562091504,
+"conv": 0.003278688524590164,
 "rps": 0.06,
-"atc": 0.0359,
+"atc": 0.0361,
 "why": [
 "1 orders"
 ]
@@ -2609,7 +2609,7 @@
 "type": "Product Page",
 "rev": 0,
 "orders": 0,
-"sessions": 500,
+"sessions": 502,
 "carts": 1,
 "checkouts": 0,
 "completed": 0,
@@ -2689,7 +2689,7 @@
 "type": "Blog Post",
 "rev": 0,
 "orders": 0,
-"sessions": 238,
+"sessions": 239,
 "carts": 1,
 "checkouts": 0,
 "completed": 0,
@@ -2830,7 +2830,7 @@
 ]
 },
 {
-"path": "/pages/queue",
+"path": "/pages/this-page-does-not-exist-hh404",
 "type": "Page",
 "rev": 0,
 "orders": 0,
@@ -2846,7 +2846,7 @@
 ]
 },
 {
-"path": "/pages/this-page-does-not-exist-hh404",
+"path": "/pages/queue",
 "type": "Page",
 "rev": 0,
 "orders": 0,
@@ -2983,9 +2983,9 @@
 },
 {
 "title": "(custom / deleted item)",
-"rev": 678.58,
-"orders": 24,
-"qty": 24
+"rev": 700.37,
+"orders": 34,
+"qty": 54
 },
 {
 "title": "OP-13 - Carrying On His Will (JPN)",
@@ -3007,9 +3007,9 @@
 },
 {
 "title": "OP-15 - Adventure on KAMI's Island (JPN)",
-"rev": 546.56,
-"orders": 9,
-"qty": 117
+"rev": 486.68,
+"orders": 8,
+"qty": 105
 },
 {
 "title": "Pitch Black Sleeved",
@@ -3027,7 +3027,7 @@
 "med": "product_shelf",
 "camp": "sag_organic",
 "ref": "direct",
-"sessions": 97,
+"sessions": 98,
 "carts": 6,
 "completed": 0,
 "conv": 0.0,
@@ -3155,17 +3155,6 @@
 "qa": false
 },
 {
-"src": "hh_qa",
-"med": "tracking_test",
-"camp": "seo24_test_1",
-"ref": "direct",
-"sessions": 1,
-"carts": 0,
-"completed": 0,
-"conv": 0.0,
-"qa": true
-},
-{
 "src": "shop-website",
 "med": "referral",
 "camp": "",
@@ -3175,6 +3164,17 @@
 "completed": 0,
 "conv": 0.0,
 "qa": false
+},
+{
+"src": "hh_qa",
+"med": "tracking_test",
+"camp": "seo24_test_1",
+"ref": "direct",
+"sessions": 1,
+"carts": 0,
+"completed": 0,
+"conv": 0.0,
+"qa": true
 },
 {
 "src": "youtube",
@@ -3283,18 +3283,18 @@
 },
 {
 "x": "2026-12",
-"sales": 10.52,
-"orders": 30,
-"sessions": 7832,
+"sales": 14.81,
+"orders": 32,
+"sessions": 7856,
 "newc": 0,
 "retc": 2
 }
 ],
 "totals": {
-"total": 246552.95,
-"orders": 2495,
-"aov": 98.82,
-"sessions": 29457
+"total": 246557.24,
+"orders": 2497,
+"aov": 98.74,
+"sessions": 29481
 },
 "prev": null,
 "channels": [
@@ -3311,9 +3311,9 @@
 },
 {
 "name": "Direct",
-"rev": 72407.86,
-"orders": 696.0,
-"sessions": 24134.0,
+"rev": 72412.15,
+"orders": 698.0,
+"sessions": 24148.0,
 "carts": 1647.0,
 "checkouts": 1281.0,
 "completed": 906.0,
@@ -3335,23 +3335,23 @@
 "name": "Organic Search",
 "rev": 4266.64,
 "orders": 53.0,
-"sessions": 791.0,
+"sessions": 792.0,
 "carts": 103.0,
 "checkouts": 80.0,
 "completed": 53.0,
-"conv": 0.067,
+"conv": 0.0669,
 "rps": 5.39
 },
 {
 "name": "Shop App",
 "rev": 9254.69,
 "orders": 113.0,
-"sessions": 238.0,
+"sessions": 247.0,
 "carts": 64.0,
 "checkouts": 41.0,
 "completed": 33.0,
-"conv": 0.1387,
-"rps": 38.89
+"conv": 0.1336,
+"rps": 37.47
 },
 {
 "name": "Social",
@@ -3388,25 +3388,25 @@
 }
 ],
 "funnel": {
-"sessions": 29456.0,
+"sessions": 29480.0,
 "carts": 3351.0,
 "checkouts": 2643.0,
 "completed": 2009.0
 },
-"avgconv": 0.06820342205323193,
+"avgconv": 0.06814789687924017,
 "content": [
 {
 "path": "/",
 "type": "Homepage",
 "rev": 171960.8,
 "orders": 1759,
-"sessions": 14377,
+"sessions": 14363,
 "carts": 2248,
 "checkouts": 1777,
 "completed": 1421,
-"conv": 0.09883842248035056,
-"rps": 11.96,
-"atc": 0.1564,
+"conv": 0.09893476293253499,
+"rps": 11.97,
+"atc": 0.1565,
 "why": [
 "Revenue leader",
 "16% add-to-cart"
@@ -3434,13 +3434,13 @@
 "type": "Cart",
 "rev": 12700.11,
 "orders": 93,
-"sessions": 657,
-"carts": 111,
+"sessions": 655,
+"carts": 110,
 "checkouts": 96,
 "completed": 82,
-"conv": 0.1248097412480974,
-"rps": 19.33,
-"atc": 0.1689,
+"conv": 0.1251908396946565,
+"rps": 19.39,
+"atc": 0.1679,
 "why": [
 "1.8× avg conv",
 "17% add-to-cart"
@@ -3468,13 +3468,13 @@
 "type": "Collection",
 "rev": 8929.38,
 "orders": 91,
-"sessions": 701,
-"carts": 147,
-"checkouts": 129,
+"sessions": 699,
+"carts": 146,
+"checkouts": 128,
 "completed": 92,
-"conv": 0.1312410841654779,
-"rps": 12.74,
-"atc": 0.2097,
+"conv": 0.13161659513590845,
+"rps": 12.77,
+"atc": 0.2089,
 "why": [
 "1.9× avg conv",
 "21% add-to-cart"
@@ -3885,7 +3885,7 @@
 "type": "Product Page",
 "rev": 0,
 "orders": 0,
-"sessions": 500,
+"sessions": 502,
 "carts": 1,
 "checkouts": 0,
 "completed": 0,
@@ -3966,7 +3966,7 @@
 "type": "Blog Post",
 "rev": 0,
 "orders": 0,
-"sessions": 238,
+"sessions": 239,
 "carts": 1,
 "checkouts": 0,
 "completed": 0,
@@ -4117,9 +4117,9 @@
 },
 {
 "title": "(custom / deleted item)",
-"rev": 6452.75,
-"orders": 31,
-"qty": 52
+"rev": 6482.04,
+"orders": 41,
+"qty": 82
 },
 {
 "title": "OP-09 - Emperors in the New World (JPN)",
@@ -4147,7 +4147,7 @@
 "x": "2025-12",
 "sales": 213.6,
 "orders": 1,
-"sessions": 158,
+"sessions": 132,
 "newc": 0,
 "retc": 1
 },
@@ -4241,18 +4241,18 @@
 },
 {
 "x": "2026-12",
-"sales": 10.52,
-"orders": 30,
-"sessions": 7832,
+"sales": 14.81,
+"orders": 32,
+"sessions": 7856,
 "newc": 0,
 "retc": 2
 }
 ],
 "totals": {
-"total": 246766.55,
-"orders": 2496,
-"aov": 98.86,
-"sessions": 29615
+"total": 246770.84,
+"orders": 2498,
+"aov": 98.79,
+"sessions": 29613
 },
 "prev": null,
 "channels": [
@@ -4269,11 +4269,11 @@
 },
 {
 "name": "Direct",
-"rev": 72621.46,
-"orders": 697.0,
-"sessions": 24260.0,
-"carts": 1649.0,
-"checkouts": 1283.0,
+"rev": 72625.75,
+"orders": 699.0,
+"sessions": 24251.0,
+"carts": 1647.0,
+"checkouts": 1282.0,
 "completed": 907.0,
 "conv": 0.0374,
 "rps": 2.99
@@ -4293,23 +4293,23 @@
 "name": "Organic Search",
 "rev": 4266.64,
 "orders": 53.0,
-"sessions": 800.0,
+"sessions": 798.0,
 "carts": 103.0,
 "checkouts": 80.0,
 "completed": 53.0,
-"conv": 0.0663,
-"rps": 5.33
+"conv": 0.0664,
+"rps": 5.35
 },
 {
 "name": "Shop App",
 "rev": 9254.69,
 "orders": 113.0,
-"sessions": 240.0,
+"sessions": 249.0,
 "carts": 64.0,
 "checkouts": 41.0,
 "completed": 33.0,
-"conv": 0.1375,
-"rps": 38.56
+"conv": 0.1325,
+"rps": 37.17
 },
 {
 "name": "Social",
@@ -4346,25 +4346,25 @@
 }
 ],
 "funnel": {
-"sessions": 29614.0,
-"carts": 3353.0,
-"checkouts": 2645.0,
+"sessions": 29612.0,
+"carts": 3351.0,
+"checkouts": 2644.0,
 "completed": 2010.0
 },
-"avgconv": 0.06787330316742081,
+"avgconv": 0.06787788734296907,
 "content": [
 {
 "path": "/",
 "type": "Homepage",
 "rev": 171960.8,
 "orders": 1759,
-"sessions": 14377,
+"sessions": 14363,
 "carts": 2248,
 "checkouts": 1777,
 "completed": 1421,
-"conv": 0.09883842248035056,
-"rps": 11.96,
-"atc": 0.1564,
+"conv": 0.09893476293253499,
+"rps": 11.97,
+"atc": 0.1565,
 "why": [
 "Revenue leader",
 "16% add-to-cart"
@@ -4392,13 +4392,13 @@
 "type": "Cart",
 "rev": 12700.11,
 "orders": 93,
-"sessions": 657,
-"carts": 111,
+"sessions": 655,
+"carts": 110,
 "checkouts": 96,
 "completed": 82,
-"conv": 0.1248097412480974,
-"rps": 19.33,
-"atc": 0.1689,
+"conv": 0.1251908396946565,
+"rps": 19.39,
+"atc": 0.1679,
 "why": [
 "1.8× avg conv",
 "17% add-to-cart"
@@ -4426,13 +4426,13 @@
 "type": "Collection",
 "rev": 8929.38,
 "orders": 91,
-"sessions": 701,
-"carts": 147,
-"checkouts": 129,
+"sessions": 699,
+"carts": 146,
+"checkouts": 128,
 "completed": 92,
-"conv": 0.1312410841654779,
-"rps": 12.74,
-"atc": 0.2097,
+"conv": 0.13161659513590845,
+"rps": 12.77,
+"atc": 0.2089,
 "why": [
 "1.9× avg conv",
 "21% add-to-cart"
@@ -4843,7 +4843,7 @@
 "type": "Product Page",
 "rev": 0,
 "orders": 0,
-"sessions": 500,
+"sessions": 502,
 "carts": 1,
 "checkouts": 0,
 "completed": 0,
@@ -4924,7 +4924,7 @@
 "type": "Blog Post",
 "rev": 0,
 "orders": 0,
-"sessions": 238,
+"sessions": 239,
 "carts": 1,
 "checkouts": 0,
 "completed": 0,
@@ -5075,9 +5075,9 @@
 },
 {
 "title": "(custom / deleted item)",
-"rev": 6452.75,
-"orders": 31,
-"qty": 52
+"rev": 6482.04,
+"orders": 41,
+"qty": 82
 },
 {
 "title": "OP-09 - Emperors in the New World (JPN)",
@@ -5101,8 +5101,8 @@
 "sales_channels": [
 {
 "name": "Online Store",
-"rev": 27844.65,
-"orders": 312
+"rev": 27777.27,
+"orders": 311
 },
 {
 "name": "Shop",
@@ -5111,8 +5111,8 @@
 },
 {
 "name": "HH Upsell Engine",
-"rev": 10.52,
-"orders": 33
+"rev": 14.81,
+"orders": 35
 },
 {
 "name": "Draft Orders",
@@ -5120,14 +5120,14 @@
 "orders": 1
 }
 ],
-"last_order": "2026-12-18",
+"last_order": "2026-12-19",
 "days_since_order": 1,
 "monthly": [
 {
 "x": "2025-12",
 "sales": 213.6,
 "orders": 1,
-"sessions": 158,
+"sessions": 132,
 "newc": 0,
 "retc": 1
 },
@@ -5221,9 +5221,9 @@
 },
 {
 "x": "2026-12",
-"sales": 10.52,
-"orders": 30,
-"sessions": 7832,
+"sales": 14.81,
+"orders": 32,
+"sessions": 7856,
 "newc": 0,
 "retc": 2
 }
@@ -5231,9 +5231,9 @@
 "products30": [
 {
 "title": "(custom / deleted item)",
-"rev": 10.52,
-"orders": 17,
-"qty": 17
+"rev": 14.81,
+"orders": 19,
+"qty": 27
 },
 {
 "title": "Gem Vol. 6 (CHN)",
@@ -5264,7 +5264,7 @@
 "completed": 0
 }
 },
-"shopify_snapshot": "2026-12-19 09:40 AM PT",
-"fetched_utc": "2026-12-19T17:40:07Z",
-"through_day": "2026-12-19"
+"shopify_snapshot": "2026-12-20 09:47 AM PT",
+"fetched_utc": "2026-12-20T17:47:06Z",
+"through_day": "2026-12-20"
 }
