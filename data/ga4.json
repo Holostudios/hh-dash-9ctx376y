@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-20T23:02:44Z",
+ "updated_utc": "2026-12-20T23:47:45Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
@@ -44,16 +44,16 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionDefaultChannelGroup": "Organic Social",
+   "sessionDefaultChannelGroup": "Cross-network",
    "sessions": 2.0,
    "engagedSessions": 2.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
   {
-   "sessionDefaultChannelGroup": "Cross-network",
-   "sessions": 1.0,
-   "engagedSessions": 1.0,
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 2.0,
+   "engagedSessions": 2.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -116,6 +116,13 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionSourceMedium": "(data not available)",
+   "sessions": 2.0,
+   "engagedSessions": 2.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionSourceMedium": "(not set)",
    "sessions": 2.0,
    "engagedSessions": 0.0,
@@ -133,13 +140,6 @@
    "sessionSourceMedium": "youtube.com / referral",
    "sessions": 2.0,
    "engagedSessions": 2.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionSourceMedium": "(data not available)",
-   "sessions": 1.0,
-   "engagedSessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -251,6 +251,13 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionCampaignName": "(cross-network)",
+   "sessionSourceMedium": "(data not available)",
+   "sessions": 2.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "(not set)",
    "sessions": 2.0,
@@ -275,13 +282,6 @@
    "sessionCampaignName": "Shopping Free Listings",
    "sessionSourceMedium": "google / organic",
    "sessions": 2.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "(cross-network)",
-   "sessionSourceMedium": "(data not available)",
-   "sessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -543,8 +543,8 @@
   },
   {
    "landingPagePlusQueryString": "/blogs/one-piece/op-18-the-dominance-of-god-card-list-chase-cards",
-   "sessions": 60.0,
-   "engagedSessions": 55.0,
+   "sessions": 61.0,
+   "engagedSessions": 56.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -840,8 +840,8 @@
   },
   {
    "date": "20261220",
-   "sessions": 1.0,
-   "totalUsers": 1.0,
+   "sessions": 2.0,
+   "totalUsers": 2.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   }
@@ -849,15 +849,15 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 13876.0
+   "eventCount": 13878.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4403.0
+   "eventCount": 4404.0
   },
   {
    "eventName": "first_visit",
-   "eventCount": 4182.0
+   "eventCount": 4183.0
   },
   {
    "eventName": "user_engagement",
@@ -926,7 +926,7 @@
  ],
  "realtime_active_users": 0,
  "tracking_health": {
-  "page_view": 13876.0,
+  "page_view": 13878.0,
   "view_item": 1228.0,
   "add_to_cart": 94.0,
   "begin_checkout": 16.0,
