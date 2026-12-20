@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-20T12:35:13Z",
- "audit_generated_utc": "2026-12-20T12:29:53Z",
+ "updated_utc": "2026-12-20T19:08:11Z",
+ "audit_generated_utc": "2026-12-20T19:02:46Z",
  "pages": 186,
  "pages_by_kind": {
   "products": 119,
@@ -112,7 +112,7 @@
   "img_alt_missing": 7,
   "title_long": 3,
   "broken_link": 1,
-  "redirected_link": 4,
+  "redirected_link": 6,
   "link_unverified": 20,
   "image_not_resized": 11,
   "article_few_internal_links": 3,
@@ -206,8 +206,20 @@
   {
    "kind": "redirected_link",
    "severity": "low",
+   "url": "https://www.youtube.com/watch?v=w1B4mefjdbs",
+   "detail": "redirects to https://www.youtube.com/shorts/w1B4mefjdbs"
+  },
+  {
+   "kind": "redirected_link",
+   "severity": "low",
    "url": "https://www.disneylorcana.com/",
    "detail": "redirects to https://disneylorcana.com/en/"
+  },
+  {
+   "kind": "redirected_link",
+   "severity": "low",
+   "url": "https://www.youtube.com/watch?v=70mkg6Okcok",
+   "detail": "redirects to https://www.youtube.com/shorts/70mkg6Okcok"
   },
   {
    "kind": "link_unverified",
