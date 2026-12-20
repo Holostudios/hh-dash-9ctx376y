@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-20T18:47:05Z",
+ "updated_utc": "2026-12-20T19:33:01Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
@@ -44,16 +44,16 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionDefaultChannelGroup": "Organic Social",
+   "sessionDefaultChannelGroup": "Cross-network",
    "sessions": 2.0,
    "engagedSessions": 2.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
   {
-   "sessionDefaultChannelGroup": "Cross-network",
-   "sessions": 1.0,
-   "engagedSessions": 1.0,
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 2.0,
+   "engagedSessions": 2.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -130,6 +130,13 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionSourceMedium": "(data not available)",
+   "sessions": 2.0,
+   "engagedSessions": 2.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionSourceMedium": "ig / social",
    "sessions": 2.0,
    "engagedSessions": 2.0,
@@ -140,13 +147,6 @@
    "sessionSourceMedium": "youtube.com / referral",
    "sessions": 2.0,
    "engagedSessions": 2.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionSourceMedium": "(data not available)",
-   "sessions": 1.0,
-   "engagedSessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -272,6 +272,13 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionCampaignName": "(cross-network)",
+   "sessionSourceMedium": "(data not available)",
+   "sessions": 2.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionCampaignName": "(referral)",
    "sessionSourceMedium": "ig / social",
    "sessions": 2.0,
@@ -282,13 +289,6 @@
    "sessionCampaignName": "(referral)",
    "sessionSourceMedium": "youtube.com / referral",
    "sessions": 2.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "(cross-network)",
-   "sessionSourceMedium": "(data not available)",
-   "sessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -629,8 +629,8 @@
   },
   {
    "landingPagePlusQueryString": "/blogs/pokemon/aura-seeker-set-guide",
-   "sessions": 15.0,
-   "engagedSessions": 14.0,
+   "sessions": 16.0,
+   "engagedSessions": 15.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -851,20 +851,27 @@
    "totalUsers": 11.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
+  },
+  {
+   "date": "20261220",
+   "sessions": 1.0,
+   "totalUsers": 1.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
   }
  ],
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 13874.0
+   "eventCount": 13876.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4402.0
+   "eventCount": 4403.0
   },
   {
    "eventName": "first_visit",
-   "eventCount": 4181.0
+   "eventCount": 4182.0
   },
   {
    "eventName": "user_engagement",
@@ -933,7 +940,7 @@
  ],
  "realtime_active_users": 0,
  "tracking_health": {
-  "page_view": 13874.0,
+  "page_view": 13876.0,
   "view_item": 1228.0,
   "add_to_cart": 94.0,
   "begin_checkout": 16.0,
