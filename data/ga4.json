@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-21T12:17:42Z",
+ "updated_utc": "2026-12-21T13:02:44Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
@@ -38,7 +38,7 @@
   },
   {
    "sessionDefaultChannelGroup": "Unassigned",
-   "sessions": 7.0,
+   "sessions": 8.0,
    "engagedSessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -110,7 +110,7 @@
   },
   {
    "sessionSourceMedium": "(not set)",
-   "sessions": 4.0,
+   "sessions": 5.0,
    "engagedSessions": 0.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -253,7 +253,7 @@
   {
    "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "(not set)",
-   "sessions": 4.0,
+   "sessions": 5.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -670,6 +670,12 @@
    "ecommercePurchases": 0.0
   },
   {
+   "landingPagePlusQueryString": "/collections/one-piece-japanese",
+   "sessions": 8.0,
+   "engagedSessions": 7.0,
+   "ecommercePurchases": 0.0
+  },
+  {
    "landingPagePlusQueryString": "/products/ascended-heroes-1",
    "sessions": 8.0,
    "engagedSessions": 5.0,
@@ -689,12 +695,6 @@
   },
   {
    "landingPagePlusQueryString": "/blogs/one-piece/op-18-the-dominance-of-god-set-guide",
-   "sessions": 7.0,
-   "engagedSessions": 7.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/collections/one-piece-japanese",
    "sessions": 7.0,
    "engagedSessions": 7.0,
    "ecommercePurchases": 0.0
@@ -870,7 +870,7 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 13954.0
+   "eventCount": 13958.0
   },
   {
    "eventName": "session_start",
@@ -882,7 +882,7 @@
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2624.0
+   "eventCount": 2626.0
   },
   {
    "eventName": "view_item",
@@ -890,11 +890,11 @@
   },
   {
    "eventName": "view_item_list",
-   "eventCount": 958.0
+   "eventCount": 960.0
   },
   {
    "eventName": "scroll",
-   "eventCount": 796.0
+   "eventCount": 797.0
   },
   {
    "eventName": "view_cart",
@@ -947,7 +947,7 @@
  ],
  "realtime_active_users": 0,
  "tracking_health": {
-  "page_view": 13954.0,
+  "page_view": 13958.0,
   "view_item": 1232.0,
   "add_to_cart": 94.0,
   "begin_checkout": 16.0,
