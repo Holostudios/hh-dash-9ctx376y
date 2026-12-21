@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-21T04:32:47Z",
+ "updated_utc": "2026-12-21T05:17:55Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 4192.0,
-   "engagedSessions": 4046.0,
+   "sessions": 4197.0,
+   "engagedSessions": 4054.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -68,8 +68,8 @@
  "source_medium": [
   {
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4192.0,
-   "engagedSessions": 4046.0,
+   "sessions": 4197.0,
+   "engagedSessions": 4054.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -211,7 +211,7 @@
   {
    "sessionCampaignName": "(direct)",
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4192.0,
+   "sessions": 4197.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -569,8 +569,8 @@
   },
   {
    "landingPagePlusQueryString": "/pages/contact",
-   "sessions": 47.0,
-   "engagedSessions": 47.0,
+   "sessions": 48.0,
+   "engagedSessions": 48.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -854,8 +854,8 @@
   },
   {
    "date": "20261220",
-   "sessions": 5.0,
-   "totalUsers": 3.0,
+   "sessions": 8.0,
+   "totalUsers": 5.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   }
@@ -863,19 +863,19 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 13905.0
+   "eventCount": 13911.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4407.0
+   "eventCount": 4410.0
   },
   {
    "eventName": "first_visit",
-   "eventCount": 4183.0
+   "eventCount": 4184.0
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2601.0
+   "eventCount": 2602.0
   },
   {
    "eventName": "view_item",
@@ -887,7 +887,7 @@
   },
   {
    "eventName": "scroll",
-   "eventCount": 792.0
+   "eventCount": 793.0
   },
   {
    "eventName": "view_cart",
@@ -903,7 +903,7 @@
   },
   {
    "eventName": "form_start",
-   "eventCount": 96.0
+   "eventCount": 97.0
   },
   {
    "eventName": "add_to_cart",
@@ -938,9 +938,9 @@
    "eventCount": 4.0
   }
  ],
- "realtime_active_users": 1,
+ "realtime_active_users": 0,
  "tracking_health": {
-  "page_view": 13905.0,
+  "page_view": 13911.0,
   "view_item": 1228.0,
   "add_to_cart": 94.0,
   "begin_checkout": 16.0,
