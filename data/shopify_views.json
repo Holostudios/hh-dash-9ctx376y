@@ -56,7 +56,7 @@
 "x": "2026-12-21",
 "sales": 0,
 "orders": 0,
-"sessions": 13,
+"sessions": 16,
 "carts": 4,
 "done": 0
 }
@@ -65,7 +65,7 @@
 "total": 14.81,
 "orders": 25,
 "aov": 0.59,
-"sessions": 4058
+"sessions": 4061
 },
 "prev": {
 "total": 0.0,
@@ -89,7 +89,7 @@
 "name": "Direct",
 "rev": 14.81,
 "orders": 26.0,
-"sessions": 4056.0,
+"sessions": 4059.0,
 "carts": 124.0,
 "checkouts": 12.0,
 "completed": 7.0,
@@ -120,23 +120,23 @@
 }
 ],
 "funnel": {
-"sessions": 4081.0,
+"sessions": 4084.0,
 "carts": 124.0,
 "checkouts": 13.0,
 "completed": 7.0
 },
-"avgconv": 0.0017152658662092624,
+"avgconv": 0.0017140058765915769,
 "content": [
 {
 "path": "/",
 "type": "Homepage",
 "rev": 0,
 "orders": 0,
-"sessions": 2066,
+"sessions": 2067,
 "carts": 70,
 "checkouts": 16,
 "completed": 8,
-"conv": 0.003872216844143272,
+"conv": 0.0038703434929850023,
 "rps": 0.0,
 "atc": 0.0339,
 "why": [
@@ -453,7 +453,7 @@
 "type": "Page",
 "rev": 0,
 "orders": 0,
-"sessions": 113,
+"sessions": 114,
 "carts": 1,
 "checkouts": 0,
 "completed": 0,
@@ -775,7 +775,7 @@
 "x": "2026-12-21",
 "sales": 0,
 "orders": 0,
-"sessions": 13,
+"sessions": 16,
 "carts": 4,
 "done": 0
 }
@@ -784,7 +784,7 @@
 "total": 14.81,
 "orders": 33,
 "aov": 0.45,
-"sessions": 8627
+"sessions": 8630
 },
 "prev": {
 "total": 2412.88,
@@ -808,7 +808,7 @@
 "name": "Direct",
 "rev": 14.81,
 "orders": 31.0,
-"sessions": 8513.0,
+"sessions": 8516.0,
 "carts": 205.0,
 "checkouts": 22.0,
 "completed": 10.0,
@@ -861,23 +861,23 @@
 }
 ],
 "funnel": {
-"sessions": 8628.0,
+"sessions": 8631.0,
 "carts": 207.0,
 "checkouts": 24.0,
 "completed": 10.0
 },
-"avgconv": 0.0011590171534538712,
+"avgconv": 0.0011586142973004287,
 "content": [
 {
 "path": "/",
 "type": "Homepage",
 "rev": 0,
 "orders": 0,
-"sessions": 2066,
+"sessions": 2067,
 "carts": 70,
 "checkouts": 16,
 "completed": 8,
-"conv": 0.003872216844143272,
+"conv": 0.0038703434929850023,
 "rps": 0.0,
 "atc": 0.0339,
 "why": [
@@ -1194,7 +1194,7 @@
 "type": "Page",
 "rev": 0,
 "orders": 0,
-"sessions": 113,
+"sessions": 114,
 "carts": 1,
 "checkouts": 0,
 "completed": 0,
@@ -1305,7 +1305,7 @@
 "med": "",
 "camp": "",
 "ref": "direct",
-"sessions": 15,
+"sessions": 16,
 "carts": 0,
 "completed": 0,
 "conv": 0.0,
@@ -2151,7 +2151,7 @@
 "x": "2026-12-21",
 "sales": 0,
 "orders": 0,
-"sessions": 13,
+"sessions": 16,
 "carts": 4,
 "done": 0
 }
@@ -2160,7 +2160,7 @@
 "total": 25267.84,
 "orders": 323,
 "aov": 78.23,
-"sessions": 18523
+"sessions": 18526
 },
 "prev": null,
 "channels": [
@@ -2179,7 +2179,7 @@
 "name": "Direct",
 "rev": 4084.5,
 "orders": 84.0,
-"sessions": 17691.0,
+"sessions": 17694.0,
 "carts": 418.0,
 "checkouts": 156.0,
 "completed": 106.0,
@@ -2243,23 +2243,23 @@
 }
 ],
 "funnel": {
-"sessions": 18514.0,
+"sessions": 18517.0,
 "carts": 620.0,
 "checkouts": 320.0,
 "completed": 233.0
 },
-"avgconv": 0.012585070757264772,
+"avgconv": 0.012583031808608305,
 "content": [
 {
 "path": "/",
 "type": "Homepage",
 "rev": 18433.2,
 "orders": 209,
-"sessions": 7288,
+"sessions": 7289,
 "carts": 329,
 "checkouts": 205,
 "completed": 158,
-"conv": 0.0216794731064764,
+"conv": 0.02167649883385924,
 "rps": 2.53,
 "atc": 0.0451,
 "why": [
@@ -2786,7 +2786,7 @@
 "type": "Page",
 "rev": 0,
 "orders": 0,
-"sessions": 159,
+"sessions": 160,
 "carts": 1,
 "checkouts": 0,
 "completed": 0,
@@ -3038,7 +3038,7 @@
 "med": "",
 "camp": "",
 "ref": "direct",
-"sessions": 15,
+"sessions": 16,
 "carts": 0,
 "completed": 0,
 "conv": 0.0,
@@ -3144,17 +3144,6 @@
 "qa": false
 },
 {
-"src": "shop_app",
-"med": "",
-"camp": "",
-"ref": "direct",
-"sessions": 1,
-"carts": 0,
-"completed": 0,
-"conv": 0.0,
-"qa": false
-},
-{
 "src": "hh_qa",
 "med": "tracking_test",
 "camp": "seo24_test_1",
@@ -3170,6 +3159,17 @@
 "med": "referral",
 "camp": "",
 "ref": "shop",
+"sessions": 1,
+"carts": 0,
+"completed": 0,
+"conv": 0.0,
+"qa": false
+},
+{
+"src": "shop_app",
+"med": "",
+"camp": "",
+"ref": "direct",
 "sessions": 1,
 "carts": 0,
 "completed": 0,
@@ -3285,7 +3285,7 @@
 "x": "2026-12",
 "sales": 14.81,
 "orders": 32,
-"sessions": 7887,
+"sessions": 7890,
 "newc": 0,
 "retc": 2
 }
@@ -3294,7 +3294,7 @@
 "total": 246557.24,
 "orders": 2497,
 "aov": 98.74,
-"sessions": 29512
+"sessions": 29515
 },
 "prev": null,
 "channels": [
@@ -3313,12 +3313,12 @@
 "name": "Direct",
 "rev": 72412.15,
 "orders": 698.0,
-"sessions": 24177.0,
+"sessions": 24180.0,
 "carts": 1651.0,
 "checkouts": 1281.0,
 "completed": 906.0,
 "conv": 0.0375,
-"rps": 3.0
+"rps": 2.99
 },
 {
 "name": "Own Site (internal)",
@@ -3388,23 +3388,23 @@
 }
 ],
 "funnel": {
-"sessions": 29511.0,
+"sessions": 29514.0,
 "carts": 3355.0,
 "checkouts": 2643.0,
 "completed": 2009.0
 },
-"avgconv": 0.06807631052827759,
+"avgconv": 0.06806939079758759,
 "content": [
 {
 "path": "/",
 "type": "Homepage",
 "rev": 171960.8,
 "orders": 1759,
-"sessions": 14367,
+"sessions": 14368,
 "carts": 2250,
 "checkouts": 1777,
 "completed": 1421,
-"conv": 0.09890721792997842,
+"conv": 0.09890033407572384,
 "rps": 11.97,
 "atc": 0.1566,
 "why": [
@@ -4243,7 +4243,7 @@
 "x": "2026-12",
 "sales": 14.81,
 "orders": 32,
-"sessions": 7887,
+"sessions": 7890,
 "newc": 0,
 "retc": 2
 }
@@ -4252,7 +4252,7 @@
 "total": 246557.24,
 "orders": 2497,
 "aov": 98.74,
-"sessions": 29633
+"sessions": 29636
 },
 "prev": null,
 "channels": [
@@ -4271,7 +4271,7 @@
 "name": "Direct",
 "rev": 72412.15,
 "orders": 698.0,
-"sessions": 24270.0,
+"sessions": 24273.0,
 "carts": 1651.0,
 "checkouts": 1281.0,
 "completed": 906.0,
@@ -4346,23 +4346,23 @@
 }
 ],
 "funnel": {
-"sessions": 29632.0,
+"sessions": 29635.0,
 "carts": 3355.0,
 "checkouts": 2643.0,
 "completed": 2009.0
 },
-"avgconv": 0.06779832613390929,
+"avgconv": 0.06779146279736797,
 "content": [
 {
 "path": "/",
 "type": "Homepage",
 "rev": 171960.8,
 "orders": 1759,
-"sessions": 14367,
+"sessions": 14368,
 "carts": 2250,
 "checkouts": 1777,
 "completed": 1421,
-"conv": 0.09890721792997842,
+"conv": 0.09890033407572384,
 "rps": 11.97,
 "atc": 0.1566,
 "why": [
@@ -5223,7 +5223,7 @@
 "x": "2026-12",
 "sales": 14.81,
 "orders": 32,
-"sessions": 7887,
+"sessions": 7890,
 "newc": 0,
 "retc": 2
 }
@@ -5264,7 +5264,7 @@
 "completed": 0
 }
 },
-"shopify_snapshot": "2026-12-21 11:50 AM PT",
-"fetched_utc": "2026-12-21T19:50:07Z",
+"shopify_snapshot": "2026-12-21 01:43 PM PT",
+"fetched_utc": "2026-12-21T21:43:04Z",
 "through_day": "2026-12-21"
 }
