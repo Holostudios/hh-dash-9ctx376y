@@ -1,23 +1,18 @@
 {
- "updated_utc": "2026-12-20T23:47:49Z",
+ "updated_utc": "2026-12-21T00:32:49Z",
  "range_days": 60,
- "range_start": "2026-10-21",
- "orders_counted": 63,
+ "range_start": "2026-10-22",
+ "orders_counted": 51,
  "by_source": [
   {
    "key": "https://www.youtube.com/ (-)",
-   "orders": 23,
-   "revenue": 2412.17
+   "orders": 17,
+   "revenue": 1415.48
   },
   {
    "key": "direct (-)",
-   "orders": 18,
-   "revenue": 1268.59
-  },
-  {
-   "key": "direct / unknown (-)",
-   "orders": 20,
-   "revenue": 201.19
+   "orders": 14,
+   "revenue": 777.96
   },
   {
    "key": "https://shopify.com/ (-)",
@@ -25,32 +20,22 @@
    "revenue": 176.99
   },
   {
-   "key": "google (seo)",
-   "orders": 1,
-   "revenue": 64.49
+   "key": "direct / unknown (-)",
+   "orders": 19,
+   "revenue": 164.46
   }
  ],
  "by_utm": [],
  "by_landing": [
   {
    "key": "/",
-   "orders": 33,
-   "revenue": 3056.43
-  },
-  {
-   "key": "/collections/bundles",
-   "orders": 1,
-   "revenue": 431.36
+   "orders": 25,
+   "revenue": 2063.41
   },
   {
    "key": "(unknown)",
-   "orders": 20,
-   "revenue": 201.19
-  },
-  {
-   "key": "/collections/bounty-packz",
-   "orders": 3,
-   "revenue": 149.45
+   "orders": 19,
+   "revenue": 164.46
   },
   {
    "key": "/collections/one-piece-japanese",
@@ -58,9 +43,9 @@
    "revenue": 117.35
   },
   {
-   "key": "/collections/pokemon-packs-live-openings",
-   "orders": 1,
-   "revenue": 66.48
+   "key": "/collections/bounty-packz",
+   "orders": 2,
+   "revenue": 88.5
   },
   {
    "key": "/products/30th-celebration-tech-sticker-collection-alolan-exeggutor",
@@ -81,8 +66,8 @@
  "by_channel": [
   {
    "key": "Online Store",
-   "orders": 44,
-   "revenue": 4001.27
+   "orders": 32,
+   "revenue": 2412.73
   },
   {
    "key": "458571153409",
@@ -103,21 +88,16 @@
  "by_sale_type": [
   {
    "key": "sealed / other",
-   "orders": 49,
-   "revenue": 2686.33
+   "orders": 39,
+   "revenue": 1590.1
   },
   {
    "key": "live rip / break",
-   "orders": 14,
-   "revenue": 1437.1
+   "orders": 12,
+   "revenue": 944.79
   }
  ],
  "by_day": [
-  {
-   "key": "2026-10-22",
-   "orders": 12,
-   "revenue": 1588.54
-  },
   {
    "key": "2026-10-23",
    "orders": 4,
@@ -162,40 +142,30 @@
  "by_first_touch": [
   {
    "key": "direct",
-   "orders": 22,
-   "revenue": 2043.52
+   "orders": 16,
+   "revenue": 1239.32
   },
   {
    "key": "https://www.youtube.com/",
-   "orders": 19,
-   "revenue": 1756.25
+   "orders": 15,
+   "revenue": 1069.59
   },
   {
    "key": "direct / unknown",
-   "orders": 20,
-   "revenue": 201.19
+   "orders": 19,
+   "revenue": 164.46
   },
   {
    "key": "yahoo",
    "orders": 1,
    "revenue": 61.52
-  },
-  {
-   "key": "https://shopify.com/",
-   "orders": 1,
-   "revenue": 60.95
   }
  ],
  "by_product": [
   {
    "key": "30th Celebration Pack [Pokémon Booster Pack | 30th-celebration-pack]",
-   "orders": 25,
-   "revenue": 1617.16
-  },
-  {
-   "key": "Terastal Gathering (CHN) [Pokémon Booster Pack | terastal-gathering-chn]",
-   "orders": 2,
-   "revenue": 389.5
+   "orders": 18,
+   "revenue": 1142.47
   },
   {
    "key": "Ascended Heroes [Pokémon Booster Pack | ascended-heroes-live-ripz]",
@@ -203,14 +173,9 @@
    "revenue": 314.94
   },
   {
-   "key": "Pitch Black Sleeved [Pokémon Booster Pack | pitch-black-sleeved]",
-   "orders": 2,
-   "revenue": 299.9
-  },
-  {
    "key": "30th Celebration Tech Sticker Collection [Pokémon Collection Box | 30th-celebration-tech-sticker-collection-alolan-exeggutor]",
-   "orders": 5,
-   "revenue": 268.76
+   "orders": 3,
+   "revenue": 178.78
   },
   {
    "key": "30th Celebration Premium Deck Set - Espeon & Umbreon (JPN) [Pokémon Deck Set | 30th-celebration-premium-deck-set-espeon-umbreon-jpn]",
@@ -218,24 +183,14 @@
    "revenue": 176.99
   },
   {
-   "key": "Ascended Heroes Tin (4 Packs) [Pokémon Tin | ascended-heroes-tin]",
-   "orders": 2,
-   "revenue": 155.97
-  },
-  {
    "key": "Holo Hit Box [Hit Box Entry | holo-hit-box]",
    "orders": 3,
    "revenue": 126.63
   },
   {
-   "key": "OP-14 - The Azure Sea's Seven (JPN) [One Piece Booster Pack | op-14-the-azure-seas-seven-booster-pack-jpn-live-ripz]",
-   "orders": 1,
-   "revenue": 119.76
-  },
-  {
    "key": "EB-04 - Egghead Crisis (JPN) [One Piece Booster Pack | eb-04-egghead-crisis-jpn-live-ripz]",
-   "orders": 4,
-   "revenue": 113.93
+   "orders": 3,
+   "revenue": 108.94
   },
   {
    "key": "Gem Vol. 4 (CHN) [Pokémon Booster Pack | gem-vol-4-booster-pack-chn-live-ripz]",
@@ -304,8 +259,8 @@
   },
   {
    "key": "Shipping Insurance (USA) [- | -]",
-   "orders": 4,
-   "revenue": 8.75
+   "orders": 3,
+   "revenue": 7.5
   },
   {
    "key": "HH TEST - Fraud Shield MEDIUM path (do not ship) [- | -]",
