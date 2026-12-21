@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-20T21:48:20Z",
- "audit_generated_utc": "2026-12-20T21:42:51Z",
+ "updated_utc": "2026-12-21T04:23:36Z",
+ "audit_generated_utc": "2026-12-21T04:18:00Z",
  "pages": 186,
  "pages_by_kind": {
   "products": 119,
@@ -9,12 +9,12 @@
   "blogs": 5,
   "articles": 17
  },
- "links_checked": 194,
- "images_checked": 5177,
+ "links_checked": 202,
+ "images_checked": 5182,
  "totals": {
-  "img_total": 9761,
-  "img_no_alt": 28,
-  "img_no_dimensions": 543
+  "img_total": 10877,
+  "img_no_alt": 958,
+  "img_no_dimensions": 1287
  },
  "endpoints": {
   "/robots.txt": {
@@ -109,12 +109,12 @@
   }
  },
  "issue_counts": {
-  "img_alt_missing": 7,
+  "img_alt_missing": 186,
   "title_long": 3,
-  "broken_link": 1,
-  "redirected_link": 5,
-  "link_unverified": 20,
-  "image_not_resized": 11,
+  "broken_link": 3,
+  "redirected_link": 4,
+  "link_unverified": 1,
+  "image_not_resized": 15,
   "article_few_internal_links": 3,
   "dead_ranked_url": 1
  },
@@ -123,37 +123,1093 @@
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/",
-   "detail": "12 of 120 images have no alt text"
+   "detail": "17 of 126 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/eevee-heroes-booster-pack-kor-live-ripz",
+   "detail": "5 of 67 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/prismatic-evolutions-single-pack-live-ripz",
+   "detail": "5 of 82 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/battle-partners-booster-pack-live-ripz",
+   "detail": "5 of 63 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/pokemon-paradise-dragona-booster-pack-jap-live-ripz",
+   "detail": "5 of 59 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/pokemon-crimson-haze-booster-pack-jap-live-ripz",
+   "detail": "5 of 59 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/violet-ex-japanese-pokemon-booster-pack",
+   "detail": "5 of 59 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/blue-sky-stream-korean-pokemon-booster-pack",
+   "detail": "5 of 55 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/pokemon-fusion-arts-booster-pack-kor-live-ripz",
+   "detail": "5 of 64 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/one-piece-awakening-of-the-new-era-jap-live-ripz",
+   "detail": "5 of 70 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/op-10-royal-bloodlines-japanese-one-piece-booster-pack",
+   "detail": "5 of 66 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/op-09-emperors-in-the-new-world-japanese-one-piece-booster-pack",
+   "detail": "5 of 80 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/pokemon-151-booster-pack-kor-live-ripz",
+   "detail": "5 of 80 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/pokemon-glory-of-team-rocket-booster-pack-jpn-live-ripz",
+   "detail": "5 of 65 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/pokemon-cyber-judge-booster-pack-jpn-live-ripz",
+   "detail": "5 of 58 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/journey-together-sleeved-english-pokemon-booster-pack",
+   "detail": "5 of 59 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/one-piece-a-fist-of-divine-speed-booster-pack-jpn-live-ripz",
+   "detail": "5 of 71 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/one-piece-twin-champions-booster-pack-jpn-live-ripz",
+   "detail": "5 of 66 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/eb-01-memorial-collection-japanese-one-piece-booster-pack",
+   "detail": "5 of 51 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/eb-02-anime-25th-collection-jpn-live-ripz",
+   "detail": "5 of 77 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/op-07-500-years-in-the-future-japanese-one-piece-booster-pack",
+   "detail": "5 of 67 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/op-12-bond-of-master-and-disciple-jpn-live-ripz",
+   "detail": "5 of 70 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/black-bolt-booster-pack-jpn-live-ripz",
+   "detail": "5 of 117 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/white-flare-japanese-pokemon-booster-pack",
+   "detail": "5 of 117 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/destined-rivals-sleeved-booster-pack-live-ripz",
+   "detail": "5 of 80 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/glory-of-team-rocket-booster-pack-kor-live-ripz",
+   "detail": "5 of 57 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/mega-symphonia-jpn-live-ripz",
+   "detail": "5 of 57 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/mega-brave-japanese-pokemon-booster-pack",
+   "detail": "5 of 57 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/op-13-carrying-on-his-will-japanese-one-piece-booster-pack",
+   "detail": "5 of 90 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/gem-vol-1-chinese-pokemon-booster-pack",
+   "detail": "5 of 35 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/gem-vol-2-s-chinese-booster-pack-live-ripz",
+   "detail": "5 of 46 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/collect-151-surprise-vol-3-chinese-pokemon-booster-pack",
+   "detail": "5 of 54 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/op-10-royal-blood-booster-pack-live-ripz",
+   "detail": "5 of 66 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/guaranteed-hits-trucker-hat",
+   "detail": "5 of 50 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/gem-vol-3-booster-pack-chn-live-ripz",
+   "detail": "5 of 42 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/eb-03-heroines-edition-jpn-live-ripz",
+   "detail": "5 of 62 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/1st-edition-guaranteed-hits-dad-hat-1",
+   "detail": "5 of 47 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/dragonball-new-adventure-fb05-live-ripz",
+   "detail": "5 of 59 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/white-flare-booster-pack-kor-live-ripz",
+   "detail": "5 of 111 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/black-bolt-booster-pack-kor-live-ripz",
+   "detail": "5 of 111 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/the-first-chapter-booster-pack-jpn-live-ripz",
+   "detail": "5 of 23 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/into-the-inklands-booster-pack-live-ripz",
+   "detail": "5 of 41 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/whispers-in-the-well-booster-pack-live-ripz",
+   "detail": "5 of 61 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/reign-of-jafar-booster-pack-live-ripz",
+   "detail": "5 of 41 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/shimmering-skies-booster-pack-live-ripz",
+   "detail": "5 of 41 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/azurite-sea-booster-pack-jpn-live-ripz",
+   "detail": "5 of 23 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/rise-of-the-floodborn-japanese-lorcana-booster-pack",
+   "detail": "5 of 23 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/ursulas-return-booster-pack-jpn-live-ripz",
+   "detail": "5 of 23 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/into-the-inklands-booster-pack-jpn-live-ripz",
+   "detail": "5 of 23 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/op-14-the-azure-seas-seven-booster-pack-jpn-live-ripz",
+   "detail": "5 of 71 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/magic-the-gathering-final-fantasy-play-booster-pack-live-ripz",
+   "detail": "5 of 62 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/mega-dream-booster-pack-jpn-live-ripz",
+   "detail": "5 of 106 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/mtg-the-last-airbender-play-booster-pack-live-ripz",
+   "detail": "5 of 81 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/fabled-booster-pack-live-ripz",
+   "detail": "5 of 61 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/eb-04-egghead-crisis-jpn-live-ripz",
+   "detail": "5 of 59 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/munikis-zero-jpn-live-ripz",
+   "detail": "5 of 68 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/ascended-heroes-live-ripz",
+   "detail": "5 of 119 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/phantasmal-flames-sleeved-live-ripz",
+   "detail": "5 of 52 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/mega-evolution-sleeved-live-ripz",
+   "detail": "5 of 67 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/op-15-adventure-on-kamis-island-jpn-live-ripz",
+   "detail": "5 of 68 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/ninja-spinner-jpn-live-ripz",
+   "detail": "5 of 68 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/wilds-unknown-live-ripz",
+   "detail": "5 of 61 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/abyss-eye-jpn-live-ripz",
+   "detail": "5 of 68 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/op-16-the-time-of-battle-jpn",
+   "detail": "5 of 71 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/chaos-rising-sleeved",
+   "detail": "5 of 51 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/perfect-order-sleeved-english-pokemon-booster-pack",
+   "detail": "5 of 50 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/op-16-the-time-of-battle",
+   "detail": "5 of 68 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/op-14-the-azure-seas-seven",
+   "detail": "5 of 71 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/op-15-adventure-on-kamis-island",
+   "detail": "5 of 68 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/eb-03-heroines-edition",
+   "detail": "5 of 62 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/holo-hit-box",
+   "detail": "5 of 32 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/terastal-gathering-chn",
+   "detail": "5 of 103 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/pitch-black-sleeved",
+   "detail": "5 of 56 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/holohunterz",
+   "detail": "5 of 32 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/trucker-cap",
+   "detail": "5 of 38 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/ascended-heroes-booster-bundle",
+   "detail": "5 of 122 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/storm-emeralda-jpn",
+   "detail": "5 of 68 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/op-17-the-worlds-strongest-warriors-jpn",
+   "detail": "5 of 79 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/30th-celebration-tech-sticker-collection-alolan-exeggutor",
+   "detail": "5 of 137 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/30th-celebration-pack",
+   "detail": "5 of 138 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/30th-celebration-pack-jpn",
+   "detail": "5 of 134 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/30th-celebration-knock-out-collection-pre-sale",
+   "detail": "5 of 134 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/base-shop-limited-card-collection-vol-1",
+   "detail": "5 of 29 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/saikyo-jump-promo-pack-2026-jpn",
+   "detail": "5 of 20 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/30th-celebration-premium-deck-set-espeon-umbreon-jpn",
+   "detail": "5 of 134 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/round1-promo-pack-jpn",
+   "detail": "5 of 20 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/gem-vol-4-booster-pack-chn-live-ripz",
+   "detail": "5 of 51 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/gem-vol-5-booster-pack-chn-live-ripz",
+   "detail": "5 of 51 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/gem-vol-6-booster-pack-chn-live-ripz",
+   "detail": "5 of 51 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/30th-celebration-booster-pack-chn-live-ripz",
+   "detail": "5 of 134 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/30th-celebration-mini-tin",
+   "detail": "5 of 159 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/duck-race-sealed-bundle",
+   "detail": "5 of 35 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/ascended-heroes-vault-bounty",
+   "detail": "5 of 56 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/eb-04-vault",
+   "detail": "5 of 34 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/ascended-heroes-10-packs",
+   "detail": "5 of 119 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/abyss-eye-10-packs",
+   "detail": "5 of 65 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/ninja-spinner-jpn-10-packs",
+   "detail": "5 of 65 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/nihil-zero-jpn-10-packs",
+   "detail": "5 of 65 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/prismatic-evolution-10-packs",
+   "detail": "5 of 82 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/destined-rivals-10-packs",
+   "detail": "5 of 77 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/mega-evolution-10-packs",
+   "detail": "5 of 64 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/journey-together-sleeved-10-packs",
+   "detail": "5 of 56 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/op-16-the-time-of-battle-japanese-one-piece-12-packs",
+   "detail": "5 of 71 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/phantasmal-flames-sleeved-10-packs",
+   "detail": "5 of 49 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/perfect-order-sleeved-10-packs",
+   "detail": "5 of 47 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/chaos-rising-sleeved-10-packs",
+   "detail": "5 of 48 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/op-14-the-azure-seas-seven-jpn-12-packs",
+   "detail": "5 of 71 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/op-10-the-time-of-battle-jpn-12-packs",
+   "detail": "5 of 74 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/pitch-black-sleeved-10-packs",
+   "detail": "5 of 53 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/pitch-black-vault",
+   "detail": "5 of 42 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/eb-03-heroines-edition-japanese-one-piece-12-pack-bundle",
+   "detail": "5 of 62 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/op-07-500-years-in-the-future-jpn-12-packs",
+   "detail": "5 of 67 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/storm-emeralda-10-packs",
+   "detail": "5 of 68 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/op-17-the-worlds-strongest-warriors-jpn-12-packs",
+   "detail": "5 of 79 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/30th-celebration-10-packs",
+   "detail": "5 of 138 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/pack-battle-30th-celebrations-3-packs",
+   "detail": "5 of 138 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/30th-celebration-vault",
+   "detail": "5 of 55 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/stack-the-meter-prismatic-evolutions-4-packs",
+   "detail": "5 of 31 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/products/stack-the-meter-pitch-black-sleeved-4-packs",
+   "detail": "5 of 31 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/pages/contact",
+   "detail": "5 of 14 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/pages/data-sharing-opt-out",
+   "detail": "5 of 17 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/pages/faq",
+   "detail": "5 of 17 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/pages/pokemon",
+   "detail": "5 of 21 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/pages/one-piece-1",
+   "detail": "5 of 19 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/pages/lorcana",
+   "detail": "5 of 19 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/pages/reviews",
+   "detail": "5 of 14 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/pages/flash-deals",
+   "detail": "5 of 14 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/pages/all-vaults",
+   "detail": "5 of 17 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/pokemon-packs-live-openings",
+   "detail": "5 of 41 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/all",
+   "detail": "5 of 73 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/japanese-pokemon-live-breaks",
+   "detail": "5 of 49 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/korean-live-ripz",
+   "detail": "5 of 29 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/one-piece-japanese",
+   "detail": "5 of 53 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/english-one-piece-live-ripz",
+   "detail": "5 of 25 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/mystery-machine",
+   "detail": "5 of 14 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/bounty-packz",
+   "detail": "5 of 26 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/chinese-pokemon-live-ripz",
+   "detail": "5 of 33 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/merch",
+   "detail": "5 of 23 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/sale",
+   "detail": "5 of 19 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/japanese-lorcana",
+   "detail": "5 of 25 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/english-lorcana",
+   "detail": "5 of 27 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/english-dragonball",
+   "detail": "5 of 17 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/english-magic-the-gathering",
+   "detail": "5 of 19 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/japanese-magic-the-gathering",
+   "detail": "5 of 14 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/vault-bounty",
+   "detail": "5 of 25 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/bundles",
+   "detail": "5 of 70 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/pack-battles",
+   "detail": "5 of 17 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/japanese-pokemon-bundles",
+   "detail": "5 of 29 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/english-pokemon-bundles",
+   "detail": "5 of 47 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/japanese-one-piece-bundles",
+   "detail": "5 of 35 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/flash-sales",
+   "detail": "5 of 14 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/vaults-pokemon-english",
+   "detail": "5 of 21 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/vaults-pokemon-japanese",
+   "detail": "5 of 14 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/vaults-onepiece-japanese",
+   "detail": "5 of 17 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/new-arrivals",
+   "detail": "5 of 53 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/duck-race",
+   "detail": "5 of 17 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/one-piece-promos",
+   "detail": "5 of 21 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/english-packs",
+   "detail": "5 of 35 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/english-collections",
+   "detail": "5 of 23 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/japanese-packs",
+   "detail": "5 of 47 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/japanese-collections",
+   "detail": "5 of 17 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/korean-packs",
+   "detail": "5 of 29 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/chinese-packs",
+   "detail": "5 of 33 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/collections/stack-the-meter",
+   "detail": "5 of 17 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/news",
-   "detail": "3 of 72 images have no alt text"
+   "detail": "8 of 78 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/one-piece",
-   "detail": "3 of 72 images have no alt text"
+   "detail": "8 of 78 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/pokemon",
-   "detail": "3 of 72 images have no alt text"
+   "detail": "8 of 78 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/guide-previews",
-   "detail": "3 of 72 images have no alt text"
+   "detail": "8 of 78 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/lorcana",
-   "detail": "3 of 72 images have no alt text"
+   "detail": "8 of 78 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/one-piece/op-18-the-dominance-of-god-card-list-chase-cards",
+   "detail": "5 of 192 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/how-to-play-pokemon-tcg",
+   "detail": "5 of 48 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/how-to-play-one-piece-card-game",
+   "detail": "5 of 41 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/how-to-play-disney-lorcana",
+   "detail": "5 of 43 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/pokemon/aura-seeker-set-guide",
+   "detail": "5 of 179 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/pokemon/delta-reign-set-guide-v-next",
+   "detail": "5 of 253 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/pokemon-wild-card-teaser-reveals-movie-details",
+   "detail": "5 of 20 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/luffy-leads-12-new-card-releases-based-on-wt100-poll-results",
+   "detail": "5 of 22 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/jacob-frank-wins-disney-lorcana-world-championship",
+   "detail": "5 of 21 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/pokemon-center-starts-pre-orders-for-2027-lucario-set",
+   "detail": "5 of 19 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/pokemon-tcg-pocket-legend-of-the-silver-ocean",
+   "detail": "5 of 19 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/one-piece-st-37-st-38-starter-decks-release",
+   "detail": "5 of 20 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/top-10-most-valuable-pokemon-cards-of-2026-revealed",
+   "detail": "5 of 15 images have no alt text"
   },
   {
    "kind": "title_long",
@@ -165,7 +1221,7 @@
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/pokemon/pokemon-30th-celebration-set-guide",
-   "detail": "1 of 237 images have no alt text"
+   "detail": "6 of 243 images have no alt text"
   },
   {
    "kind": "title_long",
@@ -174,10 +1230,28 @@
    "detail": "67 chars"
   },
   {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/exclusive-first-look-at-the-new-squirtle-wartortle-and-blastoise-cards-in-pokemon-tcg-s",
+   "detail": "5 of 15 images have no alt text"
+  },
+  {
    "kind": "title_long",
    "severity": "low",
    "url": "https://holohunterz.com/blogs/news/4-uniquely-rare-psa-10-pokemon-cards-from-1997-combine-for-a-towering-126-6k-in-recent-au",
    "detail": "68 chars"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/4-uniquely-rare-psa-10-pokemon-cards-from-1997-combine-for-a-towering-126-6k-in-recent-au",
+   "detail": "5 of 15 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/pokemon-tcg-live-offers-holiday-cosmetic-rewards",
+   "detail": "5 of 15 images have no alt text"
   },
   {
    "kind": "broken_link",
@@ -210,130 +1284,46 @@
    "detail": "redirects to https://disneylorcana.com/en/"
   },
   {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Emerald_Version",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Evolution_Special_II",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Evolution_Special_III",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Delta_Episode",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Rayquaza_ex_(Delta_Reign_84)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Storm_Emeralda_(TCG)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Delta_Reign_(TCG)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Legendary_Summit_(Delta_Reign_96)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Legendary_Pyroduct_(Delta_Reign_94)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Rayquaza_Cap_(Delta_Reign_100)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Kyogre_(Delta_Reign_26)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Zinnia's_Trust_(Delta_Reign_103)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Talonflame_ex_(Delta_Reign_88)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Aarune_(Delta_Reign_89)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Groudon_(Delta_Reign_53)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "redirected_link",
-   "severity": "low",
-   "url": "https://www.youtube.com/watch?v=MEm2HRIDHEQ",
-   "detail": "redirects to https://www.youtube.com/shorts/MEm2HRIDHEQ"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
+   "kind": "broken_link",
+   "severity": "high",
    "url": "https://bulbapedia.bulbagarden.net/wiki/Kyogre_(MEP_Promo_117",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+   "detail": "HTTP 404 on 1 page(s), e.g. ['https://holohunterz.com/blogs/pokemon/delta-reign-set-guide-v-next']"
   },
   {
-   "kind": "link_unverified",
-   "severity": "low",
+   "kind": "broken_link",
+   "severity": "high",
    "url": "https://bulbapedia.bulbagarden.net/wiki/Delta_Reign_(TCG",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Legendary_Trench_(Delta_Reign_98)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+   "detail": "HTTP 404 on 1 page(s), e.g. ['https://holohunterz.com/blogs/pokemon/delta-reign-set-guide-v-next']"
   },
   {
    "kind": "redirected_link",
    "severity": "low",
    "url": "https://billsarchive.com/articles/30th-celebration-pull-rates.html",
    "detail": "redirects to https://billsarchive.com/30th-celebration.html#pull-rates"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-rp-pokemon.png?v=84954125549146173821797826407",
+   "detail": "635 KB full-size file on 186 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-rp-onepiece.png?v=74819056361856381021797826407",
+   "detail": "606 KB full-size file on 186 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-rp-lorcana.png?v=165091600251133696421797826407",
+   "detail": "1042 KB full-size file on 186 page(s); add &width= so the CDN resizes it"
+  },
+  {
+   "kind": "image_not_resized",
+   "severity": "med",
+   "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-rp-mtg.png?v=64466595756390737841797826407",
+   "detail": "669 KB full-size file on 186 page(s); add &width= so the CDN resizes it"
   },
   {
    "kind": "image_not_resized",
@@ -426,5 +1416,5 @@
    "detail": "404 but Google showed it 4 times in 28 days; 301 it to the live page"
   }
  ],
- "score": 97.0
+ "score": 78.0
 }
