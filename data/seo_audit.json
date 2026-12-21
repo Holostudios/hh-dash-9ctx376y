@@ -1,20 +1,20 @@
 {
- "updated_utc": "2026-12-21T12:38:11Z",
- "audit_generated_utc": "2026-12-21T12:32:40Z",
- "pages": 194,
+ "updated_utc": "2026-12-21T15:45:37Z",
+ "audit_generated_utc": "2026-12-21T15:38:59Z",
+ "pages": 197,
  "pages_by_kind": {
   "products": 127,
-  "pages": 9,
+  "pages": 10,
   "collections": 36,
   "blogs": 5,
-  "articles": 17
+  "articles": 19
  },
- "links_checked": 203,
- "images_checked": 5310,
+ "links_checked": 204,
+ "images_checked": 5313,
  "totals": {
-  "img_total": 11375,
-  "img_no_alt": 998,
-  "img_no_dimensions": 1319
+  "img_total": 11427,
+  "img_no_alt": 1013,
+  "img_no_dimensions": 1331
  },
  "endpoints": {
   "/robots.txt": {
@@ -68,10 +68,10 @@
    "QuantitativeValue": 124
   },
   "pages": {
-   "BreadcrumbList": 9,
-   "ListItem": 9,
-   "Organization": 9,
-   "MerchantReturnPolicy": 9,
+   "BreadcrumbList": 10,
+   "ListItem": 10,
+   "Organization": 10,
+   "MerchantReturnPolicy": 10,
    "FAQPage": 1,
    "Question": 1,
    "Answer": 1
@@ -94,28 +94,29 @@
    "MerchantReturnPolicy": 5
   },
   "articles": {
-   "BreadcrumbList": 17,
-   "ListItem": 17,
+   "BreadcrumbList": 19,
+   "ListItem": 19,
    "VideoObject": 1,
-   "Organization": 17,
-   "MerchantReturnPolicy": 17,
+   "Organization": 19,
+   "MerchantReturnPolicy": 19,
    "FAQPage": 4,
    "Question": 4,
    "Answer": 4,
-   "Article": 17,
-   "Person": 17,
+   "Article": 19,
+   "Person": 19,
    "ImageObject": 7,
-   "WebPage": 17
+   "WebPage": 19
   }
  },
  "issue_counts": {
-  "img_alt_missing": 194,
-  "title_long": 3,
+  "img_alt_missing": 197,
+  "title_short": 1,
+  "title_long": 5,
   "broken_link": 1,
   "redirected_link": 4,
   "link_unverified": 20,
   "image_not_resized": 15,
-  "article_few_internal_links": 3,
+  "article_few_internal_links": 5,
   "dead_ranked_url": 1
  },
  "issues": [
@@ -936,6 +937,18 @@
    "detail": "5 of 17 images have no alt text"
   },
   {
+   "kind": "title_short",
+   "severity": "med",
+   "url": "https://holohunterz.com/pages/rewards",
+   "detail": "19 chars: HoloHunterz Rewards"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/pages/rewards",
+   "detail": "5 of 17 images have no alt text"
+  },
+  {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/collections/pokemon-packs-live-openings",
@@ -1155,31 +1168,31 @@
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/news",
-   "detail": "8 of 80 images have no alt text"
+   "detail": "8 of 81 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/one-piece",
-   "detail": "8 of 80 images have no alt text"
+   "detail": "8 of 81 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/pokemon",
-   "detail": "8 of 80 images have no alt text"
+   "detail": "8 of 81 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/guide-previews",
-   "detail": "8 of 80 images have no alt text"
+   "detail": "8 of 81 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/lorcana",
-   "detail": "8 of 80 images have no alt text"
+   "detail": "8 of 81 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
@@ -1299,6 +1312,30 @@
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/news/pokemon-tcg-live-offers-holiday-cosmetic-rewards",
+   "detail": "5 of 15 images have no alt text"
+  },
+  {
+   "kind": "title_long",
+   "severity": "low",
+   "url": "https://holohunterz.com/blogs/news/kid-pulls-11-000-rgb-mew-cards-from-single-pokemon-pack",
+   "detail": "70 chars"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/kid-pulls-11-000-rgb-mew-cards-from-single-pokemon-pack",
+   "detail": "5 of 15 images have no alt text"
+  },
+  {
+   "kind": "title_long",
+   "severity": "low",
+   "url": "https://holohunterz.com/blogs/news/another-company-just-banned-grading-certain-high-end-pokemon-tcg-cards",
+   "detail": "66 chars"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/another-company-just-banned-grading-certain-high-end-pokemon-tcg-cards",
    "detail": "5 of 15 images have no alt text"
   },
   {
@@ -1455,25 +1492,25 @@
    "kind": "image_not_resized",
    "severity": "med",
    "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-rp-pokemon.png?v=84954125549146173821797826407",
-   "detail": "635 KB full-size file on 194 page(s); add &width= so the CDN resizes it"
+   "detail": "635 KB full-size file on 197 page(s); add &width= so the CDN resizes it"
   },
   {
    "kind": "image_not_resized",
    "severity": "med",
    "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-rp-onepiece.png?v=74819056361856381021797826407",
-   "detail": "606 KB full-size file on 194 page(s); add &width= so the CDN resizes it"
+   "detail": "606 KB full-size file on 197 page(s); add &width= so the CDN resizes it"
   },
   {
    "kind": "image_not_resized",
    "severity": "med",
    "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-rp-lorcana.png?v=165091600251133696421797826407",
-   "detail": "1042 KB full-size file on 194 page(s); add &width= so the CDN resizes it"
+   "detail": "1042 KB full-size file on 197 page(s); add &width= so the CDN resizes it"
   },
   {
    "kind": "image_not_resized",
    "severity": "med",
    "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-rp-mtg.png?v=64466595756390737841797826407",
-   "detail": "669 KB full-size file on 194 page(s); add &width= so the CDN resizes it"
+   "detail": "669 KB full-size file on 197 page(s); add &width= so the CDN resizes it"
   },
   {
    "kind": "image_not_resized",
@@ -1560,11 +1597,23 @@
    "detail": "1 links to products/collections/guides in the post body"
   },
   {
+   "kind": "article_few_internal_links",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/kid-pulls-11-000-rgb-mew-cards-from-single-pokemon-pack",
+   "detail": "1 links to products/collections/guides in the post body"
+  },
+  {
+   "kind": "article_few_internal_links",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/another-company-just-banned-grading-certain-high-end-pokemon-tcg-cards",
+   "detail": "1 links to products/collections/guides in the post body"
+  },
+  {
    "kind": "dead_ranked_url",
    "severity": "high",
    "url": "https://holohunterz.com/products/shipping-insurance",
    "detail": "404 but Google showed it 4 times in 28 days; 301 it to the live page"
   }
  ],
- "score": 78.0
+ "score": 77.0
 }
