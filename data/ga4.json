@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-21T03:03:04Z",
+ "updated_utc": "2026-12-21T03:47:46Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
@@ -24,8 +24,8 @@
   },
   {
    "sessionDefaultChannelGroup": "Organic Video",
-   "sessions": 29.0,
-   "engagedSessions": 27.0,
+   "sessions": 30.0,
+   "engagedSessions": 28.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -38,7 +38,7 @@
   },
   {
    "sessionDefaultChannelGroup": "Unassigned",
-   "sessions": 5.0,
+   "sessions": 6.0,
    "engagedSessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -116,16 +116,16 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionSourceMedium": "(data not available)",
-   "sessions": 2.0,
-   "engagedSessions": 2.0,
+   "sessionSourceMedium": "(not set)",
+   "sessions": 3.0,
+   "engagedSessions": 0.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
   {
-   "sessionSourceMedium": "(not set)",
+   "sessionSourceMedium": "(data not available)",
    "sessions": 2.0,
-   "engagedSessions": 0.0,
+   "engagedSessions": 2.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -173,6 +173,13 @@
   },
   {
    "sessionSourceMedium": "search.brave.com / referral",
+   "sessions": 1.0,
+   "engagedSessions": 1.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionSourceMedium": "youtube / ",
    "sessions": 1.0,
    "engagedSessions": 1.0,
    "ecommercePurchases": 0.0,
@@ -251,15 +258,15 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionCampaignName": "(cross-network)",
-   "sessionSourceMedium": "(data not available)",
-   "sessions": 2.0,
+   "sessionCampaignName": "(not set)",
+   "sessionSourceMedium": "(not set)",
+   "sessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
   {
-   "sessionCampaignName": "(not set)",
-   "sessionSourceMedium": "(not set)",
+   "sessionCampaignName": "(cross-network)",
+   "sessionSourceMedium": "(data not available)",
    "sessions": 2.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -282,6 +289,13 @@
    "sessionCampaignName": "Shopping Free Listings",
    "sessionSourceMedium": "google / organic",
    "sessions": 2.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionCampaignName": "",
+   "sessionSourceMedium": "youtube / ",
+   "sessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -615,8 +629,8 @@
   },
   {
    "landingPagePlusQueryString": "/blogs/pokemon/aura-seeker-set-guide",
-   "sessions": 16.0,
-   "engagedSessions": 15.0,
+   "sessions": 17.0,
+   "engagedSessions": 16.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -840,8 +854,8 @@
   },
   {
    "date": "20261220",
-   "sessions": 2.0,
-   "totalUsers": 2.0,
+   "sessions": 3.0,
+   "totalUsers": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   }
@@ -849,11 +863,11 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 13878.0
+   "eventCount": 13898.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4404.0
+   "eventCount": 4405.0
   },
   {
    "eventName": "first_visit",
@@ -861,7 +875,7 @@
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2590.0
+   "eventCount": 2600.0
   },
   {
    "eventName": "view_item",
@@ -924,9 +938,9 @@
    "eventCount": 4.0
   }
  ],
- "realtime_active_users": 0,
+ "realtime_active_users": 2,
  "tracking_health": {
-  "page_view": 13878.0,
+  "page_view": 13898.0,
   "view_item": 1228.0,
   "add_to_cart": 94.0,
   "begin_checkout": 16.0,
