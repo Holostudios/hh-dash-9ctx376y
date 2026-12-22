@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-22T00:50:05Z",
- "audit_generated_utc": "2026-12-22T00:44:10Z",
+ "updated_utc": "2026-12-22T07:24:51Z",
+ "audit_generated_utc": "2026-12-22T07:17:43Z",
  "pages": 198,
  "pages_by_kind": {
   "products": 127,
@@ -9,10 +9,10 @@
   "blogs": 5,
   "articles": 20
  },
- "links_checked": 204,
- "images_checked": 5314,
+ "links_checked": 206,
+ "images_checked": 5315,
  "totals": {
-  "img_total": 11442,
+  "img_total": 11447,
   "img_no_alt": 1018,
   "img_no_dimensions": 1335
  },
@@ -1169,31 +1169,31 @@
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/news",
-   "detail": "8 of 81 images have no alt text"
+   "detail": "8 of 82 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/one-piece",
-   "detail": "8 of 81 images have no alt text"
+   "detail": "8 of 82 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/pokemon",
-   "detail": "8 of 81 images have no alt text"
+   "detail": "8 of 82 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/guide-previews",
-   "detail": "8 of 81 images have no alt text"
+   "detail": "8 of 82 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/lorcana",
-   "detail": "8 of 81 images have no alt text"
+   "detail": "8 of 82 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
