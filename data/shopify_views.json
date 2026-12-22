@@ -5,14 +5,6 @@
 "gran": "day",
 "series": [
 {
-"x": "2026-12-15",
-"sales": 0,
-"orders": 0,
-"sessions": 36,
-"carts": 5,
-"done": 0
-},
-{
 "x": "2026-12-16",
 "sales": 0,
 "orders": 0,
@@ -56,8 +48,16 @@
 "x": "2026-12-21",
 "sales": 0,
 "orders": 0,
-"sessions": 16,
-"carts": 4,
+"sessions": 24,
+"carts": 5,
+"done": 0
+},
+{
+"x": "2026-12-22",
+"sales": 0,
+"orders": 0,
+"sessions": 2,
+"carts": 1,
 "done": 0
 }
 ],
@@ -65,13 +65,13 @@
 "total": 14.81,
 "orders": 25,
 "aov": 0.59,
-"sessions": 4061
+"sessions": 4035
 },
 "prev": {
 "total": 0.0,
 "orders": 6,
 "aov": 0.0,
-"sessions": 1218
+"sessions": 1117
 },
 "channels": [
 {
@@ -88,12 +88,12 @@
 {
 "name": "Direct",
 "rev": 14.81,
-"orders": 26.0,
-"sessions": 4059.0,
+"orders": 25.0,
+"sessions": 4045.0,
 "carts": 124.0,
-"checkouts": 12.0,
-"completed": 7.0,
-"conv": 0.0017,
+"checkouts": 11.0,
+"completed": 6.0,
+"conv": 0.0015,
 "rps": 0.0
 },
 {
@@ -111,7 +111,7 @@
 "name": "Shop App",
 "rev": 0,
 "orders": 0,
-"sessions": 13.0,
+"sessions": 14.0,
 "carts": 0,
 "checkouts": 1.0,
 "completed": 0,
@@ -120,23 +120,23 @@
 }
 ],
 "funnel": {
-"sessions": 4084.0,
+"sessions": 4071.0,
 "carts": 124.0,
-"checkouts": 13.0,
-"completed": 7.0
+"checkouts": 12.0,
+"completed": 6.0
 },
-"avgconv": 0.0017140058765915769,
+"avgconv": 0.0014738393515106854,
 "content": [
 {
 "path": "/",
 "type": "Homepage",
 "rev": 0,
 "orders": 0,
-"sessions": 2067,
+"sessions": 2063,
 "carts": 70,
 "checkouts": 16,
 "completed": 8,
-"conv": 0.0038703434929850023,
+"conv": 0.003877847794474067,
 "rps": 0.0,
 "atc": 0.0339,
 "why": [
@@ -196,7 +196,7 @@
 "type": "Blog Post",
 "rev": 0,
 "orders": 0,
-"sessions": 234,
+"sessions": 235,
 "carts": 1,
 "checkouts": 0,
 "completed": 0,
@@ -321,22 +321,6 @@
 ]
 },
 {
-"path": "/pages/this-page-does-not-exist-hh404",
-"type": "Page",
-"rev": 0,
-"orders": 0,
-"sessions": 138,
-"carts": 0,
-"checkouts": 0,
-"completed": 0,
-"conv": 0.0,
-"rps": 0.0,
-"atc": 0.0,
-"why": [
-"Traffic, no sales yet"
-]
-},
-{
 "path": "/pages/queue",
 "type": "Page",
 "rev": 0,
@@ -353,8 +337,24 @@
 ]
 },
 {
-"path": "/collections/bounty-packz",
-"type": "Collection",
+"path": "/pages/this-page-does-not-exist-hh404",
+"type": "Page",
+"rev": 0,
+"orders": 0,
+"sessions": 138,
+"carts": 0,
+"checkouts": 0,
+"completed": 0,
+"conv": 0.0,
+"rps": 0.0,
+"atc": 0.0,
+"why": [
+"Traffic, no sales yet"
+]
+},
+{
+"path": "/search",
+"type": "Page",
 "rev": 0,
 "orders": 0,
 "sessions": 136,
@@ -369,8 +369,8 @@
 ]
 },
 {
-"path": "/search",
-"type": "Page",
+"path": "/collections/bounty-packz",
+"type": "Collection",
 "rev": 0,
 "orders": 0,
 "sessions": 136,
@@ -433,6 +433,22 @@
 ]
 },
 {
+"path": "/pages/contact",
+"type": "Page",
+"rev": 0,
+"orders": 0,
+"sessions": 116,
+"carts": 1,
+"checkouts": 0,
+"completed": 0,
+"conv": 0.0,
+"rps": 0.0,
+"atc": 0.0086,
+"why": [
+"Traffic, no sales yet"
+]
+},
+{
 "path": "/pages/one-piece-1",
 "type": "Page",
 "rev": 0,
@@ -444,22 +460,6 @@
 "conv": 0.0,
 "rps": 0.0,
 "atc": 0.0,
-"why": [
-"Traffic, no sales yet"
-]
-},
-{
-"path": "/pages/contact",
-"type": "Page",
-"rev": 0,
-"orders": 0,
-"sessions": 114,
-"carts": 1,
-"checkouts": 0,
-"completed": 0,
-"conv": 0.0,
-"rps": 0.0,
-"atc": 0.0088,
 "why": [
 "Traffic, no sales yet"
 ]
@@ -539,14 +539,6 @@
 "label": "Last 30 days",
 "gran": "day",
 "series": [
-{
-"x": "2026-11-22",
-"sales": 0,
-"orders": 0,
-"sessions": 8,
-"carts": 0,
-"done": 0
-},
 {
 "x": "2026-11-23",
 "sales": 0,
@@ -775,8 +767,16 @@
 "x": "2026-12-21",
 "sales": 0,
 "orders": 0,
-"sessions": 16,
-"carts": 4,
+"sessions": 24,
+"carts": 5,
+"done": 0
+},
+{
+"x": "2026-12-22",
+"sales": 0,
+"orders": 0,
+"sessions": 2,
+"carts": 1,
 "done": 0
 }
 ],
@@ -784,21 +784,21 @@
 "total": 14.81,
 "orders": 33,
 "aov": 0.45,
-"sessions": 8630
+"sessions": 8632
 },
 "prev": {
-"total": 2412.88,
-"orders": 35,
-"aov": 68.94,
-"sessions": 465
+"total": 2200.93,
+"orders": 31,
+"aov": 71.0,
+"sessions": 424
 },
 "channels": [
 {
 "name": "YouTube",
 "rev": 0,
 "orders": 0,
-"sessions": 11.0,
-"carts": 1.0,
+"sessions": 10.0,
+"carts": 0,
 "checkouts": 0,
 "completed": 0,
 "conv": 0.0,
@@ -808,8 +808,8 @@
 "name": "Direct",
 "rev": 14.81,
 "orders": 31.0,
-"sessions": 8516.0,
-"carts": 205.0,
+"sessions": 8521.0,
+"carts": 207.0,
 "checkouts": 22.0,
 "completed": 10.0,
 "conv": 0.0012,
@@ -819,7 +819,7 @@
 "name": "Organic Search",
 "rev": 0,
 "orders": 0,
-"sessions": 66.0,
+"sessions": 62.0,
 "carts": 0,
 "checkouts": 0,
 "completed": 0,
@@ -830,7 +830,7 @@
 "name": "Shop App",
 "rev": 0,
 "orders": 0,
-"sessions": 19.0,
+"sessions": 20.0,
 "carts": 0,
 "checkouts": 2.0,
 "completed": 0,
@@ -841,7 +841,7 @@
 "name": "Social",
 "rev": 0,
 "orders": 0,
-"sessions": 18.0,
+"sessions": 17.0,
 "carts": 1.0,
 "checkouts": 0,
 "completed": 0,
@@ -862,7 +862,7 @@
 ],
 "funnel": {
 "sessions": 8631.0,
-"carts": 207.0,
+"carts": 208.0,
 "checkouts": 24.0,
 "completed": 10.0
 },
@@ -873,11 +873,11 @@
 "type": "Homepage",
 "rev": 0,
 "orders": 0,
-"sessions": 2067,
+"sessions": 2063,
 "carts": 70,
 "checkouts": 16,
 "completed": 8,
-"conv": 0.0038703434929850023,
+"conv": 0.003877847794474067,
 "rps": 0.0,
 "atc": 0.0339,
 "why": [
@@ -937,7 +937,7 @@
 "type": "Blog Post",
 "rev": 0,
 "orders": 0,
-"sessions": 234,
+"sessions": 235,
 "carts": 1,
 "checkouts": 0,
 "completed": 0,
@@ -1062,22 +1062,6 @@
 ]
 },
 {
-"path": "/pages/this-page-does-not-exist-hh404",
-"type": "Page",
-"rev": 0,
-"orders": 0,
-"sessions": 138,
-"carts": 0,
-"checkouts": 0,
-"completed": 0,
-"conv": 0.0,
-"rps": 0.0,
-"atc": 0.0,
-"why": [
-"Traffic, no sales yet"
-]
-},
-{
 "path": "/pages/queue",
 "type": "Page",
 "rev": 0,
@@ -1094,8 +1078,24 @@
 ]
 },
 {
-"path": "/collections/bounty-packz",
-"type": "Collection",
+"path": "/pages/this-page-does-not-exist-hh404",
+"type": "Page",
+"rev": 0,
+"orders": 0,
+"sessions": 138,
+"carts": 0,
+"checkouts": 0,
+"completed": 0,
+"conv": 0.0,
+"rps": 0.0,
+"atc": 0.0,
+"why": [
+"Traffic, no sales yet"
+]
+},
+{
+"path": "/search",
+"type": "Page",
 "rev": 0,
 "orders": 0,
 "sessions": 136,
@@ -1110,8 +1110,8 @@
 ]
 },
 {
-"path": "/search",
-"type": "Page",
+"path": "/collections/bounty-packz",
+"type": "Collection",
 "rev": 0,
 "orders": 0,
 "sessions": 136,
@@ -1174,6 +1174,22 @@
 ]
 },
 {
+"path": "/pages/contact",
+"type": "Page",
+"rev": 0,
+"orders": 0,
+"sessions": 116,
+"carts": 1,
+"checkouts": 0,
+"completed": 0,
+"conv": 0.0,
+"rps": 0.0,
+"atc": 0.0086,
+"why": [
+"Traffic, no sales yet"
+]
+},
+{
 "path": "/pages/one-piece-1",
 "type": "Page",
 "rev": 0,
@@ -1185,22 +1201,6 @@
 "conv": 0.0,
 "rps": 0.0,
 "atc": 0.0,
-"why": [
-"Traffic, no sales yet"
-]
-},
-{
-"path": "/pages/contact",
-"type": "Page",
-"rev": 0,
-"orders": 0,
-"sessions": 114,
-"carts": 1,
-"checkouts": 0,
-"completed": 0,
-"conv": 0.0,
-"rps": 0.0,
-"atc": 0.0088,
 "why": [
 "Traffic, no sales yet"
 ]
@@ -1305,7 +1305,7 @@
 "med": "",
 "camp": "",
 "ref": "direct",
-"sessions": 16,
+"sessions": 18,
 "carts": 0,
 "completed": 0,
 "conv": 0.0,
@@ -1382,7 +1382,7 @@
 "med": "social",
 "camp": "",
 "ref": "instagram",
-"sessions": 4,
+"sessions": 3,
 "carts": 1,
 "completed": 0,
 "conv": 0.0,
@@ -1427,14 +1427,6 @@
 "label": "Last 90 days",
 "gran": "day",
 "series": [
-{
-"x": "2026-09-22",
-"sales": 0,
-"orders": 0,
-"sessions": 16,
-"carts": 0,
-"done": 0
-},
 {
 "x": "2026-09-23",
 "sales": 0,
@@ -2151,8 +2143,16 @@
 "x": "2026-12-21",
 "sales": 0,
 "orders": 0,
-"sessions": 16,
-"carts": 4,
+"sessions": 24,
+"carts": 5,
+"done": 0
+},
+{
+"x": "2026-12-22",
+"sales": 0,
+"orders": 0,
+"sessions": 2,
+"carts": 1,
 "done": 0
 }
 ],
@@ -2160,7 +2160,7 @@
 "total": 25267.84,
 "orders": 323,
 "aov": 78.23,
-"sessions": 18526
+"sessions": 18520
 },
 "prev": null,
 "channels": [
@@ -2168,19 +2168,19 @@
 "name": "YouTube",
 "rev": 14857.78,
 "orders": 146.0,
-"sessions": 458.0,
+"sessions": 452.0,
 "carts": 166.0,
 "checkouts": 142.0,
 "completed": 116.0,
-"conv": 0.2533,
-"rps": 32.44
+"conv": 0.2566,
+"rps": 32.87
 },
 {
 "name": "Direct",
 "rev": 4084.5,
 "orders": 84.0,
-"sessions": 17694.0,
-"carts": 418.0,
+"sessions": 17695.0,
+"carts": 420.0,
 "checkouts": 156.0,
 "completed": 106.0,
 "conv": 0.006,
@@ -2201,23 +2201,23 @@
 "name": "Organic Search",
 "rev": 649.46,
 "orders": 8.0,
-"sessions": 279.0,
+"sessions": 277.0,
 "carts": 18.0,
 "checkouts": 18.0,
 "completed": 9.0,
-"conv": 0.0323,
-"rps": 2.33
+"conv": 0.0325,
+"rps": 2.34
 },
 {
 "name": "Shop App",
 "rev": 689.28,
 "orders": 9.0,
-"sessions": 59.0,
+"sessions": 60.0,
 "carts": 17.0,
 "checkouts": 4.0,
 "completed": 2.0,
-"conv": 0.0339,
-"rps": 11.68
+"conv": 0.0333,
+"rps": 11.49
 },
 {
 "name": "Social",
@@ -2243,25 +2243,25 @@
 }
 ],
 "funnel": {
-"sessions": 18517.0,
-"carts": 620.0,
+"sessions": 18511.0,
+"carts": 622.0,
 "checkouts": 320.0,
 "completed": 233.0
 },
-"avgconv": 0.012583031808608305,
+"avgconv": 0.012587110366808924,
 "content": [
 {
 "path": "/",
 "type": "Homepage",
 "rev": 18433.2,
 "orders": 209,
-"sessions": 7289,
-"carts": 329,
+"sessions": 7283,
+"carts": 330,
 "checkouts": 205,
 "completed": 158,
-"conv": 0.02167649883385924,
+"conv": 0.021694356721131403,
 "rps": 2.53,
-"atc": 0.0451,
+"atc": 0.0453,
 "why": [
 "Revenue leader",
 "1.7× avg conv"
@@ -2465,11 +2465,11 @@
 "type": "Collection",
 "rev": 67.76,
 "orders": 2,
-"sessions": 498,
+"sessions": 497,
 "carts": 3,
 "checkouts": 4,
 "completed": 2,
-"conv": 0.004016064257028112,
+"conv": 0.004024144869215292,
 "rps": 0.14,
 "atc": 0.006,
 "why": [
@@ -2529,13 +2529,13 @@
 "type": "Product Page",
 "rev": 38.48,
 "orders": 1,
-"sessions": 606,
+"sessions": 605,
 "carts": 20,
 "checkouts": 3,
 "completed": 1,
-"conv": 0.0016501650165016502,
+"conv": 0.001652892561983471,
 "rps": 0.06,
-"atc": 0.033,
+"atc": 0.0331,
 "why": [
 "1 orders"
 ]
@@ -2589,22 +2589,6 @@
 ]
 },
 {
-"path": "/blogs/pokemon/delta-reign-set-guide",
-"type": "Blog Post",
-"rev": 0,
-"orders": 0,
-"sessions": 502,
-"carts": 2,
-"checkouts": 1,
-"completed": 0,
-"conv": 0.0,
-"rps": 0.0,
-"atc": 0.004,
-"why": [
-"Traffic, no sales yet"
-]
-},
-{
 "path": "/products/30th-celebration-vault",
 "type": "Product Page",
 "rev": 0,
@@ -2616,6 +2600,22 @@
 "conv": 0.0,
 "rps": 0.0,
 "atc": 0.002,
+"why": [
+"Traffic, no sales yet"
+]
+},
+{
+"path": "/blogs/pokemon/delta-reign-set-guide",
+"type": "Blog Post",
+"rev": 0,
+"orders": 0,
+"sessions": 502,
+"carts": 2,
+"checkouts": 1,
+"completed": 0,
+"conv": 0.0,
+"rps": 0.0,
+"atc": 0.004,
 "why": [
 "Traffic, no sales yet"
 ]
@@ -2689,7 +2689,7 @@
 "type": "Blog Post",
 "rev": 0,
 "orders": 0,
-"sessions": 239,
+"sessions": 240,
 "carts": 1,
 "checkouts": 0,
 "completed": 0,
@@ -2786,13 +2786,13 @@
 "type": "Page",
 "rev": 0,
 "orders": 0,
-"sessions": 160,
+"sessions": 162,
 "carts": 1,
 "checkouts": 0,
 "completed": 0,
 "conv": 0.0,
 "rps": 0.0,
-"atc": 0.0063,
+"atc": 0.0062,
 "why": [
 "Traffic, no sales yet"
 ]
@@ -2830,22 +2830,6 @@
 ]
 },
 {
-"path": "/pages/this-page-does-not-exist-hh404",
-"type": "Page",
-"rev": 0,
-"orders": 0,
-"sessions": 138,
-"carts": 0,
-"checkouts": 0,
-"completed": 0,
-"conv": 0.0,
-"rps": 0.0,
-"atc": 0.0,
-"why": [
-"Traffic, no sales yet"
-]
-},
-{
 "path": "/pages/queue",
 "type": "Page",
 "rev": 0,
@@ -2862,17 +2846,17 @@
 ]
 },
 {
-"path": "/pages/pokemon",
+"path": "/pages/this-page-does-not-exist-hh404",
 "type": "Page",
 "rev": 0,
 "orders": 0,
-"sessions": 131,
-"carts": 2,
-"checkouts": 1,
+"sessions": 138,
+"carts": 0,
+"checkouts": 0,
 "completed": 0,
 "conv": 0.0,
 "rps": 0.0,
-"atc": 0.0153,
+"atc": 0.0,
 "why": [
 "Traffic, no sales yet"
 ]
@@ -2905,6 +2889,22 @@
 "conv": 0.0,
 "rps": 0.0,
 "atc": 0.0,
+"why": [
+"Traffic, no sales yet"
+]
+},
+{
+"path": "/pages/pokemon",
+"type": "Page",
+"rev": 0,
+"orders": 0,
+"sessions": 131,
+"carts": 2,
+"checkouts": 1,
+"completed": 0,
+"conv": 0.0,
+"rps": 0.0,
+"atc": 0.0153,
 "why": [
 "Traffic, no sales yet"
 ]
@@ -3027,7 +3027,7 @@
 "med": "product_shelf",
 "camp": "sag_organic",
 "ref": "direct",
-"sessions": 96,
+"sessions": 95,
 "carts": 5,
 "completed": 0,
 "conv": 0.0,
@@ -3038,7 +3038,7 @@
 "med": "",
 "camp": "",
 "ref": "direct",
-"sessions": 16,
+"sessions": 18,
 "carts": 0,
 "completed": 0,
 "conv": 0.0,
@@ -3137,7 +3137,7 @@
 "med": "product_sync",
 "camp": "sag_organic",
 "ref": "google",
-"sessions": 2,
+"sessions": 1,
 "carts": 0,
 "completed": 0,
 "conv": 0.0,
@@ -3285,7 +3285,7 @@
 "x": "2026-12",
 "sales": 14.81,
 "orders": 32,
-"sessions": 7890,
+"sessions": 7900,
 "newc": 0,
 "retc": 2
 }
@@ -3294,7 +3294,7 @@
 "total": 246557.24,
 "orders": 2497,
 "aov": 98.74,
-"sessions": 29515
+"sessions": 29525
 },
 "prev": null,
 "channels": [
@@ -3313,8 +3313,8 @@
 "name": "Direct",
 "rev": 72412.15,
 "orders": 698.0,
-"sessions": 24180.0,
-"carts": 1651.0,
+"sessions": 24189.0,
+"carts": 1653.0,
 "checkouts": 1281.0,
 "completed": 906.0,
 "conv": 0.0375,
@@ -3346,12 +3346,12 @@
 "name": "Shop App",
 "rev": 9254.69,
 "orders": 113.0,
-"sessions": 247.0,
+"sessions": 248.0,
 "carts": 64.0,
 "checkouts": 41.0,
 "completed": 33.0,
-"conv": 0.1336,
-"rps": 37.47
+"conv": 0.1331,
+"rps": 37.32
 },
 {
 "name": "Social",
@@ -3388,23 +3388,23 @@
 }
 ],
 "funnel": {
-"sessions": 29514.0,
-"carts": 3355.0,
+"sessions": 29524.0,
+"carts": 3357.0,
 "checkouts": 2643.0,
 "completed": 2009.0
 },
-"avgconv": 0.06806939079758759,
+"avgconv": 0.06804633518493429,
 "content": [
 {
 "path": "/",
 "type": "Homepage",
 "rev": 171960.8,
 "orders": 1759,
-"sessions": 14368,
-"carts": 2250,
+"sessions": 14370,
+"carts": 2251,
 "checkouts": 1777,
 "completed": 1421,
-"conv": 0.09890033407572384,
+"conv": 0.09888656924147529,
 "rps": 11.97,
 "atc": 0.1566,
 "why": [
@@ -3865,22 +3865,6 @@
 ]
 },
 {
-"path": "/blogs/pokemon/delta-reign-set-guide",
-"type": "Blog Post",
-"rev": 0,
-"orders": 0,
-"sessions": 502,
-"carts": 2,
-"checkouts": 1,
-"completed": 0,
-"conv": 0.0,
-"rps": 0.0,
-"atc": 0.004,
-"why": [
-"Traffic, no sales yet"
-]
-},
-{
 "path": "/products/30th-celebration-vault",
 "type": "Product Page",
 "rev": 0,
@@ -3892,6 +3876,22 @@
 "conv": 0.0,
 "rps": 0.0,
 "atc": 0.002,
+"why": [
+"Traffic, no sales yet"
+]
+},
+{
+"path": "/blogs/pokemon/delta-reign-set-guide",
+"type": "Blog Post",
+"rev": 0,
+"orders": 0,
+"sessions": 502,
+"carts": 2,
+"checkouts": 1,
+"completed": 0,
+"conv": 0.0,
+"rps": 0.0,
+"atc": 0.004,
 "why": [
 "Traffic, no sales yet"
 ]
@@ -3966,7 +3966,7 @@
 "type": "Blog Post",
 "rev": 0,
 "orders": 0,
-"sessions": 239,
+"sessions": 240,
 "carts": 1,
 "checkouts": 0,
 "completed": 0,
@@ -4147,7 +4147,7 @@
 "x": "2025-12",
 "sales": 0,
 "orders": 0,
-"sessions": 121,
+"sessions": 108,
 "newc": 0,
 "retc": 0
 },
@@ -4243,7 +4243,7 @@
 "x": "2026-12",
 "sales": 14.81,
 "orders": 32,
-"sessions": 7890,
+"sessions": 7900,
 "newc": 0,
 "retc": 2
 }
@@ -4252,7 +4252,7 @@
 "total": 246557.24,
 "orders": 2497,
 "aov": 98.74,
-"sessions": 29636
+"sessions": 29633
 },
 "prev": null,
 "channels": [
@@ -4271,8 +4271,8 @@
 "name": "Direct",
 "rev": 72412.15,
 "orders": 698.0,
-"sessions": 24273.0,
-"carts": 1651.0,
+"sessions": 24274.0,
+"carts": 1653.0,
 "checkouts": 1281.0,
 "completed": 906.0,
 "conv": 0.0373,
@@ -4293,12 +4293,12 @@
 "name": "Organic Search",
 "rev": 4266.64,
 "orders": 53.0,
-"sessions": 800.0,
+"sessions": 797.0,
 "carts": 103.0,
 "checkouts": 80.0,
 "completed": 53.0,
-"conv": 0.0663,
-"rps": 5.33
+"conv": 0.0665,
+"rps": 5.35
 },
 {
 "name": "Shop App",
@@ -4337,32 +4337,32 @@
 "name": "Referral / Other",
 "rev": 983.76,
 "orders": 35.0,
-"sessions": 27.0,
+"sessions": 26.0,
 "carts": 3.0,
 "checkouts": 3.0,
 "completed": 2.0,
-"conv": 0.0741,
-"rps": 36.44
+"conv": 0.0769,
+"rps": 37.84
 }
 ],
 "funnel": {
-"sessions": 29635.0,
-"carts": 3355.0,
+"sessions": 29632.0,
+"carts": 3357.0,
 "checkouts": 2643.0,
 "completed": 2009.0
 },
-"avgconv": 0.06779146279736797,
+"avgconv": 0.06779832613390929,
 "content": [
 {
 "path": "/",
 "type": "Homepage",
 "rev": 171960.8,
 "orders": 1759,
-"sessions": 14368,
-"carts": 2250,
+"sessions": 14370,
+"carts": 2251,
 "checkouts": 1777,
 "completed": 1421,
-"conv": 0.09890033407572384,
+"conv": 0.09888656924147529,
 "rps": 11.97,
 "atc": 0.1566,
 "why": [
@@ -4823,22 +4823,6 @@
 ]
 },
 {
-"path": "/blogs/pokemon/delta-reign-set-guide",
-"type": "Blog Post",
-"rev": 0,
-"orders": 0,
-"sessions": 502,
-"carts": 2,
-"checkouts": 1,
-"completed": 0,
-"conv": 0.0,
-"rps": 0.0,
-"atc": 0.004,
-"why": [
-"Traffic, no sales yet"
-]
-},
-{
 "path": "/products/30th-celebration-vault",
 "type": "Product Page",
 "rev": 0,
@@ -4850,6 +4834,22 @@
 "conv": 0.0,
 "rps": 0.0,
 "atc": 0.002,
+"why": [
+"Traffic, no sales yet"
+]
+},
+{
+"path": "/blogs/pokemon/delta-reign-set-guide",
+"type": "Blog Post",
+"rev": 0,
+"orders": 0,
+"sessions": 502,
+"carts": 2,
+"checkouts": 1,
+"completed": 0,
+"conv": 0.0,
+"rps": 0.0,
+"atc": 0.004,
 "why": [
 "Traffic, no sales yet"
 ]
@@ -4924,7 +4924,7 @@
 "type": "Blog Post",
 "rev": 0,
 "orders": 0,
-"sessions": 239,
+"sessions": 240,
 "carts": 1,
 "checkouts": 0,
 "completed": 0,
@@ -5121,13 +5121,13 @@
 }
 ],
 "last_order": "2026-12-19",
-"days_since_order": 2,
+"days_since_order": 3,
 "monthly": [
 {
 "x": "2025-12",
 "sales": 0,
 "orders": 0,
-"sessions": 121,
+"sessions": 108,
 "newc": 0,
 "retc": 0
 },
@@ -5223,7 +5223,7 @@
 "x": "2026-12",
 "sales": 14.81,
 "orders": 32,
-"sessions": 7890,
+"sessions": 7900,
 "newc": 0,
 "retc": 2
 }
@@ -5264,7 +5264,7 @@
 "completed": 0
 }
 },
-"shopify_snapshot": "2026-12-21 01:43 PM PT",
-"fetched_utc": "2026-12-21T21:43:04Z",
-"through_day": "2026-12-21"
+"shopify_snapshot": "2026-12-22 11:58 AM PT",
+"fetched_utc": "2026-12-22T19:58:02Z",
+"through_day": "2026-12-22"
 }
