@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-22T03:32:48Z",
+ "updated_utc": "2026-12-22T04:17:46Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
@@ -31,7 +31,7 @@
   },
   {
    "sessionDefaultChannelGroup": "AI Assistant",
-   "sessions": 19.0,
+   "sessions": 20.0,
    "engagedSessions": 18.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -89,7 +89,7 @@
   },
   {
    "sessionSourceMedium": "chatgpt.com / ai-assistant",
-   "sessions": 19.0,
+   "sessions": 20.0,
    "engagedSessions": 18.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -225,7 +225,7 @@
   {
    "sessionCampaignName": "(ai-assistant)",
    "sessionSourceMedium": "chatgpt.com / ai-assistant",
-   "sessions": 19.0,
+   "sessions": 20.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -840,7 +840,7 @@
   },
   {
    "date": "20261221",
-   "sessions": 19.0,
+   "sessions": 20.0,
    "totalUsers": 10.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -853,7 +853,7 @@
   },
   {
    "eventName": "session_start",
-   "eventCount": 4433.0
+   "eventCount": 4434.0
   },
   {
    "eventName": "first_visit",
@@ -896,12 +896,12 @@
    "eventCount": 95.0
   },
   {
-   "eventName": "form_submit",
+   "eventName": "click",
    "eventCount": 22.0
   },
   {
-   "eventName": "click",
-   "eventCount": 21.0
+   "eventName": "form_submit",
+   "eventCount": 22.0
   },
   {
    "eventName": "begin_checkout",
