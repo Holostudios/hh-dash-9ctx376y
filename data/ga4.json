@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-22T19:32:45Z",
+ "updated_utc": "2026-12-22T20:17:47Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
@@ -928,7 +928,7 @@
    "eventCount": 2.0
   }
  ],
- "realtime_active_users": 1,
+ "realtime_active_users": 0,
  "tracking_health": {
   "page_view": 14092.0,
   "view_item": 1234.0,
