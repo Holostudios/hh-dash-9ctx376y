@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-22T20:56:41Z",
+ "updated_utc": "2026-12-22T21:47:51Z",
  "range_days": 60,
  "range_start": "2026-10-23",
- "orders_counted": 51,
+ "orders_counted": 50,
  "by_source": [
   {
    "key": "https://www.youtube.com/ (-)",
-   "orders": 17,
-   "revenue": 1415.48
+   "orders": 16,
+   "revenue": 1309.19
   },
   {
    "key": "direct (-)",
@@ -29,8 +29,8 @@
  "by_landing": [
   {
    "key": "/",
-   "orders": 25,
-   "revenue": 2063.41
+   "orders": 24,
+   "revenue": 1957.12
   },
   {
    "key": "(unknown)",
@@ -66,8 +66,8 @@
  "by_channel": [
   {
    "key": "Online Store",
-   "orders": 32,
-   "revenue": 2412.73
+   "orders": 31,
+   "revenue": 2306.44
   },
   {
    "key": "458571153409",
@@ -93,15 +93,15 @@
   },
   {
    "key": "live rip / break",
-   "orders": 12,
-   "revenue": 944.79
+   "orders": 11,
+   "revenue": 838.5
   }
  ],
  "by_day": [
   {
    "key": "2026-10-23",
-   "orders": 4,
-   "revenue": 211.95
+   "orders": 3,
+   "revenue": 105.66
   },
   {
    "key": "2026-10-27",
@@ -142,8 +142,8 @@
  "by_first_touch": [
   {
    "key": "direct",
-   "orders": 16,
-   "revenue": 1239.32
+   "orders": 15,
+   "revenue": 1133.03
   },
   {
    "key": "https://www.youtube.com/",
@@ -193,11 +193,6 @@
    "revenue": 108.94
   },
   {
-   "key": "Gem Vol. 4 (CHN) [Pokémon Booster Pack | gem-vol-4-booster-pack-chn-live-ripz]",
-   "orders": 1,
-   "revenue": 78.84
-  },
-  {
    "key": "BASE SHOP Limited Card Collection Vol. 1 (JPN) [One Piece Card Collection | base-shop-limited-card-collection-vol-1]",
    "orders": 1,
    "revenue": 54.99
@@ -216,11 +211,6 @@
    "key": "Gem Vol. 2 (CHN) [Pokémon Booster Pack | gem-vol-2-s-chinese-booster-pack-live-ripz]",
    "orders": 1,
    "revenue": 28.95
-  },
-  {
-   "key": "30th Celebration (CHN) [Pokémon Booster Pack | 30th-celebration-booster-pack-chn-live-ripz]",
-   "orders": 1,
-   "revenue": 27.45
   },
   {
    "key": "Abyss Eye (JPN) [Pokémon Booster Pack | abyss-eye-jpn-live-ripz]",
