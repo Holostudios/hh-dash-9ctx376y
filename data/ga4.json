@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-22T01:17:43Z",
+ "updated_utc": "2026-12-22T02:02:47Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
@@ -31,8 +31,8 @@
   },
   {
    "sessionDefaultChannelGroup": "AI Assistant",
-   "sessions": 17.0,
-   "engagedSessions": 17.0,
+   "sessions": 19.0,
+   "engagedSessions": 18.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -89,8 +89,8 @@
   },
   {
    "sessionSourceMedium": "chatgpt.com / ai-assistant",
-   "sessions": 17.0,
-   "engagedSessions": 17.0,
+   "sessions": 19.0,
+   "engagedSessions": 18.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -225,7 +225,7 @@
   {
    "sessionCampaignName": "(ai-assistant)",
    "sessionSourceMedium": "chatgpt.com / ai-assistant",
-   "sessions": 17.0,
+   "sessions": 19.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -601,15 +601,15 @@
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/blogs/news/how-to-play-one-piece-card-game",
-   "sessions": 18.0,
-   "engagedSessions": 15.0,
+   "landingPagePlusQueryString": "/blogs/pokemon/aura-seeker-set-guide",
+   "sessions": 19.0,
+   "engagedSessions": 18.0,
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/blogs/pokemon/aura-seeker-set-guide",
+   "landingPagePlusQueryString": "/blogs/news/how-to-play-one-piece-card-game",
    "sessions": 18.0,
-   "engagedSessions": 17.0,
+   "engagedSessions": 15.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -840,7 +840,7 @@
   },
   {
    "date": "20261221",
-   "sessions": 16.0,
+   "sessions": 18.0,
    "totalUsers": 10.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -849,11 +849,11 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 14068.0
+   "eventCount": 14073.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4430.0
+   "eventCount": 4432.0
   },
   {
    "eventName": "first_visit",
@@ -861,7 +861,7 @@
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2663.0
+   "eventCount": 2667.0
   },
   {
    "eventName": "view_item",
@@ -922,11 +922,15 @@
   {
    "eventName": "purchase",
    "eventCount": 4.0
+  },
+  {
+   "eventName": "hh_bookmark_nudge",
+   "eventCount": 2.0
   }
  ],
  "realtime_active_users": 0,
  "tracking_health": {
-  "page_view": 14068.0,
+  "page_view": 14073.0,
   "view_item": 1233.0,
   "add_to_cart": 95.0,
   "begin_checkout": 16.0,
