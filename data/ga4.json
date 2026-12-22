@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-22T20:17:47Z",
+ "updated_utc": "2026-12-22T20:56:38Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 4198.0,
-   "engagedSessions": 4058.0,
+   "sessions": 4201.0,
+   "engagedSessions": 4061.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -25,7 +25,7 @@
   {
    "sessionDefaultChannelGroup": "Organic Video",
    "sessions": 43.0,
-   "engagedSessions": 39.0,
+   "engagedSessions": 40.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -38,7 +38,7 @@
   },
   {
    "sessionDefaultChannelGroup": "Unassigned",
-   "sessions": 11.0,
+   "sessions": 5.0,
    "engagedSessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -61,8 +61,8 @@
  "source_medium": [
   {
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4198.0,
-   "engagedSessions": 4058.0,
+   "sessions": 4201.0,
+   "engagedSessions": 4061.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -82,8 +82,8 @@
   },
   {
    "sessionSourceMedium": "youtube / (not set)",
-   "sessions": 30.0,
-   "engagedSessions": 28.0,
+   "sessions": 36.0,
+   "engagedSessions": 33.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -91,20 +91,6 @@
    "sessionSourceMedium": "chatgpt.com / ai-assistant",
    "sessions": 20.0,
    "engagedSessions": 18.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionSourceMedium": "(not set)",
-   "sessions": 8.0,
-   "engagedSessions": 0.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionSourceMedium": "youtube / ",
-   "sessions": 6.0,
-   "engagedSessions": 4.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -126,6 +112,13 @@
    "sessionSourceMedium": "youtube / qa_test",
    "sessions": 4.0,
    "engagedSessions": 4.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionSourceMedium": "(not set)",
+   "sessions": 2.0,
+   "engagedSessions": 0.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -197,7 +190,7 @@
   {
    "sessionCampaignName": "(direct)",
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4198.0,
+   "sessions": 4201.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -218,7 +211,7 @@
   {
    "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "youtube / (not set)",
-   "sessions": 30.0,
+   "sessions": 36.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -226,20 +219,6 @@
    "sessionCampaignName": "(ai-assistant)",
    "sessionSourceMedium": "chatgpt.com / ai-assistant",
    "sessions": 20.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "(not set)",
-   "sessionSourceMedium": "(not set)",
-   "sessions": 8.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "",
-   "sessionSourceMedium": "youtube / ",
-   "sessions": 6.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -261,6 +240,13 @@
    "sessionCampaignName": "seo24_test_3",
    "sessionSourceMedium": "youtube / qa_test",
    "sessions": 4.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionCampaignName": "(not set)",
+   "sessionSourceMedium": "(not set)",
+   "sessions": 2.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -339,7 +325,7 @@
   {
    "landingPagePlusQueryString": "/",
    "sessions": 500.0,
-   "engagedSessions": 493.0,
+   "engagedSessions": 494.0,
    "ecommercePurchases": 2.0
   },
   {
@@ -542,7 +528,7 @@
   },
   {
    "landingPagePlusQueryString": "/blogs/news",
-   "sessions": 57.0,
+   "sessions": 56.0,
    "engagedSessions": 50.0,
    "ecommercePurchases": 1.0
   },
@@ -572,7 +558,7 @@
   },
   {
    "landingPagePlusQueryString": "(not set)",
-   "sessions": 22.0,
+   "sessions": 25.0,
    "engagedSessions": 1.0,
    "ecommercePurchases": 0.0
   },
@@ -649,12 +635,6 @@
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/collections/one-piece-japanese",
-   "sessions": 8.0,
-   "engagedSessions": 7.0,
-   "ecommercePurchases": 0.0
-  },
-  {
    "landingPagePlusQueryString": "/products/ascended-heroes-1",
    "sessions": 8.0,
    "engagedSessions": 5.0,
@@ -674,6 +654,12 @@
   },
   {
    "landingPagePlusQueryString": "/blogs/one-piece/op-18-the-dominance-of-god-set-guide",
+   "sessions": 7.0,
+   "engagedSessions": 7.0,
+   "ecommercePurchases": 0.0
+  },
+  {
+   "landingPagePlusQueryString": "/collections/one-piece-japanese",
    "sessions": 7.0,
    "engagedSessions": 7.0,
    "ecommercePurchases": 0.0
