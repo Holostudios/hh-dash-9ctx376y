@@ -1,8 +1,8 @@
 {
- "updated_utc": "2026-12-22T21:47:51Z",
+ "updated_utc": "2026-12-22T22:32:52Z",
  "range_days": 60,
  "range_start": "2026-10-23",
- "orders_counted": 50,
+ "orders_counted": 49,
  "by_source": [
   {
    "key": "https://www.youtube.com/ (-)",
@@ -11,8 +11,8 @@
   },
   {
    "key": "direct (-)",
-   "orders": 14,
-   "revenue": 777.96
+   "orders": 13,
+   "revenue": 716.44
   },
   {
    "key": "https://shopify.com/ (-)",
@@ -43,11 +43,6 @@
    "revenue": 117.35
   },
   {
-   "key": "/collections/bounty-packz",
-   "orders": 2,
-   "revenue": 88.5
-  },
-  {
    "key": "/products/30th-celebration-tech-sticker-collection-alolan-exeggutor",
    "orders": 1,
    "revenue": 60.7
@@ -58,6 +53,11 @@
    "revenue": 40.47
   },
   {
+   "key": "/collections/bounty-packz",
+   "orders": 1,
+   "revenue": 26.98
+  },
+  {
    "key": "/collections/vault-bounty",
    "orders": 1,
    "revenue": 0.0
@@ -66,8 +66,8 @@
  "by_channel": [
   {
    "key": "Online Store",
-   "orders": 31,
-   "revenue": 2306.44
+   "orders": 30,
+   "revenue": 2244.92
   },
   {
    "key": "458571153409",
@@ -93,15 +93,15 @@
   },
   {
    "key": "live rip / break",
-   "orders": 11,
-   "revenue": 838.5
+   "orders": 10,
+   "revenue": 776.98
   }
  ],
  "by_day": [
   {
    "key": "2026-10-23",
-   "orders": 3,
-   "revenue": 105.66
+   "orders": 2,
+   "revenue": 44.14
   },
   {
    "key": "2026-10-27",
@@ -154,11 +154,6 @@
    "key": "direct / unknown",
    "orders": 19,
    "revenue": 164.46
-  },
-  {
-   "key": "yahoo",
-   "orders": 1,
-   "revenue": 61.52
   }
  ],
  "by_product": [
@@ -173,19 +168,19 @@
    "revenue": 314.94
   },
   {
-   "key": "30th Celebration Tech Sticker Collection [Pokémon Collection Box | 30th-celebration-tech-sticker-collection-alolan-exeggutor]",
-   "orders": 3,
-   "revenue": 178.78
-  },
-  {
    "key": "30th Celebration Premium Deck Set - Espeon & Umbreon (JPN) [Pokémon Deck Set | 30th-celebration-premium-deck-set-espeon-umbreon-jpn]",
    "orders": 1,
    "revenue": 176.99
   },
   {
+   "key": "30th Celebration Tech Sticker Collection [Pokémon Collection Box | 30th-celebration-tech-sticker-collection-alolan-exeggutor]",
+   "orders": 2,
+   "revenue": 131.97
+  },
+  {
    "key": "Holo Hit Box [Hit Box Entry | holo-hit-box]",
-   "orders": 3,
-   "revenue": 126.63
+   "orders": 2,
+   "revenue": 111.92
   },
   {
    "key": "EB-04 - Egghead Crisis (JPN) [One Piece Booster Pack | eb-04-egghead-crisis-jpn-live-ripz]",

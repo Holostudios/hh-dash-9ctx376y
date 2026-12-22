@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-22T21:47:46Z",
+ "updated_utc": "2026-12-22T22:32:49Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
@@ -38,7 +38,7 @@
   },
   {
    "sessionDefaultChannelGroup": "Unassigned",
-   "sessions": 5.0,
+   "sessions": 6.0,
    "engagedSessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -117,7 +117,7 @@
   },
   {
    "sessionSourceMedium": "(not set)",
-   "sessions": 2.0,
+   "sessions": 3.0,
    "engagedSessions": 0.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -246,7 +246,7 @@
   {
    "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "(not set)",
-   "sessions": 2.0,
+   "sessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -341,13 +341,13 @@
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/collections/all",
-   "sessions": 141.0,
+   "landingPagePlusQueryString": "/products/30th-celebration-pack",
+   "sessions": 142.0,
    "engagedSessions": 141.0,
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/products/30th-celebration-pack",
+   "landingPagePlusQueryString": "/collections/all",
    "sessions": 141.0,
    "engagedSessions": 141.0,
    "ecommercePurchases": 0.0
@@ -830,16 +830,23 @@
    "totalUsers": 11.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
+  },
+  {
+   "date": "20261222",
+   "sessions": 1.0,
+   "totalUsers": 1.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
   }
  ],
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 14092.0
+   "eventCount": 14141.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4436.0
+   "eventCount": 4437.0
   },
   {
    "eventName": "first_visit",
@@ -847,23 +854,23 @@
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2673.0
+   "eventCount": 2702.0
   },
   {
    "eventName": "view_item",
-   "eventCount": 1234.0
+   "eventCount": 1244.0
   },
   {
    "eventName": "view_item_list",
-   "eventCount": 967.0
+   "eventCount": 979.0
   },
   {
    "eventName": "scroll",
-   "eventCount": 802.0
+   "eventCount": 803.0
   },
   {
    "eventName": "view_cart",
-   "eventCount": 178.0
+   "eventCount": 179.0
   },
   {
    "eventName": "search",
@@ -875,7 +882,7 @@
   },
   {
    "eventName": "form_start",
-   "eventCount": 97.0
+   "eventCount": 101.0
   },
   {
    "eventName": "add_to_cart",
@@ -916,8 +923,8 @@
  ],
  "realtime_active_users": 0,
  "tracking_health": {
-  "page_view": 14092.0,
-  "view_item": 1234.0,
+  "page_view": 14141.0,
+  "view_item": 1244.0,
   "add_to_cart": 95.0,
   "begin_checkout": 16.0,
   "purchase": 4.0
