@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-22T20:53:32Z",
- "audit_generated_utc": "2026-12-22T20:47:45Z",
+ "updated_utc": "2026-12-22T23:20:01Z",
+ "audit_generated_utc": "2026-12-22T23:14:13Z",
  "pages": 200,
  "pages_by_kind": {
   "products": 127,
@@ -10,9 +10,9 @@
   "articles": 22
  },
  "links_checked": 206,
- "images_checked": 5316,
+ "images_checked": 5320,
  "totals": {
-  "img_total": 11472,
+  "img_total": 11491,
   "img_no_alt": 1028,
   "img_no_dimensions": 1343
  },
@@ -461,7 +461,7 @@
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/products/ascended-heroes-live-ripz",
-   "detail": "5 of 119 images have no alt text"
+   "detail": "5 of 122 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
@@ -725,7 +725,7 @@
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/products/ascended-heroes-vault-bounty",
-   "detail": "5 of 56 images have no alt text"
+   "detail": "5 of 59 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
@@ -737,7 +737,7 @@
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/products/ascended-heroes-10-packs",
-   "detail": "5 of 119 images have no alt text"
+   "detail": "5 of 122 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
@@ -1169,31 +1169,31 @@
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/news",
-   "detail": "8 of 81 images have no alt text"
+   "detail": "8 of 83 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/one-piece",
-   "detail": "8 of 81 images have no alt text"
+   "detail": "8 of 83 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/pokemon",
-   "detail": "8 of 81 images have no alt text"
+   "detail": "8 of 83 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/guide-previews",
-   "detail": "8 of 81 images have no alt text"
+   "detail": "8 of 83 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/lorcana",
-   "detail": "8 of 81 images have no alt text"
+   "detail": "8 of 83 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
