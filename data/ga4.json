@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-21T23:47:44Z",
+ "updated_utc": "2026-12-22T00:24:46Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
@@ -24,15 +24,15 @@
   },
   {
    "sessionDefaultChannelGroup": "Organic Video",
-   "sessions": 39.0,
-   "engagedSessions": 36.0,
+   "sessions": 41.0,
+   "engagedSessions": 38.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
   {
    "sessionDefaultChannelGroup": "AI Assistant",
-   "sessions": 16.0,
-   "engagedSessions": 16.0,
+   "sessions": 17.0,
+   "engagedSessions": 17.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -89,8 +89,8 @@
   },
   {
    "sessionSourceMedium": "chatgpt.com / ai-assistant",
-   "sessions": 16.0,
-   "engagedSessions": 16.0,
+   "sessions": 17.0,
+   "engagedSessions": 17.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -117,15 +117,15 @@
   },
   {
    "sessionSourceMedium": "youtube / ",
-   "sessions": 3.0,
-   "engagedSessions": 2.0,
+   "sessions": 4.0,
+   "engagedSessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
   {
    "sessionSourceMedium": "youtube / qa_test",
-   "sessions": 3.0,
-   "engagedSessions": 3.0,
+   "sessions": 4.0,
+   "engagedSessions": 4.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -225,7 +225,14 @@
   {
    "sessionCampaignName": "(ai-assistant)",
    "sessionSourceMedium": "chatgpt.com / ai-assistant",
-   "sessions": 16.0,
+   "sessions": 17.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionCampaignName": "",
+   "sessionSourceMedium": "youtube / ",
+   "sessions": 4.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -251,16 +258,9 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionCampaignName": "",
-   "sessionSourceMedium": "youtube / ",
-   "sessions": 3.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
    "sessionCampaignName": "seo24_test_3",
    "sessionSourceMedium": "youtube / qa_test",
-   "sessions": 3.0,
+   "sessions": 4.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -338,8 +338,8 @@
  "landing_pages": [
   {
    "landingPagePlusQueryString": "/",
-   "sessions": 497.0,
-   "engagedSessions": 491.0,
+   "sessions": 498.0,
+   "engagedSessions": 492.0,
    "ecommercePurchases": 2.0
   },
   {
@@ -608,14 +608,14 @@
   },
   {
    "landingPagePlusQueryString": "/blogs/pokemon/aura-seeker-set-guide",
-   "sessions": 17.0,
-   "engagedSessions": 16.0,
+   "sessions": 18.0,
+   "engagedSessions": 17.0,
    "ecommercePurchases": 0.0
   },
   {
    "landingPagePlusQueryString": "/pages/contact?view=my-wins",
-   "sessions": 13.0,
-   "engagedSessions": 13.0,
+   "sessions": 14.0,
+   "engagedSessions": 14.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -840,8 +840,8 @@
   },
   {
    "date": "20261221",
-   "sessions": 11.0,
-   "totalUsers": 8.0,
+   "sessions": 14.0,
+   "totalUsers": 9.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   }
@@ -849,19 +849,19 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 14011.0
+   "eventCount": 14021.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4425.0
+   "eventCount": 4428.0
   },
   {
    "eventName": "first_visit",
-   "eventCount": 4190.0
+   "eventCount": 4191.0
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2638.0
+   "eventCount": 2639.0
   },
   {
    "eventName": "view_item",
@@ -901,7 +901,7 @@
   },
   {
    "eventName": "click",
-   "eventCount": 19.0
+   "eventCount": 20.0
   },
   {
    "eventName": "begin_checkout",
@@ -924,9 +924,9 @@
    "eventCount": 4.0
   }
  ],
- "realtime_active_users": 0,
+ "realtime_active_users": 1,
  "tracking_health": {
-  "page_view": 14011.0,
+  "page_view": 14021.0,
   "view_item": 1233.0,
   "add_to_cart": 94.0,
   "begin_checkout": 16.0,
