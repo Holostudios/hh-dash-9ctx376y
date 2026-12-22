@@ -1,20 +1,20 @@
 {
- "updated_utc": "2026-12-21T22:24:24Z",
- "audit_generated_utc": "2026-12-21T22:18:16Z",
- "pages": 197,
+ "updated_utc": "2026-12-22T00:50:05Z",
+ "audit_generated_utc": "2026-12-22T00:44:10Z",
+ "pages": 198,
  "pages_by_kind": {
   "products": 127,
   "pages": 10,
   "collections": 36,
   "blogs": 5,
-  "articles": 19
+  "articles": 20
  },
  "links_checked": 204,
- "images_checked": 5313,
+ "images_checked": 5314,
  "totals": {
-  "img_total": 11427,
-  "img_no_alt": 1013,
-  "img_no_dimensions": 1331
+  "img_total": 11442,
+  "img_no_alt": 1018,
+  "img_no_dimensions": 1335
  },
  "endpoints": {
   "/robots.txt": {
@@ -94,29 +94,30 @@
    "MerchantReturnPolicy": 5
   },
   "articles": {
-   "BreadcrumbList": 19,
-   "ListItem": 19,
+   "BreadcrumbList": 20,
+   "ListItem": 20,
    "VideoObject": 1,
-   "Organization": 19,
-   "MerchantReturnPolicy": 19,
+   "Organization": 20,
+   "MerchantReturnPolicy": 20,
    "FAQPage": 4,
    "Question": 4,
    "Answer": 4,
-   "Article": 19,
-   "Person": 19,
+   "Article": 20,
+   "Person": 20,
    "ImageObject": 7,
-   "WebPage": 19
+   "WebPage": 20
   }
  },
  "issue_counts": {
-  "img_alt_missing": 197,
+  "img_alt_missing": 198,
   "title_short": 1,
   "title_long": 5,
-  "broken_link": 3,
+  "meta_desc_long": 1,
+  "broken_link": 1,
   "redirected_link": 4,
-  "link_unverified": 1,
+  "link_unverified": 20,
   "image_not_resized": 15,
-  "article_few_internal_links": 5,
+  "article_few_internal_links": 6,
   "dead_ranked_url": 1
  },
  "issues": [
@@ -1339,6 +1340,18 @@
    "detail": "5 of 15 images have no alt text"
   },
   {
+   "kind": "meta_desc_long",
+   "severity": "low",
+   "url": "https://holohunterz.com/blogs/news/2026-world-championship-recap-disney-lorcana-tcg",
+   "detail": "319 chars"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/2026-world-championship-recap-disney-lorcana-tcg",
+   "detail": "5 of 15 images have no alt text"
+  },
+  {
    "kind": "broken_link",
    "severity": "high",
    "url": "https://holohunterz.com/collections/english-pokemon-live-breaks",
@@ -1369,16 +1382,118 @@
    "detail": "redirects to https://disneylorcana.com/en/"
   },
   {
-   "kind": "broken_link",
-   "severity": "high",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Kyogre_(MEP_Promo_117",
-   "detail": "HTTP 404 on 1 page(s), e.g. ['https://holohunterz.com/blogs/pokemon/delta-reign-set-guide-v-next']"
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Emerald_Version",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
   },
   {
-   "kind": "broken_link",
-   "severity": "high",
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Evolution_Special_II",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Evolution_Special_III",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Delta_Episode",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Rayquaza_ex_(Delta_Reign_84)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Storm_Emeralda_(TCG)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Delta_Reign_(TCG)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Legendary_Summit_(Delta_Reign_96)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Legendary_Pyroduct_(Delta_Reign_94)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Rayquaza_Cap_(Delta_Reign_100)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Kyogre_(Delta_Reign_26)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Zinnia's_Trust_(Delta_Reign_103)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Talonflame_ex_(Delta_Reign_88)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Aarune_(Delta_Reign_89)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Groudon_(Delta_Reign_53)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Kyogre_(MEP_Promo_117",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
    "url": "https://bulbapedia.bulbagarden.net/wiki/Delta_Reign_(TCG",
-   "detail": "HTTP 404 on 1 page(s), e.g. ['https://holohunterz.com/blogs/pokemon/delta-reign-set-guide-v-next']"
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+  },
+  {
+   "kind": "link_unverified",
+   "severity": "low",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Legendary_Trench_(Delta_Reign_98)",
+   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
   },
   {
    "kind": "redirected_link",
@@ -1390,25 +1505,25 @@
    "kind": "image_not_resized",
    "severity": "med",
    "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-rp-pokemon.png?v=84954125549146173821797826407",
-   "detail": "635 KB full-size file on 197 page(s); add &width= so the CDN resizes it"
+   "detail": "635 KB full-size file on 198 page(s); add &width= so the CDN resizes it"
   },
   {
    "kind": "image_not_resized",
    "severity": "med",
    "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-rp-onepiece.png?v=74819056361856381021797826407",
-   "detail": "606 KB full-size file on 197 page(s); add &width= so the CDN resizes it"
+   "detail": "606 KB full-size file on 198 page(s); add &width= so the CDN resizes it"
   },
   {
    "kind": "image_not_resized",
    "severity": "med",
    "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-rp-lorcana.png?v=165091600251133696421797826407",
-   "detail": "1042 KB full-size file on 197 page(s); add &width= so the CDN resizes it"
+   "detail": "1042 KB full-size file on 198 page(s); add &width= so the CDN resizes it"
   },
   {
    "kind": "image_not_resized",
    "severity": "med",
    "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-rp-mtg.png?v=64466595756390737841797826407",
-   "detail": "669 KB full-size file on 197 page(s); add &width= so the CDN resizes it"
+   "detail": "669 KB full-size file on 198 page(s); add &width= so the CDN resizes it"
   },
   {
    "kind": "image_not_resized",
@@ -1507,11 +1622,17 @@
    "detail": "1 links to products/collections/guides in the post body"
   },
   {
+   "kind": "article_few_internal_links",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/2026-world-championship-recap-disney-lorcana-tcg",
+   "detail": "1 links to products/collections/guides in the post body"
+  },
+  {
    "kind": "dead_ranked_url",
    "severity": "high",
    "url": "https://holohunterz.com/products/shipping-insurance",
    "detail": "404 but Google showed it 4 times in 28 days; 301 it to the live page"
   }
  ],
- "score": 76.0
+ "score": 77.0
 }
