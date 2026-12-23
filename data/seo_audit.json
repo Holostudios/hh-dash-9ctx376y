@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-22T23:20:01Z",
- "audit_generated_utc": "2026-12-22T23:14:13Z",
+ "updated_utc": "2026-12-23T06:17:15Z",
+ "audit_generated_utc": "2026-12-23T06:10:11Z",
  "pages": 200,
  "pages_by_kind": {
   "products": 127,
@@ -9,7 +9,7 @@
   "blogs": 5,
   "articles": 22
  },
- "links_checked": 206,
+ "links_checked": 208,
  "images_checked": 5320,
  "totals": {
   "img_total": 11491,
