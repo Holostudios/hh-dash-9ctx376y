@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-23T07:48:16Z",
+ "updated_utc": "2026-12-23T15:43:14Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
@@ -24,7 +24,7 @@
   },
   {
    "sessionDefaultChannelGroup": "Organic Video",
-   "sessions": 46.0,
+   "sessions": 47.0,
    "engagedSessions": 42.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -116,16 +116,16 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionSourceMedium": "youtube / qa_test",
+   "sessionSourceMedium": "youtube / ",
    "sessions": 4.0,
-   "engagedSessions": 4.0,
+   "engagedSessions": 2.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
   {
-   "sessionSourceMedium": "youtube / ",
-   "sessions": 3.0,
-   "engagedSessions": 2.0,
+   "sessionSourceMedium": "youtube / qa_test",
+   "sessions": 4.0,
+   "engagedSessions": 4.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -237,6 +237,13 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionCampaignName": "",
+   "sessionSourceMedium": "youtube / ",
+   "sessions": 4.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "shop_app / referral",
    "sessions": 4.0,
@@ -254,13 +261,6 @@
    "sessionCampaignName": "seo24_test_3",
    "sessionSourceMedium": "youtube / qa_test",
    "sessions": 4.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "",
-   "sessionSourceMedium": "youtube / ",
-   "sessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -847,7 +847,7 @@
   },
   {
    "date": "20261222",
-   "sessions": 7.0,
+   "sessions": 8.0,
    "totalUsers": 4.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -860,7 +860,7 @@
   },
   {
    "eventName": "session_start",
-   "eventCount": 4443.0
+   "eventCount": 4444.0
   },
   {
    "eventName": "first_visit",
@@ -868,7 +868,7 @@
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2726.0
+   "eventCount": 2727.0
   },
   {
    "eventName": "view_item",
