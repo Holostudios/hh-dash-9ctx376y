@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-22T22:32:52Z",
+ "updated_utc": "2026-12-23T01:15:55Z",
  "range_days": 60,
- "range_start": "2026-10-23",
- "orders_counted": 49,
+ "range_start": "2026-10-24",
+ "orders_counted": 47,
  "by_source": [
   {
    "key": "https://www.youtube.com/ (-)",
-   "orders": 16,
-   "revenue": 1309.19
+   "orders": 14,
+   "revenue": 1265.05
   },
   {
    "key": "direct (-)",
@@ -29,8 +29,8 @@
  "by_landing": [
   {
    "key": "/",
-   "orders": 24,
-   "revenue": 1957.12
+   "orders": 22,
+   "revenue": 1912.98
   },
   {
    "key": "(unknown)",
@@ -66,18 +66,13 @@
  "by_channel": [
   {
    "key": "Online Store",
-   "orders": 30,
-   "revenue": 2244.92
+   "orders": 29,
+   "revenue": 2230.93
   },
   {
    "key": "458571153409",
    "orders": 17,
    "revenue": 92.01
-  },
-  {
-   "key": "Shop",
-   "orders": 1,
-   "revenue": 30.15
   },
   {
    "key": "shopify_draft_order",
@@ -88,8 +83,8 @@
  "by_sale_type": [
   {
    "key": "sealed / other",
-   "orders": 39,
-   "revenue": 1590.1
+   "orders": 37,
+   "revenue": 1545.96
   },
   {
    "key": "live rip / break",
@@ -98,11 +93,6 @@
   }
  ],
  "by_day": [
-  {
-   "key": "2026-10-23",
-   "orders": 2,
-   "revenue": 44.14
-  },
   {
    "key": "2026-10-27",
    "orders": 16,
@@ -142,13 +132,13 @@
  "by_first_touch": [
   {
    "key": "direct",
-   "orders": 15,
-   "revenue": 1133.03
+   "orders": 14,
+   "revenue": 1102.88
   },
   {
    "key": "https://www.youtube.com/",
-   "orders": 15,
-   "revenue": 1069.59
+   "orders": 14,
+   "revenue": 1055.6
   },
   {
    "key": "direct / unknown",
@@ -159,8 +149,8 @@
  "by_product": [
   {
    "key": "30th Celebration Pack [Pokémon Booster Pack | 30th-celebration-pack]",
-   "orders": 18,
-   "revenue": 1142.47
+   "orders": 16,
+   "revenue": 1100.5
   },
   {
    "key": "Ascended Heroes [Pokémon Booster Pack | ascended-heroes-live-ripz]",
