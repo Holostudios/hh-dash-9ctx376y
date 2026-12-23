@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-23T15:43:14Z",
+ "updated_utc": "2026-12-23T21:15:21Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 4201.0,
-   "engagedSessions": 4062.0,
+   "sessions": 4203.0,
+   "engagedSessions": 4065.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -25,7 +25,7 @@
   {
    "sessionDefaultChannelGroup": "Organic Video",
    "sessions": 47.0,
-   "engagedSessions": 42.0,
+   "engagedSessions": 43.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -38,7 +38,7 @@
   },
   {
    "sessionDefaultChannelGroup": "Unassigned",
-   "sessions": 10.0,
+   "sessions": 5.0,
    "engagedSessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -61,8 +61,8 @@
  "source_medium": [
   {
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4201.0,
-   "engagedSessions": 4062.0,
+   "sessions": 4203.0,
+   "engagedSessions": 4065.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -82,8 +82,8 @@
   },
   {
    "sessionSourceMedium": "youtube / (not set)",
-   "sessions": 36.0,
-   "engagedSessions": 33.0,
+   "sessions": 40.0,
+   "engagedSessions": 36.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -91,13 +91,6 @@
    "sessionSourceMedium": "chatgpt.com / ai-assistant",
    "sessions": 21.0,
    "engagedSessions": 19.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionSourceMedium": "(not set)",
-   "sessions": 7.0,
-   "engagedSessions": 0.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -116,16 +109,16 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionSourceMedium": "youtube / ",
+   "sessionSourceMedium": "youtube / qa_test",
    "sessions": 4.0,
-   "engagedSessions": 2.0,
+   "engagedSessions": 4.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
   {
-   "sessionSourceMedium": "youtube / qa_test",
-   "sessions": 4.0,
-   "engagedSessions": 4.0,
+   "sessionSourceMedium": "(not set)",
+   "sessions": 2.0,
+   "engagedSessions": 0.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -197,7 +190,7 @@
   {
    "sessionCampaignName": "(direct)",
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4201.0,
+   "sessions": 4203.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -218,7 +211,7 @@
   {
    "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "youtube / (not set)",
-   "sessions": 36.0,
+   "sessions": 40.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -226,20 +219,6 @@
    "sessionCampaignName": "(ai-assistant)",
    "sessionSourceMedium": "chatgpt.com / ai-assistant",
    "sessions": 21.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "(not set)",
-   "sessionSourceMedium": "(not set)",
-   "sessions": 7.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "",
-   "sessionSourceMedium": "youtube / ",
-   "sessions": 4.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -261,6 +240,13 @@
    "sessionCampaignName": "seo24_test_3",
    "sessionSourceMedium": "youtube / qa_test",
    "sessions": 4.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionCampaignName": "(not set)",
+   "sessionSourceMedium": "(not set)",
+   "sessions": 2.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -355,13 +341,13 @@
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/products/30th-celebration-pack",
-   "sessions": 142.0,
+   "landingPagePlusQueryString": "/collections/all",
+   "sessions": 141.0,
    "engagedSessions": 141.0,
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/collections/all",
+   "landingPagePlusQueryString": "/products/30th-celebration-pack",
    "sessions": 141.0,
    "engagedSessions": 141.0,
    "ecommercePurchases": 0.0
@@ -464,7 +450,7 @@
   },
   {
    "landingPagePlusQueryString": "/collections/bounty-packz",
-   "sessions": 87.0,
+   "sessions": 86.0,
    "engagedSessions": 82.0,
    "ecommercePurchases": 0.0
   },
@@ -572,7 +558,7 @@
   },
   {
    "landingPagePlusQueryString": "(not set)",
-   "sessions": 25.0,
+   "sessions": 26.0,
    "engagedSessions": 1.0,
    "ecommercePurchases": 0.0
   },
