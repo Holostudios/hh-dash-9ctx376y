@@ -1,20 +1,20 @@
 {
- "updated_utc": "2026-12-23T06:17:15Z",
- "audit_generated_utc": "2026-12-23T06:10:11Z",
- "pages": 200,
+ "updated_utc": "2026-12-23T14:03:57Z",
+ "audit_generated_utc": "2026-12-23T13:57:34Z",
+ "pages": 202,
  "pages_by_kind": {
   "products": 127,
   "pages": 10,
   "collections": 36,
   "blogs": 5,
-  "articles": 22
+  "articles": 24
  },
  "links_checked": 208,
- "images_checked": 5320,
+ "images_checked": 5321,
  "totals": {
-  "img_total": 11491,
-  "img_no_alt": 1028,
-  "img_no_dimensions": 1343
+  "img_total": 11516,
+  "img_no_alt": 1038,
+  "img_no_dimensions": 1351
  },
  "endpoints": {
   "/robots.txt": {
@@ -94,30 +94,30 @@
    "MerchantReturnPolicy": 5
   },
   "articles": {
-   "BreadcrumbList": 22,
-   "ListItem": 22,
+   "BreadcrumbList": 24,
+   "ListItem": 24,
    "VideoObject": 1,
-   "Organization": 22,
-   "MerchantReturnPolicy": 22,
+   "Organization": 24,
+   "MerchantReturnPolicy": 24,
    "FAQPage": 4,
    "Question": 4,
    "Answer": 4,
-   "Article": 22,
-   "Person": 22,
+   "Article": 24,
+   "Person": 24,
    "ImageObject": 7,
-   "WebPage": 22
+   "WebPage": 24
   }
  },
  "issue_counts": {
-  "img_alt_missing": 200,
+  "img_alt_missing": 202,
   "title_short": 1,
   "title_long": 6,
   "meta_desc_long": 1,
-  "broken_link": 1,
+  "broken_link": 3,
   "redirected_link": 4,
-  "link_unverified": 20,
+  "link_unverified": 1,
   "image_not_resized": 15,
-  "article_few_internal_links": 8,
+  "article_few_internal_links": 10,
   "dead_ranked_url": 1
  },
  "issues": [
@@ -1169,31 +1169,31 @@
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/news",
-   "detail": "8 of 83 images have no alt text"
+   "detail": "8 of 82 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/one-piece",
-   "detail": "8 of 83 images have no alt text"
+   "detail": "8 of 82 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/pokemon",
-   "detail": "8 of 83 images have no alt text"
+   "detail": "8 of 82 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/guide-previews",
-   "detail": "8 of 83 images have no alt text"
+   "detail": "8 of 82 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/lorcana",
-   "detail": "8 of 83 images have no alt text"
+   "detail": "8 of 82 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
@@ -1370,6 +1370,18 @@
    "detail": "5 of 15 images have no alt text"
   },
   {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/mega-charizard-x-y-and-gardevoir-showcased-on-new-pokemon-tcg-tins",
+   "detail": "5 of 15 images have no alt text"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/tampa-challenge-recap-8211-disney-lorcana",
+   "detail": "5 of 15 images have no alt text"
+  },
+  {
    "kind": "broken_link",
    "severity": "high",
    "url": "https://holohunterz.com/collections/english-pokemon-live-breaks",
@@ -1400,118 +1412,16 @@
    "detail": "redirects to https://disneylorcana.com/en/"
   },
   {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Emerald_Version",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Evolution_Special_II",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Evolution_Special_III",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Delta_Episode",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Rayquaza_ex_(Delta_Reign_84)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Storm_Emeralda_(TCG)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Delta_Reign_(TCG)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Legendary_Summit_(Delta_Reign_96)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Legendary_Pyroduct_(Delta_Reign_94)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Mega_Rayquaza_Cap_(Delta_Reign_100)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Kyogre_(Delta_Reign_26)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Zinnia's_Trust_(Delta_Reign_103)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Talonflame_ex_(Delta_Reign_88)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Aarune_(Delta_Reign_89)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Groudon_(Delta_Reign_53)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
+   "kind": "broken_link",
+   "severity": "high",
    "url": "https://bulbapedia.bulbagarden.net/wiki/Kyogre_(MEP_Promo_117",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+   "detail": "HTTP 404 on 1 page(s), e.g. ['https://holohunterz.com/blogs/pokemon/delta-reign-set-guide-v-next']"
   },
   {
-   "kind": "link_unverified",
-   "severity": "low",
+   "kind": "broken_link",
+   "severity": "high",
    "url": "https://bulbapedia.bulbagarden.net/wiki/Delta_Reign_(TCG",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
-  },
-  {
-   "kind": "link_unverified",
-   "severity": "low",
-   "url": "https://bulbapedia.bulbagarden.net/wiki/Legendary_Trench_(Delta_Reign_98)",
-   "detail": "HTTP 403 to our checker (site blocks bots) on 1 page(s)"
+   "detail": "HTTP 404 on 1 page(s), e.g. ['https://holohunterz.com/blogs/pokemon/delta-reign-set-guide-v-next']"
   },
   {
    "kind": "redirected_link",
@@ -1523,25 +1433,25 @@
    "kind": "image_not_resized",
    "severity": "med",
    "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-rp-pokemon.png?v=84954125549146173821797826407",
-   "detail": "635 KB full-size file on 200 page(s); add &width= so the CDN resizes it"
+   "detail": "635 KB full-size file on 202 page(s); add &width= so the CDN resizes it"
   },
   {
    "kind": "image_not_resized",
    "severity": "med",
    "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-rp-onepiece.png?v=74819056361856381021797826407",
-   "detail": "606 KB full-size file on 200 page(s); add &width= so the CDN resizes it"
+   "detail": "606 KB full-size file on 202 page(s); add &width= so the CDN resizes it"
   },
   {
    "kind": "image_not_resized",
    "severity": "med",
    "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-rp-lorcana.png?v=165091600251133696421797826407",
-   "detail": "1042 KB full-size file on 200 page(s); add &width= so the CDN resizes it"
+   "detail": "1042 KB full-size file on 202 page(s); add &width= so the CDN resizes it"
   },
   {
    "kind": "image_not_resized",
    "severity": "med",
    "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-rp-mtg.png?v=64466595756390737841797826407",
-   "detail": "669 KB full-size file on 200 page(s); add &width= so the CDN resizes it"
+   "detail": "669 KB full-size file on 202 page(s); add &width= so the CDN resizes it"
   },
   {
    "kind": "image_not_resized",
@@ -1658,11 +1568,23 @@
    "detail": "1 links to products/collections/guides in the post body"
   },
   {
+   "kind": "article_few_internal_links",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/mega-charizard-x-y-and-gardevoir-showcased-on-new-pokemon-tcg-tins",
+   "detail": "1 links to products/collections/guides in the post body"
+  },
+  {
+   "kind": "article_few_internal_links",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/tampa-challenge-recap-8211-disney-lorcana",
+   "detail": "1 links to products/collections/guides in the post body"
+  },
+  {
    "kind": "dead_ranked_url",
    "severity": "high",
    "url": "https://holohunterz.com/products/shipping-insurance",
    "detail": "404 but Google showed it 4 times in 28 days; 301 it to the live page"
   }
  ],
- "score": 76.0
+ "score": 75.0
 }
