@@ -1,6 +1,8 @@
 """Runs hourly on Holo's PC (task "HH Dashboard Store Totals"): full order history + customer counts -> data/home.json.
 GitHub's app sees only 60 days of orders and no customers. Own clone, reset to origin each run. Aggregates only."""
-import os, subprocess, sys
+import io, os, subprocess, sys
+if sys.stdout is None:  # pythonw has no console
+    sys.stdout = sys.stderr = io.TextIOWrapper(io.BytesIO(), encoding="utf-8")
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, "C:/HOLO_CONTROL/upsell_engine")
 NW = getattr(subprocess, "CREATE_NO_WINDOW", 0)
