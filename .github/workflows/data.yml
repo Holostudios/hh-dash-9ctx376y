@@ -8,7 +8,7 @@ on:
     - cron: "17 13 * * *"    # daily 5:17 AM PT: Shopify sales views for the Master Dashboard (shopify_views.py)
   workflow_dispatch:
     inputs:
-      jobs: {description: "jobs to run (space separated)", default: "health ga4 shopify gsc bing crux audit views"}
+      jobs: {description: "jobs to run (space separated)", default: "health ga4 shopify shipping gsc bing crux audit views"}
 permissions: {contents: write, id-token: write}
 concurrency: {group: dashboard-data, cancel-in-progress: false}
 jobs:
@@ -44,7 +44,7 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then J="${{ inputs.jobs }}";
           elif [ "${{ github.event.schedule }}" = "23 */6 * * *" ]; then J="gsc bing crux audit";
           elif [ "${{ github.event.schedule }}" = "17 13 * * *" ]; then J="views";
-          else J="health ga4 shopify"; fi
+          else J="health ga4 shopify shipping"; fi
           echo "jobs=$J" >> "$GITHUB_OUTPUT"
       - name: collect
         env:
@@ -53,6 +53,8 @@ jobs:
           for j in ${{ steps.pick.outputs.jobs }}; do
             if [ "$j" = views ]; then
               python collector/shopify_views.py fetch || echo "views failed"
+            elif [ "$j" = shipping ]; then
+              python collector/shipping.py fetch || echo "shipping failed"
             elif [ "$j" = audit ]; then
               python collector/hh_seo_audit.py "$RUNNER_TEMP/audit" > "$RUNNER_TEMP/audit.log" 2>&1 && python collector/collect.py audit "$RUNNER_TEMP/audit/audit.json" || echo "audit failed"; tail -2 "$RUNNER_TEMP/audit.log" || true
             else

@@ -10,6 +10,7 @@ for i in 1 2 3 4 5; do
   if ! git pull -q --rebase origin main; then git rebase --abort 2>/dev/null; git reset -q --hard origin/main; fi
   VIEWS=0
   python collector/shopify_views.py inject
+  python collector/shipping.py inject || true
   git add index.html
   if ! git diff --cached --quiet; then git commit -qm "Sales views $STAMP"; VIEWS=1; fi
   if [ -z "$(git log origin/main..HEAD --oneline)" ]; then exit 0; fi
