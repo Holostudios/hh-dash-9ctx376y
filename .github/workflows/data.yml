@@ -8,7 +8,7 @@ on:
     - cron: "17 13 * * *"    # daily 5:17 AM PT: Shopify sales views for the Master Dashboard (shopify_views.py)
   workflow_dispatch:
     inputs:
-      jobs: {description: "jobs to run (space separated)", default: "health ga4 shopify shipping fulfillment gsc bing crux audit views"}
+      jobs: {description: "jobs to run (space separated)", default: "health ga4 shopify shipping gsc bing crux audit views"}
 permissions: {contents: write, id-token: write}
 concurrency: {group: dashboard-data, cancel-in-progress: false}
 jobs:
@@ -45,7 +45,7 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then J="${{ inputs.jobs }}";
           elif [ "${{ github.event.schedule }}" = "23 */6 * * *" ]; then J="gsc bing crux audit";
           elif [ "${{ github.event.schedule }}" = "17 13 * * *" ]; then J="views";
-          else J="health ga4 shopify shipping fulfillment"; fi
+          else J="health ga4 shopify shipping"; fi
           echo "jobs=$J" >> "$GITHUB_OUTPUT"
       - name: collect
         env:
