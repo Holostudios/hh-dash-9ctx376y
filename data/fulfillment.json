@@ -1,4 +1,1240 @@
 {
- "waiting": true,
- "note": "The first hourly sync from the Fulfillment app has not run yet. It starts once the printer app update is live."
+ "updated_utc": "2026-12-24T14:10:34Z",
+ "generatedAt": "2026-12-24T14:08:58.920Z",
+ "tz": "America/Los_Angeles",
+ "note": "Pacific time · weeks run Sunday → Sunday · pending and cost-not-on-file orders never count as profit",
+ "sample": false,
+ "periods": {
+  "week": {
+   "label": "This week",
+   "from": "2026-12-20",
+   "to": "2026-12-26",
+   "ship": {
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "avg": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0,
+    "freeShip": 0,
+    "excluded": 1
+   },
+   "ops": {
+    "orders": 0,
+    "revenue": 0,
+    "items": 0,
+    "bags": 0,
+    "customers": 0,
+    "avgOrder": 0,
+    "bagsPerCustomer": 0,
+    "ordersPerCustomer": 0,
+    "packed": 0,
+    "toPack": 0,
+    "giveaways": 0,
+    "donations": 0,
+    "giveawayOrders": 0
+   }
+  },
+  "lastweek": {
+   "label": "Last week",
+   "from": "2026-12-13",
+   "to": "2026-12-19",
+   "ship": {
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "avg": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0,
+    "freeShip": 0,
+    "excluded": 0
+   },
+   "ops": {
+    "orders": 138,
+    "revenue": 42810.4,
+    "items": 683,
+    "bags": 66,
+    "customers": 73,
+    "avgOrder": 586.44,
+    "bagsPerCustomer": 0.9,
+    "ordersPerCustomer": 1.89,
+    "packed": 53,
+    "toPack": 85,
+    "giveaways": 7,
+    "donations": 2,
+    "giveawayOrders": 9
+   }
+  },
+  "month": {
+   "label": "This month",
+   "from": "2026-12-01",
+   "to": "2026-12-24",
+   "ship": {
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "avg": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0,
+    "freeShip": 0,
+    "excluded": 1
+   },
+   "ops": {
+    "orders": 148,
+    "revenue": 45111,
+    "items": 723,
+    "bags": 69,
+    "customers": 76,
+    "avgOrder": 593.57,
+    "bagsPerCustomer": 0.91,
+    "ordersPerCustomer": 1.95,
+    "packed": 59,
+    "toPack": 89,
+    "giveaways": 7,
+    "donations": 2,
+    "giveawayOrders": 9
+   }
+  },
+  "lastmonth": {
+   "label": "Last month",
+   "from": "2026-11-01",
+   "to": "2026-11-30",
+   "ship": {
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "avg": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0,
+    "freeShip": 0,
+    "excluded": 0
+   },
+   "ops": {
+    "orders": 29,
+    "revenue": 8268.13,
+    "items": 137,
+    "bags": 1,
+    "customers": 19,
+    "avgOrder": 435.16,
+    "bagsPerCustomer": 0.05,
+    "ordersPerCustomer": 1.53,
+    "packed": 28,
+    "toPack": 1,
+    "giveaways": 0,
+    "donations": 0,
+    "giveawayOrders": 0
+   }
+  },
+  "year": {
+   "label": "This year",
+   "from": "2026-01-01",
+   "to": "2026-12-24",
+   "ship": {
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "avg": 0,
+    "pending": 5,
+    "pendingCharged": 0,
+    "noCost": 88,
+    "noCostCharged": 232.5,
+    "freeShip": 0,
+    "excluded": 3
+   },
+   "ops": {
+    "orders": 469,
+    "revenue": 103467.02,
+    "items": 1960,
+    "bags": 73,
+    "customers": 110,
+    "avgOrder": 940.61,
+    "bagsPerCustomer": 0.66,
+    "ordersPerCustomer": 4.26,
+    "packed": 375,
+    "toPack": 92,
+    "giveaways": 7,
+    "donations": 2,
+    "giveawayOrders": 9
+   }
+  },
+  "all": {
+   "label": "All time",
+   "from": null,
+   "to": null,
+   "ship": {
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "avg": 0,
+    "pending": 5,
+    "pendingCharged": 0,
+    "noCost": 88,
+    "noCostCharged": 232.5,
+    "freeShip": 0,
+    "excluded": 3
+   },
+   "ops": {
+    "orders": 482,
+    "revenue": 103920.23,
+    "items": 1989,
+    "bags": 73,
+    "customers": 110,
+    "avgOrder": 944.73,
+    "bagsPerCustomer": 0.66,
+    "ordersPerCustomer": 4.38,
+    "packed": 388,
+    "toPack": 92,
+    "giveaways": 7,
+    "donations": 2,
+    "giveawayOrders": 9
+   }
+  }
+ },
+ "series": {
+  "byMonth": [
+   {
+    "period": "2026-12",
+    "orders": 155,
+    "items": 752,
+    "revenue": 46451.21,
+    "customers": 82,
+    "ordersPerCustomer": 1.89
+   },
+   {
+    "period": "2026-11",
+    "orders": 37,
+    "items": 165,
+    "revenue": 9811.35,
+    "customers": 24,
+    "ordersPerCustomer": 1.54
+   },
+   {
+    "period": "2026-10",
+    "orders": 137,
+    "items": 608,
+    "revenue": 17692.03,
+    "customers": 57,
+    "ordersPerCustomer": 2.4
+   },
+   {
+    "period": "2026-09",
+    "orders": 27,
+    "items": 124,
+    "revenue": 6295.26,
+    "customers": 18,
+    "ordersPerCustomer": 1.5
+   },
+   {
+    "period": "2026-08",
+    "orders": 30,
+    "items": 131,
+    "revenue": 7761.69,
+    "customers": 19,
+    "ordersPerCustomer": 1.58
+   },
+   {
+    "period": "2026-07",
+    "orders": 33,
+    "items": 127,
+    "revenue": 9253.73,
+    "customers": 18,
+    "ordersPerCustomer": 1.83
+   },
+   {
+    "period": "2026-06",
+    "orders": 20,
+    "items": 90,
+    "revenue": 3484.6,
+    "customers": 12,
+    "ordersPerCustomer": 1.67
+   },
+   {
+    "period": "2026-05",
+    "orders": 16,
+    "items": 38,
+    "revenue": 2290.12,
+    "customers": 6,
+    "ordersPerCustomer": 2.67
+   },
+   {
+    "period": "2026-04",
+    "orders": 14,
+    "items": 23,
+    "revenue": 2533.27,
+    "customers": 8,
+    "ordersPerCustomer": 1.75
+   },
+   {
+    "period": "2026-03",
+    "orders": 16,
+    "items": 23,
+    "revenue": 3453.77,
+    "customers": 6,
+    "ordersPerCustomer": 2.67
+   },
+   {
+    "period": "2026-02",
+    "orders": 10,
+    "items": 12,
+    "revenue": 1913.38,
+    "customers": 6,
+    "ordersPerCustomer": 1.67
+   },
+   {
+    "period": "2026-01",
+    "orders": 6,
+    "items": 21,
+    "revenue": 696.79,
+    "customers": 2,
+    "ordersPerCustomer": 3
+   },
+   {
+    "period": "2025-12",
+    "orders": 7,
+    "items": 17,
+    "revenue": 329.83,
+    "customers": 2,
+    "ordersPerCustomer": 3.5
+   },
+   {
+    "period": "2025-11",
+    "orders": 6,
+    "items": 12,
+    "revenue": 123.38,
+    "customers": 1,
+    "ordersPerCustomer": 6
+   }
+  ],
+  "byWeek": [
+   {
+    "period": "2026-12-13",
+    "orders": 139,
+    "items": 688,
+    "revenue": 43065.85,
+    "customers": 74,
+    "ordersPerCustomer": 1.88
+   },
+   {
+    "period": "2026-12-06",
+    "orders": 10,
+    "items": 41,
+    "revenue": 1526.59,
+    "customers": 10,
+    "ordersPerCustomer": 1
+   },
+   {
+    "period": "2026-11-29",
+    "orders": 8,
+    "items": 27,
+    "revenue": 1888.73,
+    "customers": 6,
+    "ordersPerCustomer": 1.33
+   },
+   {
+    "period": "2026-11-22",
+    "orders": 14,
+    "items": 78,
+    "revenue": 4082.22,
+    "customers": 11,
+    "ordersPerCustomer": 1.27
+   },
+   {
+    "period": "2026-11-15",
+    "orders": 8,
+    "items": 39,
+    "revenue": 1633.61,
+    "customers": 7,
+    "ordersPerCustomer": 1.14
+   },
+   {
+    "period": "2026-11-08",
+    "orders": 9,
+    "items": 30,
+    "revenue": 2721.7,
+    "customers": 9,
+    "ordersPerCustomer": 1
+   },
+   {
+    "period": "2026-11-01",
+    "orders": 4,
+    "items": 14,
+    "revenue": 1343.86,
+    "customers": 4,
+    "ordersPerCustomer": 1
+   },
+   {
+    "period": "2026-10-25",
+    "orders": 38,
+    "items": 209,
+    "revenue": 4773.4,
+    "customers": 27,
+    "ordersPerCustomer": 1.41
+   },
+   {
+    "period": "2026-10-18",
+    "orders": 27,
+    "items": 133,
+    "revenue": 4013.4,
+    "customers": 21,
+    "ordersPerCustomer": 1.29
+   },
+   {
+    "period": "2026-10-11",
+    "orders": 57,
+    "items": 190,
+    "revenue": 5043.49,
+    "customers": 27,
+    "ordersPerCustomer": 2.11
+   },
+   {
+    "period": "2026-10-04",
+    "orders": 14,
+    "items": 75,
+    "revenue": 3811.75,
+    "customers": 12,
+    "ordersPerCustomer": 1.17
+   },
+   {
+    "period": "2026-09-27",
+    "orders": 4,
+    "items": 15,
+    "revenue": 347.85,
+    "customers": 4,
+    "ordersPerCustomer": 1
+   },
+   {
+    "period": "2026-09-20",
+    "orders": 7,
+    "items": 38,
+    "revenue": 1672.62,
+    "customers": 7,
+    "ordersPerCustomer": 1
+   },
+   {
+    "period": "2026-09-13",
+    "orders": 8,
+    "items": 39,
+    "revenue": 2358.11,
+    "customers": 8,
+    "ordersPerCustomer": 1
+   },
+   {
+    "period": "2026-09-06",
+    "orders": 7,
+    "items": 19,
+    "revenue": 1468.81,
+    "customers": 6,
+    "ordersPerCustomer": 1.17
+   },
+   {
+    "period": "2026-08-30",
+    "orders": 3,
+    "items": 16,
+    "revenue": 523.84,
+    "customers": 3,
+    "ordersPerCustomer": 1
+   },
+   {
+    "period": "2026-08-23",
+    "orders": 4,
+    "items": 14,
+    "revenue": 682.86,
+    "customers": 4,
+    "ordersPerCustomer": 1
+   },
+   {
+    "period": "2026-08-16",
+    "orders": 9,
+    "items": 29,
+    "revenue": 2912.21,
+    "customers": 9,
+    "ordersPerCustomer": 1
+   },
+   {
+    "period": "2026-08-09",
+    "orders": 10,
+    "items": 54,
+    "revenue": 2217.96,
+    "customers": 9,
+    "ordersPerCustomer": 1.11
+   },
+   {
+    "period": "2026-08-02",
+    "orders": 5,
+    "items": 19,
+    "revenue": 1626.81,
+    "customers": 4,
+    "ordersPerCustomer": 1.25
+   },
+   {
+    "period": "2026-07-26",
+    "orders": 9,
+    "items": 26,
+    "revenue": 2450.24,
+    "customers": 9,
+    "ordersPerCustomer": 1
+   },
+   {
+    "period": "2026-07-19",
+    "orders": 10,
+    "items": 58,
+    "revenue": 2488.42,
+    "customers": 7,
+    "ordersPerCustomer": 1.43
+   },
+   {
+    "period": "2026-07-12",
+    "orders": 7,
+    "items": 31,
+    "revenue": 3203.19,
+    "customers": 6,
+    "ordersPerCustomer": 1.17
+   },
+   {
+    "period": "2026-07-05",
+    "orders": 5,
+    "items": 14,
+    "revenue": 989.86,
+    "customers": 4,
+    "ordersPerCustomer": 1.25
+   }
+  ],
+  "shipByWeek": [
+   {
+    "week": "2026-12-20",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-12-13",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-12-06",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-11-29",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-11-22",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-11-15",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-11-08",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-11-01",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-10-25",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 2,
+    "pendingCharged": 0,
+    "noCost": 25,
+    "noCostCharged": 75
+   },
+   {
+    "week": "2026-10-18",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 2,
+    "pendingCharged": 0,
+    "noCost": 15,
+    "noCostCharged": 52.5
+   },
+   {
+    "week": "2026-10-11",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 1,
+    "pendingCharged": 0,
+    "noCost": 48,
+    "noCostCharged": 105
+   },
+   {
+    "week": "2026-10-04",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-09-27",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-09-20",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-09-13",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-09-06",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-08-30",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-08-23",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-08-16",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-08-09",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-08-02",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-07-26",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-07-19",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-07-12",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-07-05",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-06-28",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-06-21",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-06-14",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-06-07",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-05-31",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-05-24",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-05-17",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-05-10",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-05-03",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-04-26",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-04-19",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-04-12",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-04-05",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-03-29",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-03-22",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-03-15",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-03-08",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-03-01",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-02-22",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-02-15",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-02-08",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-02-01",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-01-25",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-01-18",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-01-11",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2026-01-04",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2025-12-28",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   },
+   {
+    "week": "2025-12-21",
+    "charged": 0,
+    "cost": 0,
+    "pl": 0,
+    "orders": 0,
+    "atLoss": 0,
+    "pending": 0,
+    "pendingCharged": 0,
+    "noCost": 0,
+    "noCostCharged": 0
+   }
+  ]
+ },
+ "gifts": {
+  "today": {
+   "hhCount": 0,
+   "hhValue": 0,
+   "hhCredit": 0,
+   "hhItems": 0,
+   "custCount": 0,
+   "custItems": 0,
+   "custValue": 0
+  },
+  "week": {
+   "hhCount": 0,
+   "hhValue": 0,
+   "hhCredit": 0,
+   "hhItems": 0,
+   "custCount": 1,
+   "custItems": 3,
+   "custValue": 12.99
+  },
+  "month": {
+   "hhCount": 0,
+   "hhValue": 0,
+   "hhCredit": 0,
+   "hhItems": 0,
+   "custCount": 1,
+   "custItems": 3,
+   "custValue": 12.99
+  },
+  "year": {
+   "hhCount": 0,
+   "hhValue": 0,
+   "hhCredit": 0,
+   "hhItems": 0,
+   "custCount": 1,
+   "custItems": 3,
+   "custValue": 12.99
+  }
+ },
+ "giveawayLedger": {
+  "week": {
+   "n": 0,
+   "value": 0
+  },
+  "month": {
+   "n": 0,
+   "value": 0
+  },
+  "year": {
+   "n": 0,
+   "value": 0
+  },
+  "all": {
+   "n": 0,
+   "value": 0
+  }
+ },
+ "rips": {
+  "missed": 0,
+  "nights": 0
+ },
+ "bulk": {
+  "orders": 0,
+  "bags": 0
+ },
+ "held": {
+  "bags": 9,
+  "attention": 140,
+  "printedNotPacked": 69,
+  "packedNotFulfilled": 44
+ },
+ "shippo": {
+  "mode": "test",
+  "webhook": true,
+  "shopifyWrite": false,
+  "labels": 0,
+  "voided": 0,
+  "tracked": 0,
+  "delivered": 0
+ }
 }

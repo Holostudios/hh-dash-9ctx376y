@@ -40,5 +40,11 @@
   "note": "264 issues",
   "checked_utc": "2026-12-24T14:05:34Z",
   "last_ok_utc": "2026-12-24T14:05:34Z"
+ },
+ "fulfillment": {
+  "ok": true,
+  "note": "week P/L 0 from 0 labels",
+  "checked_utc": "2026-12-24T14:10:34Z",
+  "last_ok_utc": "2026-12-24T14:10:34Z"
  }
 }
