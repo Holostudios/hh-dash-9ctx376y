@@ -74,6 +74,11 @@ def main():
     for i in range(n + 1):
         d = (now.date() - dt.timedelta(days=i)).isoformat()
         days[d] = {k: round(v, 2) for k, v in new.get(d, {}).items()}
+    if os.environ.get("GITHUB_ACTIONS") and old:  # this app sees only 60 days of orders: keep the full counts from push_home.py
+        to_ship = old.get("to_ship", to_ship)
+        for d, x in old.get("days", {}).items():
+            if d in days and x.get("shipped", 0) > days[d].get("shipped", 0):
+                days[d]["shipped"] = x["shipped"]
     out = {"updated_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "to_ship": to_ship,
            "days": dict(sorted(days.items())), "customers": old.get("customers"), "blog": old.get("blog")}
     try:
