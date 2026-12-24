@@ -1,0 +1,12 @@
+{
+ "updated": "2026-12-24T05:58:09-08:00",
+ "since": "2026-01-01",
+ "zip": "83877",
+ "ok": false,
+ "error": "Shopify orders could not be read: [{'message': 'Access denied for customer field. Required access: `read_customers` access scope.', 'locations': [{'line': 4, 'column': 3}], 'extensions': {'code'",
+ "labels": {
+  "source": null,
+  "connected": false
+ },
+ "orders": 0
+}
