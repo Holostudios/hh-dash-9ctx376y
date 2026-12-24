@@ -21,7 +21,10 @@
   document.head.appendChild(st2);
   TABS.push(['sp', 'Shipping P/L', 'Charged · labels · comps']);
   const WAIT = '<span class="sp-wait">Waiting on label data</span>';
-  const cur = () => { const a = (S && S[per]) || []; return a.length ? a[a.length - 1] : null; };
+  const nowKey = () => { const p = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Los_Angeles' })); const z = n => String(n).padStart(2, '0');
+    if (per === 'year') return String(p.getFullYear()); if (per === 'month') return p.getFullYear() + '-' + z(p.getMonth() + 1);
+    p.setDate(p.getDate() - p.getDay()); return p.getFullYear() + '-' + z(p.getMonth() + 1) + '-' + z(p.getDate()); };
+  const cur = () => { const k = nowKey(); return ((S && S[per]) || []).find(x => x.key === k) || { key: k }; };
   const keyLabel = r => !r ? '' : per === 'week' ? 'Week of ' + dl(r.key) : per === 'month' ? dl(r.key) : r.key;
   const g = (r, b) => (r && r[b]) || { orders: 0, charged: 0, labeled: 0, cost: null, pl: null };
   const updated = () => S && S.updated ? new Date(S.updated).toLocaleString('en-US', { timeZone: 'America/Los_Angeles', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' PT' : '';
@@ -31,7 +34,7 @@
     const r = cur(), A = g(r, 'all'), lab = S.labels && S.labels.connected;
     const comps = g(r, 'rank5').orders + g(r, 'freeweek').orders;
     const pills = `<div class="pills" id="spp">${PER.map(([k, n]) => `<button type="button" class="${per === k ? 'on' : ''}" data-spp="${k}">${n}</button>`).join('')}</div>`;
-    const meta = (r ? keyLabel(r) : 'No orders yet') + ' · Updated ' + esc(updated()) + ' · weeks run Sun–Sat, Pacific';
+    const meta = keyLabel(r) + (r.all ? '' : ' · no orders yet') + ' · Updated ' + esc(updated()) + ' · weeks run Sun–Sat, Pacific';
     let h = `<div style="margin:0 0 18px">${pills}</div>`;
     h += sec('01', 'SHIPPING P/L', 'What shipping earns or costs us', meta, `<div class="grid g4 eq">
       ${card('cyan', `<div class="lab"><i></i>Charged to customers</div><div class="big sm">${fm(A.charged)}</div><div class="sub">${fn(A.orders)} order${A.orders === 1 ? '' : 's'} · from Shopify</div>`)}
