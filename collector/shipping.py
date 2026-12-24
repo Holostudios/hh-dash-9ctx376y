@@ -24,7 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "shipping_pl.json")
 PAGES = ["index.html", os.path.join("preview", "index.html")]
 PT = ZoneInfo("America/Los_Angeles")
-TAG = '<script src="shipping_tab.js?v=1" defer></script>'
+TAG = '<script src="shipping_tab.js?v=2" defer></script>'
 WEIGHT_BUCKETS = [(0, 100), (100, 250), (250, 500), (500, 1000), (1000, 2000), (2000, 10**9)]
 FREEWEEK_TAGS = {"hh-free-ship-week"}
 RANK5_TAGS = {"rank-5", "rank5", "hh-rank-5"}  # fallback until HH Website confirms the Rank 5 tag

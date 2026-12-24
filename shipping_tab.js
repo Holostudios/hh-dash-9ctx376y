@@ -13,7 +13,7 @@
                  ['freeweek', 'Free shipping week', 'Comp: new email sign-up week', 'emerald']];
   const PER = [['week', 'This week'], ['month', 'This month'], ['year', 'This year']];
   const st2 = document.createElement('style');
-  st2.textContent = '@media (min-width:1101px){#tabs{grid-template-columns:repeat(8,1fr)}}'
+  st2.textContent = '@media (min-width:1101px){#tabs{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}}'
     + '.sp-wt{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(4,minmax(0,1fr));gap:6px 12px;font:500 13.5px/1.45 var(--ui);color:var(--mute)}'
     + '.sp-wt b{color:#fff;font-weight:600;text-align:right;font-variant-numeric:tabular-nums}.sp-wt .h{font:700 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;text-align:right}'
     + '.sp-wt .h:first-child{text-align:left}.sp-wait{color:var(--dim);font-weight:500}'
