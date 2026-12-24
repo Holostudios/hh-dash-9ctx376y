@@ -9,10 +9,11 @@ git diff --cached --quiet || git commit -qm "Dashboard data $STAMP [${1:-}]"
 for i in 1 2 3 4 5; do
   if ! git pull -q --rebase origin main; then git rebase --abort 2>/dev/null; git reset -q --hard origin/main; fi
   VIEWS=0
+  python collector/home_page.py || true
   python collector/shopify_views.py inject
   python collector/shipping.py inject || true
   python collector/fulfillment_tab.py || true
-  git add index.html
+  git add index.html full data/studio.json
   if ! git diff --cached --quiet; then git commit -qm "Sales views $STAMP"; VIEWS=1; fi
   if [ -z "$(git log origin/main..HEAD --oneline)" ]; then exit 0; fi
   git push -q origin HEAD:main && exit 0

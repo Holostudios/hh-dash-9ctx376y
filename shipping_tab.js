@@ -5,7 +5,7 @@
 (function () {
   if (typeof TABS === 'undefined' || typeof F === 'undefined' || typeof render !== 'function') return;
   if (TABS.some(t => t[0] === 'sp')) return;
-  const SRC = (location.pathname.indexOf('/preview/') >= 0 ? '../' : '') + 'data/shipping_pl.json';
+  const SRC = (/\/(preview|full)\//.test(location.pathname) ? '../' : '') + 'data/shipping_pl.json';
   let S = null, err = '', per = 'week';
   const TYPES = [['standard', 'Standard', 'Paid shipping ($8 US / $30 intl)', 'cyan'],
                  ['bulk', 'Bulk', '$8 base once per weekly bag + USPS by weight', 'violet'],

@@ -1,0 +1,19 @@
+{
+ "generated": "2026-12-24 12:24 AM PT",
+ "stream": {
+  "nights": 17,
+  "avg_gross": 2289.16,
+  "avg_per_hour": 530.04,
+  "avg_gross_profit": 562.47,
+  "stream_share": 0.9783,
+  "first_order": "2026-09-02T18:49:16-07:00",
+  "last_order": "2026-10-30T20:18:35-07:00"
+ },
+ "youtube": {
+  "subscribers": 2600,
+  "views": 759435,
+  "videos": 632,
+  "captured": "2026-12-24T00:10:54.238847-08:00",
+  "last_upload": "2026-10-31"
+ }
+}

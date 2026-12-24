@@ -28,7 +28,7 @@ jobs:
       METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}   # read-only HH Fulfillment feed (Fulfillment tab)
     steps:
       - uses: actions/checkout@v4
-        with: {sparse-checkout: "collector\ndata\n.github", fetch-depth: 1}
+        with: {sparse-checkout: "collector\ndata\nfull\npreview\n.github", fetch-depth: 1}
       - name: google sign-in (keyless, read-only)
         id: gauth
         continue-on-error: true
@@ -45,7 +45,7 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then J="${{ inputs.jobs }}";
           elif [ "${{ github.event.schedule }}" = "23 */6 * * *" ]; then J="gsc bing crux audit";
           elif [ "${{ github.event.schedule }}" = "17 13 * * *" ]; then J="views";
-          else J="health ga4 shopify shipping"; fi
+          else J="health ga4 shopify shipping home"; fi
           echo "jobs=$J" >> "$GITHUB_OUTPUT"
       - name: collect
         env:
@@ -56,6 +56,8 @@ jobs:
               python collector/shopify_views.py fetch || echo "views failed"
             elif [ "$j" = shipping ]; then
               python collector/shipping.py fetch || echo "shipping failed"
+            elif [ "$j" = home ]; then
+              python collector/home_orders.py || echo "home totals failed"
             elif [ "$j" = audit ]; then
               python collector/hh_seo_audit.py "$RUNNER_TEMP/audit" > "$RUNNER_TEMP/audit.log" 2>&1 && python collector/collect.py audit "$RUNNER_TEMP/audit/audit.json" || echo "audit failed"; tail -2 "$RUNNER_TEMP/audit.log" || true
             else

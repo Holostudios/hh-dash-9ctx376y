@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>HoloHunterz · Master Dashboard</title><!-- hh-home-v1 -->
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Mochiy+Pop+P+One&display=swap" rel="stylesheet">
+<style>
+/* Daily theme (--a --b --c --bg) is set by script. Area and status colours never change. */
+:root{--a:#4df5e8;--b:#a47cff;--c:#ff4fd8;--bg:#0a0820;--ink:#f7f5ff;--mute:#c3bedb;--line:rgba(255,255,255,.12);
+--good:#4ade9a;--watch:#ffc94d;--bad:#ff6b6b;--money:#4ade9a;--visits:#5b9dff;--seo:#b794ff;--stream:#ff6fae;--ship:#ff9d4d;--up:#ffd84d;--blog:#7ee0ff;--mail:#ff8f8f;--cust:#b6e35a;--site:#45dfd3}
+*{box-sizing:border-box}html,body{margin:0}
+body{min-height:100vh;color:var(--ink);font:400 16px/1.45 Outfit,system-ui,sans-serif;background:radial-gradient(900px 480px at 8% -8%,color-mix(in srgb,var(--a) 30%,transparent),transparent 70%),radial-gradient(900px 520px at 96% 0,color-mix(in srgb,var(--c) 26%,transparent),transparent 70%),radial-gradient(900px 600px at 50% 110%,color-mix(in srgb,var(--b) 22%,transparent),transparent 70%),var(--bg);background-attachment:fixed}
+.wrap{max-width:1200px;margin:0 auto;padding:28px 24px 56px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.logo{font:400 28px/1.1 "Mochiy Pop P One",Outfit,sans-serif;background:linear-gradient(95deg,var(--a),var(--b),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{margin-top:5px;color:var(--mute);font-size:14px}
+.seg{display:flex;padding:4px;border-radius:14px;background:rgba(0,0,0,.3);border:1px solid var(--line)}
+.seg button{min-height:40px;padding:0 16px;border:0;border-radius:10px;background:none;color:var(--mute);font:600 14px Outfit,sans-serif;cursor:pointer}
+.seg button[aria-pressed=true]{color:#0b0a18;background:linear-gradient(95deg,var(--a),var(--b))}
+:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+.need{display:grid;gap:8px;margin:0 0 20px;padding:16px 18px;border-radius:18px;background:rgba(0,0,0,.28);border:1px solid var(--line)}
+.need h2{margin:0;font-size:15px;font-weight:700}
+.need p{margin:0;display:grid;grid-template-columns:10px 1fr;gap:10px;align-items:baseline;font-size:15px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--s);flex:none}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{display:flex;flex-direction:column;min-width:0;padding:20px;border-radius:22px;background:rgba(12,10,30,.66);border:1px solid var(--line);border-top:4px solid var(--k)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.top h2{margin:0;font-size:17px;font-weight:700;color:var(--k)}
+.st{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:var(--s);white-space:nowrap}
+.big{margin-top:14px;font-size:42px;line-height:1.05;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.big.none{font-size:24px;line-height:1.3;color:var(--mute);letter-spacing:0}
+.lab{margin-top:4px;color:var(--mute);font-size:14px;min-height:20px}
+.spark{display:block;width:100%;height:44px;margin:14px 0 0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(80px,1fr));gap:12px;margin:16px 0 18px}
+.facts b{display:block;font-size:19px;line-height:1.2;font-variant-numeric:tabular-nums}.facts span{color:var(--mute);font-size:13px}
+.go{margin-top:auto;display:flex;justify-content:space-between;align-items:center;min-height:46px;padding:0 16px;border-radius:13px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;background:color-mix(in srgb,var(--k) 17%,transparent);border:1px solid color-mix(in srgb,var(--k) 42%,transparent)}
+.go:hover{background:color-mix(in srgb,var(--k) 30%,transparent)}
+.more{margin-top:26px}.more h2{margin:0 0 10px;font-size:15px}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:13px;border:1px solid var(--line);background:rgba(0,0,0,.25);color:var(--ink);text-decoration:none;font-weight:600;font-size:14px}.links a:hover{border-color:var(--a)}
+footer{margin-top:24px;color:var(--mute);font-size:13px}
+@media(min-width:981px){.card:last-child:nth-child(3n+1){grid-column:1/-1;display:grid;grid-template-columns:1.1fr 1fr 1.4fr 1fr;align-items:center;gap:0 24px}.card:last-child:nth-child(3n+1) .top{flex-direction:column;align-items:flex-start}.card:last-child:nth-child(3n+1) :is(.big,.facts,.go){margin:0}.card:last-child:nth-child(3n+1) .lab{grid-column:2;grid-row:2}.card:last-child:nth-child(3n+1) :is(.top,.facts,.go){grid-row:1/3}}
+@media(max-width:980px) and (min-width:641px){.card:last-child:nth-child(odd){grid-column:1/-1}}
+@media(max-width:980px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.wrap{padding:20px 16px 40px}.grid{grid-template-columns:1fr}.seg{width:100%}.seg button{flex:1;padding:0}.logo{font-size:23px}}
+</style></head><body><div class="wrap">
+<header><div><div class="logo">HOLOHUNTERZ</div><div class="sub" id="sub"></div></div>
+<div class="seg" role="group" aria-label="Time period" id="seg"></div></header>
+<section class="need" id="need" aria-live="polite"></section><main class="grid" id="grid"></main>
+<section class="more"><h2>All dashboards</h2><nav class="links" id="links"></nav></section><footer id="foot"></footer></div>
+<script>
+const FULL=window.HH_FULL||'full/';
+const URLS={sales:FULL+'#sa',seo:'seo/',visits:FULL+'#or',stream:FULL+'#so',ship:FULL+'#sp',blog:'seo/',mail:'https://admin.shopify.com/store/tgt4qa-ai/marketing',cust:'https://admin.shopify.com/store/tgt4qa-ai/customers',site:FULL+'#en',up:'https://upsell.holohunterz.com/admin'};
+const ALL=[['SEO',URLS.seo],['Upsells',URLS.up],['Replay & tracked links','https://replay.holohunterz.com/admin'],['Bundler','https://bundler.holohunterz.com/admin'],['Fraud Shield','https://shield.holohunterz.com/'],['Live cards','https://cards.holohunterz.com/'],['Giveaway entries','https://holostudios.github.io/holohunterz-entries-dashboard/'],['Full detail view',FULL]];
+/* 31 blends: name, hue a, hue b, hue c. One per Pacific day, no repeat for 31 days. */
+const T=[['Holo Foil',175,258,316],['Rainbow Rare',190,285,335],['Sunset Pack',28,345,290],['Deep Sea',195,222,265],['Emerald Hit',150,178,210],['Neon Grape',285,255,200],['Magma',14,350,320],['Aurora',160,200,280],['Sakura',335,310,260],['Electric',52,35,330],['Midnight',220,245,275],['Lagoon',172,190,225],['Candy',318,280,190],['Gold Rush',44,28,8],['Mint Slab',158,142,190],['Ultraviolet',265,290,320],['Ember',22,8,340],['Ice',198,210,240],['Jungle',130,155,180],['Bubblegum',330,300,215],['Royal',232,262,42],['Tropic',168,48,340],['Twilight',250,300,18],['Tidal',185,170,240],['Ruby',350,330,280],['Citrus',62,95,165],['Galaxy',275,230,185],['Peach',18,340,45],['Cyber',180,305,55],['Orchid',300,270,340],['Prism',205,150,325]];
+const pt=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles'}).format(new Date());
+const theme=T[Math.floor(Date.parse(pt+'T00:00:00Z')/864e5)%T.length],R=document.documentElement.style;
+R.setProperty('--a',`hsl(${theme[1]} 90% 66%)`);R.setProperty('--b',`hsl(${theme[2]} 88% 72%)`);R.setProperty('--c',`hsl(${theme[3]} 90% 68%)`);R.setProperty('--bg',`hsl(${theme[2]} 48% 7%)`);
+const $=i=>document.getElementById(i),n=x=>x==null?'–':Math.round(x).toLocaleString('en-US'),m=x=>x==null?'–':'$'+Number(x).toLocaleString('en-US',Math.abs(x)<1000?{minimumFractionDigits:2,maximumFractionDigits:2}:{maximumFractionDigits:0});
+const sum=(a,k)=>a.reduce((t,x)=>t+(+x[k]||0),0),day=s=>new Date(s.slice(0,10)+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let P=+(localStorage.hhP||7),D={};
+const S={good:['var(--good)','Good'],watch:['var(--watch)','Watch'],bad:['var(--bad)','Fix'],none:['var(--mute)','No data']};
+function spark(v){if(!v||v.length<2||!v.some(x=>x))return'';const M=Math.max(...v),l=Math.min(0,...v),p=v.map((y,i)=>[(i/(v.length-1)*300).toFixed(1),(40-(y-l)/(M-l||1)*36).toFixed(1)]).join(' ');return`<svg class="spark" viewBox="0 0 300 44" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,44 ${p} 300,44" fill="var(--k)" opacity=".16"/><polyline points="${p}" fill="none" stroke="var(--k)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>`}
+function card(k,name,st,big,lab,facts,v,cta,url){const s=S[st[0]];return`<article class="card" style="--k:var(--${k})"><div class="top"><h2>${name}</h2><span class="st" style="--s:${s[0]}"><i class="dot"></i>${esc(st[1]||s[1])}</span></div><div class="big ${big==null?'none':''}">${big==null?'Not connected yet':big}</div><div class="lab">${esc(lab)}</div>${spark(v)}<div class="facts">${facts.map(f=>`<div><b>${f[0]}</b><span>${esc(f[1])}</span></div>`).join('')}</div><a class="go" href="${url}">${cta}<span aria-hidden="true">→</span></a></article>`}
+const blogFacts=V=>{if(!V)return[];const c=V.ranges['30D'].content.filter(x=>String(x.path).includes('/blogs')).sort((a,b)=>b.sessions-a.sessions)[0];return c?[[n(c.sessions),'Top post, 30 days: '+c.path.split('/').pop().replace(/-/g,' ')]]:[]};
+function render(){
+ $('seg').innerHTML=[7,30,90].map(d=>`<button aria-pressed="${d===P}" data-d="${d}">${d} days</button>`).join('');
+ const need=[],C=[],V=D.shopify_views,G=D.gsc,A=D.seo_audit,H=D.health,X=D.studio,L=D.shipping_pl,O=D.home;
+ const cal=O?Object.keys(O.days).sort().filter(d=>d<pt).slice(-P):[],dd=cal.map(d=>O.days[d]),T=k=>sum(dd,k),neg=x=>x==null?'–':(x<0?'−':'')+m(Math.abs(x));
+ const prof=O?(T('rev')&&T('rev_costed')>=.8*T('rev')?T('rev_costed')-T('cost'):null):null,mon=O?Object.entries(O.days).filter(x=>x[0].slice(0,7)===pt.slice(0,7)).map(x=>x[1]):[];
+ if(O&&O.to_ship)need.push(['watch',`${O.to_ship} paid orders are waiting to ship.`]);
+ if(O&&O.blog&&Object.keys(O.blog).length){const b=Object.keys(O.blog).sort().filter(d=>d<pt),c=b.slice(-P),p=b.slice(-2*P,-P),v=c.map(d=>O.blog[d]),s=v.reduce((a,x)=>a+x,0),q=p.length===P?p.reduce((a,d)=>a+O.blog[d],0):null;
+  C.push(card('blog','Blog visits',q==null?['good','Tracking']:s>=q?['good','Up']:['watch','Down'],n(s),`Last ${P} days${q==null?'':` (was ${n(q)})`}`,blogFacts(V),v,'Open blog stats',URLS.blog))}
+ else if(V){const c=V.ranges['30D'].content.filter(x=>String(x.path).includes('/blogs'));C.push(card('blog','Blog visits',['good','Tracking'],n(sum(c,'sessions')),`Last 30 days, top pages only`,blogFacts(V),null,'Open blog stats',URLS.blog))}
+ if(V){const r=V.ranges[P+'D'],s=r.series,t=r.totals,f=r.funnel;
+  C.push(card('money','Sales',r.prev?(t.total>=r.prev.total?['good','Up']:['watch','Down']):t.total>0?['good','Selling']:['watch','No sales'],m(t.total),`${P} days to ${day(V.through_day)}${r.prev?` (was ${m(r.prev.total)})`:''}`,[[neg(prof),prof==null?'Profit (costs missing)':'Product profit'],[n(t.orders),'Orders'],[m(t.aov),'Avg order']],s.map(x=>x.sales),'Open sales',URLS.sales));
+  const vis=sum(s,'sessions')||t.sessions,q=s.map(x=>x.sessions).sort((a,b)=>a-b),med=q[q.length>>1],pk=s.reduce((a,b)=>b.sessions>a.sessions?b:a),sp=P<90&&pk.sessions>10*med&&pk.sessions>500;
+  C.push(card('visits','Store visits',sp?['watch','Traffic spike']:['good','Normal'],n(vis),sp?`${n(pk.sessions)} came on ${day(pk.x)}, maybe bots`:`Last ${P} days`,[[n(sum(s,'carts')||f.carts),'Added to cart'],[n(sum(s,'done')||f.completed),'Checked out']],s.map(x=>x.sessions),'Open traffic',URLS.visits));
+  if(Date.now()-Date.parse(V.fetched_utc)>36*36e5)need.push(['bad','Sales numbers are more than 36 hours old.'])}
+ if(G){const d=G.daily,w=Math.min(P,28),c=d.slice(-w),p=d.slice(-2*w,-w),k=sum(c,'clicks'),pk=p.length===w?sum(p,'clicks'):null,im=sum(c,'impressions'),ps=c.reduce((t,x)=>t+x.position*x.impressions,0)/(im||1);
+  C.push(card('seo','Google search',pk==null?['good','Tracking']:k>=pk?['good','Up']:['watch','Down'],n(k),`Clicks, ${w} days to ${day(c[c.length-1].date)}${pk==null?'':` (was ${n(pk)})`}`,[[n(im),'Times shown'],[ps.toFixed(1),'Average position']],c.map(x=>x.clicks),'Open SEO dashboard',URLS.seo))}
+ if(X){const y=X.youtube,s=X.stream,idle=y.last_upload?Math.floor((Date.now()-Date.parse(y.last_upload))/864e5):null;
+  C.push(card('stream','YouTube',idle>7?['watch',`${idle} days no upload`]:['good','Active'],n(y.subscribers),'Subscribers',[[n(y.views),'Total views'],[m(s.avg_gross),`Avg sales per stream, ${day(s.first_order)} to ${day(s.last_order)}`]],null,'Open social',URLS.stream))}
+ if(O){const ur=T('up_rev'),un=T('up_n'),mr=T('mail_rev'),mn=T('mail_n');
+  C.push(card('up','Upsells',un?['good','Selling']:[P>=30?'bad':'watch','No sales'],m(ur),`Upsell sales, last ${P} days`,[[un?(T('up_rev_costed')?neg(T('up_rev_costed')-T('up_cost')):'–'):'$0.00','Profit'],[n(un),'Upsells used']],null,'Open upsells',URLS.up));
+  C.push(card('mail','Email sales',mn?['good','Selling']:['watch','None tracked'],m(mr),`From email links, last ${P} days`,[[n(mn),'Orders from email'],[mn?m(mr/mn):'–','Avg order']],null,'Open email',URLS.mail))}
+ if(L){const y=L.month[L.month.length-1],a=y.all,pl=a.pl;C.push(card('ship','Shipping',pl==null?['watch','Label costs missing']:pl>=0?['good','Profit']:['bad','Loss'],pl==null?m(a.charged):m(pl),pl==null?'Charged to customers this month':'Shipping profit this month',[[a.cost==null?'–':m(a.cost),'Costs'],[pl==null?'–':neg(pl),'Profit'],[O?n(sum(mon,'shipped')):'–','Shipped']],null,'Open shipping',URLS.ship));
+  if(!L.labels.connected)need.push(['watch','Shipping profit is blank until a label account is connected.'])}
+ if(O&&O.customers){const c=O.customers,w=c['d'+P];C.push(card('cust','Customers',w?['good','Growing']:['watch','No new'],n(c.total),'Total customers',[[n(w),`New in ${P} days`],[n(O.to_ship),'Orders to ship']],null,'Open customers',URLS.cust))}
+ if(H){const bad=H.checks.filter(c=>c.status!==200),slow=Math.max(...H.checks.map(c=>c.seconds)),bl=A?(A.issue_counts.broken_link||0)+(A.issue_counts.dead_ranked_url||0):0;
+  C.push(card('site','Website health',bad.length?['bad',bad.length+' down']:bl?['watch',bl+' to fix']:['good'],`${H.checks.length-bad.length}/${H.checks.length}`,'Key pages working',[[A?Math.round(A.score)+'/100':'–','SEO audit score'],[slow.toFixed(1)+'s','Slowest page']],null,'Open tech',URLS.site));
+  bad.forEach(c=>need.unshift(['bad',`Page down: ${c.path}`]));if(bl)need.push(['watch',`${bl} broken or dead ${bl>1?'links':'link'} to fix on the site.`])}
+ $('need').innerHTML='<h2>Needs attention</h2>'+(need.length?need.sort((a,b)=>(b[0]==='bad')-(a[0]==='bad')).slice(0,3).map(x=>`<p><i class="dot" style="--s:${S[x[0]][0]}"></i><span>${esc(x[1])}</span></p>`).join(''):'<p><i class="dot" style="--s:var(--good)"></i><span>Nothing right now.</span></p>');
+ const OR=['money','mail','up','ship','cust','stream','seo','visits','blog','site'],at=x=>OR.findIndex(k=>x.includes(`--k:var(--${k})`));C.sort((x,y)=>at(x)-at(y));
+ $('grid').innerHTML=C.join('')||'<p>Data could not be loaded. Refresh to try again.</p>';
+}
+$('seg').onclick=e=>{const d=e.target.dataset.d;if(d){P=+d;localStorage.hhP=d;render()}};
+$('links').innerHTML=ALL.map(x=>`<a href="${x[1]}">${x[0]}</a>`).join('');
+$('sub').textContent=new Date().toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',timeZone:'America/Los_Angeles'})+' · Theme: '+theme[0];
+const F=['shopify_views','gsc','seo_audit','health','studio','shipping_pl','home'];
+async function load(){if(window.HH_DATA)D=window.HH_DATA;else await Promise.all(F.map(f=>fetch(`data/${f}.json?t=${Date.now()}`,{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j)D[f]=j}).catch(()=>{})));
+ render();const u=[['Sales',D.shopify_views&&D.shopify_views.fetched_utc],['Google',D.gsc&&D.gsc.updated_utc],['Website',D.health&&D.health.updated_utc]].filter(x=>x[1]);
+ $('foot').textContent='Updated (Pacific): '+u.map(x=>x[0]+' '+new Date(x[1]).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZone:'America/Los_Angeles'})).join(' · ')}
+load();setInterval(()=>window.HH_DATA||load(),9e5);
+</script></body></html>

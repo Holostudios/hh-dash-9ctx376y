@@ -22,7 +22,7 @@ from shopify_views import SHOP, _post, token  # same read-only app the sales vie
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "shipping_pl.json")
-PAGES = ["index.html", os.path.join("preview", "index.html")]
+PAGES = [os.path.join("full", "index.html"), os.path.join("preview", "index.html")]
 PT = ZoneInfo("America/Los_Angeles")
 TAG = '<script src="shipping_tab.js?v=4" defer></script>'
 WEIGHT_BUCKETS = [(0, 100), (100, 250), (250, 500), (500, 1000), (1000, 2000), (2000, 10**9)]
@@ -179,7 +179,7 @@ def inject():
         if not os.path.exists(p):
             continue
         h = open(p, encoding="utf-8").read()
-        want = TAG.replace('src="', 'src="../') if rel.startswith("preview") else TAG
+        want = TAG.replace('src="', 'src="../') if os.path.dirname(rel) else TAG
         h2 = re.sub(r'<script src="(\.\./)?shipping_tab\.js[^"]*"[^>]*></script>', "", h)
         if "</body>" not in h2:
             continue

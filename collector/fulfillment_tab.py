@@ -5,7 +5,7 @@ import os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 n = 0
-for rel in ("index.html", os.path.join("preview", "index.html")):
+for rel in (os.path.join("full", "index.html"), os.path.join("preview", "index.html")):
     p = os.path.join(ROOT, rel)
     if not os.path.exists(p):
         continue

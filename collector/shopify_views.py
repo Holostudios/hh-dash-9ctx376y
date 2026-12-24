@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SHOP = os.environ.get("SHOPIFY_SHOP", "tgt4qa-ai.myshopify.com")
 OUT = os.path.join(ROOT, "data", "shopify_views.json")
-PAGES = ["index.html", os.path.join("preview", "index.html")]
+PAGES = [os.path.join("full", "index.html"), os.path.join("preview", "index.html")]
 KEYS = ["ranges", "sales_channels", "last_order", "days_since_order", "monthly", "products30", "platform_visits"]
 
 
