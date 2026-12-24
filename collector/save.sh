@@ -11,6 +11,7 @@ for i in 1 2 3 4 5; do
   VIEWS=0
   python collector/shopify_views.py inject
   python collector/shipping.py inject || true
+  python collector/fulfillment_tab.py || true
   git add index.html
   if ! git diff --cached --quiet; then git commit -qm "Sales views $STAMP"; VIEWS=1; fi
   if [ -z "$(git log origin/main..HEAD --oneline)" ]; then exit 0; fi

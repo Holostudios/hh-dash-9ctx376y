@@ -341,10 +341,30 @@ def audit():
     status("seo_audit", True, f'{len(issues)} issues')
 
 
+def fulfillment():
+    """HH Fulfillment app -> data/fulfillment.json for the "Fulfillment" tab (Shipping P/L from real Shippo label costs,
+    orders/bags per period, giveaways, gifts, held bags). Read-only METRICS_TOKEN; aggregates only. On any failure the
+    last good file stays. Pending and no-label-cost orders are never counted as profit (the app already leaves them out)."""
+    tok = os.environ.get("METRICS_TOKEN", "")
+    if not tok:
+        raise RuntimeError("METRICS_TOKEN secret not set")
+    j = http("https://printer.holohunterz.com/api/metrics.json", headers={"Authorization": "Bearer " + tok}, timeout=40)
+    if not j.get("ok") or not j.get("periods"):
+        raise RuntimeError("feed not ok: " + str(j.get("message") or j.get("error") or "")[:120])
+    keep = {k: j[k] for k in ("generatedAt", "tz", "note", "sample", "periods", "series", "gifts", "giveawayLedger",
+                              "rips", "bulk", "held", "shippo") if k in j}
+    blob = json.dumps(keep, ensure_ascii=False)
+    if "@" in blob or re.search(r"insur", blob, re.I):  # public page: never an email/username or insurance wording
+        raise RuntimeError("feed had text that must not be public; kept the last file")
+    save("fulfillment", keep)
+    w = (keep["periods"].get("week") or {}).get("ship") or {}
+    status("fulfillment", True, f'week P/L {w.get("pl")} from {w.get("orders", 0)} labels')
+
+
 if __name__ == "__main__":
     for job in sys.argv[1:2]:
         try:
-            {"health": health, "ga4": ga4, "gsc": gsc, "bing": bing, "crux": crux, "shopify": shopify, "audit": audit}[job]()
+            {"health": health, "ga4": ga4, "gsc": gsc, "bing": bing, "crux": crux, "shopify": shopify, "audit": audit, "fulfillment": fulfillment}[job]()
         except Exception as e:
             status({"shopify": "shopify", "audit": "seo_audit", "health": "site_health"}.get(job, job), False, str(e))
             print(f"{job} failed: {e}", file=sys.stderr)

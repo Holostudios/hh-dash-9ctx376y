@@ -3,12 +3,12 @@ name: dashboard-data
 # updating when every PC is off. Writes aggregate data only to data/.
 on:
   schedule:
-    - cron: "7,37 * * * *"   # fast: site health, GA4, Shopify attribution (off the busy :00/:30 marks)
+    - cron: "7,37 * * * *"   # fast: site health, GA4, Shopify attribution, shipping, Fulfillment tab (off the busy :00/:30 marks)
     - cron: "23 */6 * * *"   # slow: full SEO audit, Search Console, Bing, CrUX
     - cron: "17 13 * * *"    # daily 5:17 AM PT: Shopify sales views for the Master Dashboard (shopify_views.py)
   workflow_dispatch:
     inputs:
-      jobs: {description: "jobs to run (space separated)", default: "health ga4 shopify shipping gsc bing crux audit views"}
+      jobs: {description: "jobs to run (space separated)", default: "health ga4 shopify shipping fulfillment gsc bing crux audit views"}
 permissions: {contents: write, id-token: write}
 concurrency: {group: dashboard-data, cancel-in-progress: false}
 jobs:
@@ -25,6 +25,7 @@ jobs:
       GOOGLE_CLOUD_API_KEY: ${{ secrets.GOOGLE_CLOUD_API_KEY }}
       SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
       SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+      METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}   # read-only HH Fulfillment feed (Fulfillment tab)
     steps:
       - uses: actions/checkout@v4
         with: {sparse-checkout: "collector\ndata\n.github", fetch-depth: 1}
@@ -44,7 +45,7 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then J="${{ inputs.jobs }}";
           elif [ "${{ github.event.schedule }}" = "23 */6 * * *" ]; then J="gsc bing crux audit";
           elif [ "${{ github.event.schedule }}" = "17 13 * * *" ]; then J="views";
-          else J="health ga4 shopify shipping"; fi
+          else J="health ga4 shopify shipping fulfillment"; fi
           echo "jobs=$J" >> "$GITHUB_OUTPUT"
       - name: collect
         env:
