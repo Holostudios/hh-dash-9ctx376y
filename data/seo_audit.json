@@ -1,20 +1,20 @@
 {
- "updated_utc": "2026-12-24T06:23:04Z",
- "audit_generated_utc": "2026-12-24T06:16:55Z",
- "pages": 202,
+ "updated_utc": "2026-12-24T14:05:34Z",
+ "audit_generated_utc": "2026-12-24T13:59:58Z",
+ "pages": 203,
  "pages_by_kind": {
   "products": 127,
   "pages": 10,
   "collections": 36,
   "blogs": 5,
-  "articles": 24
+  "articles": 25
  },
  "links_checked": 209,
  "images_checked": 5322,
  "totals": {
-  "img_total": 11521,
-  "img_no_alt": 1038,
-  "img_no_dimensions": 1351
+  "img_total": 11531,
+  "img_no_alt": 1043,
+  "img_no_dimensions": 1355
  },
  "endpoints": {
   "/robots.txt": {
@@ -94,30 +94,30 @@
    "MerchantReturnPolicy": 5
   },
   "articles": {
-   "BreadcrumbList": 24,
-   "ListItem": 24,
+   "BreadcrumbList": 25,
+   "ListItem": 25,
    "VideoObject": 1,
-   "Organization": 24,
-   "MerchantReturnPolicy": 24,
+   "Organization": 25,
+   "MerchantReturnPolicy": 25,
    "FAQPage": 4,
    "Question": 4,
    "Answer": 4,
-   "Article": 24,
-   "Person": 24,
+   "Article": 25,
+   "Person": 25,
    "ImageObject": 7,
-   "WebPage": 24
+   "WebPage": 25
   }
  },
  "issue_counts": {
-  "img_alt_missing": 202,
+  "img_alt_missing": 203,
   "title_short": 1,
-  "title_long": 6,
+  "title_long": 7,
   "meta_desc_long": 1,
   "broken_link": 1,
   "redirected_link": 4,
   "link_unverified": 20,
   "image_not_resized": 15,
-  "article_few_internal_links": 10,
+  "article_few_internal_links": 11,
   "dead_ranked_url": 1
  },
  "issues": [
@@ -1169,31 +1169,31 @@
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/news",
-   "detail": "8 of 83 images have no alt text"
+   "detail": "8 of 82 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/one-piece",
-   "detail": "8 of 83 images have no alt text"
+   "detail": "8 of 82 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/pokemon",
-   "detail": "8 of 83 images have no alt text"
+   "detail": "8 of 82 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/guide-previews",
-   "detail": "8 of 83 images have no alt text"
+   "detail": "8 of 82 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/lorcana",
-   "detail": "8 of 83 images have no alt text"
+   "detail": "8 of 82 images have no alt text"
   },
   {
    "kind": "img_alt_missing",
@@ -1382,6 +1382,18 @@
    "detail": "5 of 15 images have no alt text"
   },
   {
+   "kind": "title_long",
+   "severity": "low",
+   "url": "https://holohunterz.com/blogs/news/walk-in-a-winter-wonderland-with-the-5-most-valuable-glaceon-pokemon-cards-ever",
+   "detail": "66 chars"
+  },
+  {
+   "kind": "img_alt_missing",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/walk-in-a-winter-wonderland-with-the-5-most-valuable-glaceon-pokemon-cards-ever",
+   "detail": "5 of 15 images have no alt text"
+  },
+  {
    "kind": "broken_link",
    "severity": "high",
    "url": "https://holohunterz.com/collections/english-pokemon-live-breaks",
@@ -1535,25 +1547,25 @@
    "kind": "image_not_resized",
    "severity": "med",
    "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-rp-pokemon.png?v=84954125549146173821797826407",
-   "detail": "635 KB full-size file on 202 page(s); add &width= so the CDN resizes it"
+   "detail": "635 KB full-size file on 203 page(s); add &width= so the CDN resizes it"
   },
   {
    "kind": "image_not_resized",
    "severity": "med",
    "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-rp-onepiece.png?v=74819056361856381021797826407",
-   "detail": "606 KB full-size file on 202 page(s); add &width= so the CDN resizes it"
+   "detail": "606 KB full-size file on 203 page(s); add &width= so the CDN resizes it"
   },
   {
    "kind": "image_not_resized",
    "severity": "med",
    "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-rp-lorcana.png?v=165091600251133696421797826407",
-   "detail": "1042 KB full-size file on 202 page(s); add &width= so the CDN resizes it"
+   "detail": "1042 KB full-size file on 203 page(s); add &width= so the CDN resizes it"
   },
   {
    "kind": "image_not_resized",
    "severity": "med",
    "url": "https://holohunterz.com/cdn/shop/t/52/assets/hh-rp-mtg.png?v=64466595756390737841797826407",
-   "detail": "669 KB full-size file on 202 page(s); add &width= so the CDN resizes it"
+   "detail": "669 KB full-size file on 203 page(s); add &width= so the CDN resizes it"
   },
   {
    "kind": "image_not_resized",
@@ -1679,6 +1691,12 @@
    "kind": "article_few_internal_links",
    "severity": "med",
    "url": "https://holohunterz.com/blogs/news/tampa-challenge-recap-8211-disney-lorcana",
+   "detail": "1 links to products/collections/guides in the post body"
+  },
+  {
+   "kind": "article_few_internal_links",
+   "severity": "med",
+   "url": "https://holohunterz.com/blogs/news/walk-in-a-winter-wonderland-with-the-5-most-valuable-glaceon-pokemon-cards-ever",
    "detail": "1 links to products/collections/guides in the post body"
   },
   {
