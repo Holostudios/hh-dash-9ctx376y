@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-24T16:23:07Z",
+ "updated_utc": "2026-12-24T21:28:09Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 4206.0,
-   "engagedSessions": 4069.0,
+   "sessions": 4204.0,
+   "engagedSessions": 4066.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -24,8 +24,8 @@
   },
   {
    "sessionDefaultChannelGroup": "Organic Video",
-   "sessions": 48.0,
-   "engagedSessions": 44.0,
+   "sessions": 51.0,
+   "engagedSessions": 46.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -61,8 +61,8 @@
  "source_medium": [
   {
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4206.0,
-   "engagedSessions": 4069.0,
+   "sessions": 4204.0,
+   "engagedSessions": 4066.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -95,6 +95,13 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionSourceMedium": "youtube / qa_test",
+   "sessions": 5.0,
+   "engagedSessions": 5.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionSourceMedium": "bing / organic",
    "sessions": 4.0,
    "engagedSessions": 3.0,
@@ -109,9 +116,9 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionSourceMedium": "youtube / qa_test",
-   "sessions": 4.0,
-   "engagedSessions": 4.0,
+   "sessionSourceMedium": "youtube / ",
+   "sessions": 3.0,
+   "engagedSessions": 2.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -172,13 +179,6 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionSourceMedium": "youtube / ",
-   "sessions": 1.0,
-   "engagedSessions": 1.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
    "sessionSourceMedium": "youtube / (none)",
    "sessions": 1.0,
    "engagedSessions": 1.0,
@@ -197,7 +197,7 @@
   {
    "sessionCampaignName": "(direct)",
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4206.0,
+   "sessions": 4204.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -230,6 +230,13 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionCampaignName": "seo24_test_3",
+   "sessionSourceMedium": "youtube / qa_test",
+   "sessions": 5.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "shop_app / referral",
    "sessions": 4.0,
@@ -244,9 +251,9 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionCampaignName": "seo24_test_3",
-   "sessionSourceMedium": "youtube / qa_test",
-   "sessions": 4.0,
+   "sessionCampaignName": "",
+   "sessionSourceMedium": "youtube / ",
+   "sessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -275,13 +282,6 @@
    "sessionCampaignName": "Shopping Free Listings",
    "sessionSourceMedium": "google / organic",
    "sessions": 2.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "",
-   "sessionSourceMedium": "youtube / ",
-   "sessions": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -464,8 +464,8 @@
   },
   {
    "landingPagePlusQueryString": "/collections/bounty-packz",
-   "sessions": 86.0,
-   "engagedSessions": 82.0,
+   "sessions": 87.0,
+   "engagedSessions": 83.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -861,8 +861,8 @@
   },
   {
    "date": "20261224",
-   "sessions": 1.0,
-   "totalUsers": 1.0,
+   "sessions": 4.0,
+   "totalUsers": 2.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   }
@@ -870,11 +870,11 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 14226.0
+   "eventCount": 14234.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4447.0
+   "eventCount": 4450.0
   },
   {
    "eventName": "first_visit",
@@ -882,19 +882,19 @@
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2732.0
+   "eventCount": 2737.0
   },
   {
    "eventName": "view_item",
-   "eventCount": 1272.0
+   "eventCount": 1273.0
   },
   {
    "eventName": "view_item_list",
-   "eventCount": 985.0
+   "eventCount": 986.0
   },
   {
    "eventName": "scroll",
-   "eventCount": 806.0
+   "eventCount": 807.0
   },
   {
    "eventName": "view_cart",
@@ -951,8 +951,8 @@
  ],
  "realtime_active_users": 0,
  "tracking_health": {
-  "page_view": 14226.0,
-  "view_item": 1272.0,
+  "page_view": 14234.0,
+  "view_item": 1273.0,
   "add_to_cart": 96.0,
   "begin_checkout": 16.0,
   "purchase": 4.0
