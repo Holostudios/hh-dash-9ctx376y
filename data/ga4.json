@@ -1,9 +1,9 @@
 {
- "updated_utc": "2026-12-23T21:15:21Z",
+ "updated_utc": "2026-12-24T01:49:26Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 4203.0,
+   "sessions": 4204.0,
    "engagedSessions": 4065.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -61,7 +61,7 @@
  "source_medium": [
   {
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4203.0,
+   "sessions": 4204.0,
    "engagedSessions": 4065.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -190,7 +190,7 @@
   {
    "sessionCampaignName": "(direct)",
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4203.0,
+   "sessions": 4204.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -635,6 +635,12 @@
    "ecommercePurchases": 0.0
   },
   {
+   "landingPagePlusQueryString": "/collections/one-piece-japanese",
+   "sessions": 8.0,
+   "engagedSessions": 8.0,
+   "ecommercePurchases": 0.0
+  },
+  {
    "landingPagePlusQueryString": "/products/ascended-heroes-1",
    "sessions": 8.0,
    "engagedSessions": 5.0,
@@ -654,12 +660,6 @@
   },
   {
    "landingPagePlusQueryString": "/blogs/one-piece/op-18-the-dominance-of-god-set-guide",
-   "sessions": 7.0,
-   "engagedSessions": 7.0,
-   "ecommercePurchases": 0.0
-  },
-  {
-   "landingPagePlusQueryString": "/collections/one-piece-japanese",
    "sessions": 7.0,
    "engagedSessions": 7.0,
    "ecommercePurchases": 0.0
@@ -837,32 +837,39 @@
    "totalUsers": 4.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
+  },
+  {
+   "date": "20261223",
+   "sessions": 1.0,
+   "totalUsers": 1.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
   }
  ],
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 14211.0
+   "eventCount": 14218.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4444.0
+   "eventCount": 4445.0
   },
   {
    "eventName": "first_visit",
-   "eventCount": 4193.0
+   "eventCount": 4194.0
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2727.0
+   "eventCount": 2730.0
   },
   {
    "eventName": "view_item",
-   "eventCount": 1268.0
+   "eventCount": 1270.0
   },
   {
    "eventName": "view_item_list",
-   "eventCount": 983.0
+   "eventCount": 984.0
   },
   {
    "eventName": "scroll",
@@ -882,7 +889,7 @@
   },
   {
    "eventName": "form_start",
-   "eventCount": 110.0
+   "eventCount": 112.0
   },
   {
    "eventName": "add_to_cart",
@@ -923,8 +930,8 @@
  ],
  "realtime_active_users": 0,
  "tracking_health": {
-  "page_view": 14211.0,
-  "view_item": 1268.0,
+  "page_view": 14218.0,
+  "view_item": 1270.0,
   "add_to_cart": 96.0,
   "begin_checkout": 16.0,
   "purchase": 4.0
