@@ -1,12 +1,165 @@
 {
- "updated": "2026-12-24T05:58:09-08:00",
+ "updated": "2026-12-24T06:12:36-08:00",
  "since": "2026-01-01",
  "zip": "83877",
- "ok": false,
- "error": "Shopify orders could not be read: [{'message': 'Access denied for customer field. Required access: `read_customers` access scope.', 'locations': [{'line': 4, 'column': 3}], 'extensions': {'code'",
+ "ok": true,
+ "error": null,
  "labels": {
   "source": null,
   "connected": false
  },
- "orders": 0
+ "orders": 47,
+ "week": [
+  {
+   "key": "2026-10-25",
+   "all": {
+    "orders": 27,
+    "charged": 247.5,
+    "labeled": 0,
+    "cost": null,
+    "pl": null
+   },
+   "standard": {
+    "orders": 27,
+    "charged": 247.5,
+    "labeled": 0,
+    "cost": null,
+    "pl": null
+   }
+  },
+  {
+   "key": "2026-12-06",
+   "all": {
+    "orders": 1,
+    "charged": 7.5,
+    "labeled": 0,
+    "cost": null,
+    "pl": null
+   },
+   "standard": {
+    "orders": 1,
+    "charged": 7.5,
+    "labeled": 0,
+    "cost": null,
+    "pl": null
+   }
+  },
+  {
+   "key": "2026-12-13",
+   "all": {
+    "orders": 19,
+    "charged": 7.51,
+    "labeled": 0,
+    "cost": null,
+    "pl": null
+   },
+   "standard": {
+    "orders": 19,
+    "charged": 7.51,
+    "labeled": 0,
+    "cost": null,
+    "pl": null
+   }
+  }
+ ],
+ "month": [
+  {
+   "key": "2026-10",
+   "all": {
+    "orders": 27,
+    "charged": 247.5,
+    "labeled": 0,
+    "cost": null,
+    "pl": null
+   },
+   "standard": {
+    "orders": 27,
+    "charged": 247.5,
+    "labeled": 0,
+    "cost": null,
+    "pl": null
+   }
+  },
+  {
+   "key": "2026-12",
+   "all": {
+    "orders": 20,
+    "charged": 15.01,
+    "labeled": 0,
+    "cost": null,
+    "pl": null
+   },
+   "standard": {
+    "orders": 20,
+    "charged": 15.01,
+    "labeled": 0,
+    "cost": null,
+    "pl": null
+   }
+  }
+ ],
+ "year": [
+  {
+   "key": "2026",
+   "all": {
+    "orders": 47,
+    "charged": 262.51,
+    "labeled": 0,
+    "cost": null,
+    "pl": null
+   },
+   "standard": {
+    "orders": 47,
+    "charged": 262.51,
+    "labeled": 0,
+    "cost": null,
+    "pl": null
+   }
+  }
+ ],
+ "weights": [
+  {
+   "range": "0\u2013100g",
+   "orders": 0,
+   "charged": 0.0,
+   "cost": null,
+   "labeled": 0
+  },
+  {
+   "range": "100\u2013250g",
+   "orders": 0,
+   "charged": 0.0,
+   "cost": null,
+   "labeled": 0
+  },
+  {
+   "range": "250\u2013500g",
+   "orders": 0,
+   "charged": 0.0,
+   "cost": null,
+   "labeled": 0
+  },
+  {
+   "range": "500\u20131000g",
+   "orders": 0,
+   "charged": 0.0,
+   "cost": null,
+   "labeled": 0
+  },
+  {
+   "range": "1000\u20132000g",
+   "orders": 0,
+   "charged": 0.0,
+   "cost": null,
+   "labeled": 0
+  },
+  {
+   "range": "2000g+",
+   "orders": 0,
+   "charged": 0.0,
+   "cost": null,
+   "labeled": 0
+  }
+ ],
+ "unweighed": 47
 }
