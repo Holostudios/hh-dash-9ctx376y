@@ -32,7 +32,6 @@ RANK5_TAGS = {"rank-5", "rank5", "hh-rank-5"}  # fallback until HH Website confi
 ORDERS_GQL = """query($c:String,$q:String){orders(first:100,after:$c,query:$q,sortKey:CREATED_AT){
  pageInfo{hasNextPage endCursor}
  nodes{createdAt cancelledAt test tags
-  customer{tags}
   customAttributes{key value}
   shippingAddress{countryCodeV2}
   totalShippingPriceSet{shopMoney{amount}}
@@ -108,7 +107,7 @@ def fetch():
         if o.get("cancelledAt") or o.get("test"):
             continue
         a = {x["key"]: (x.get("value") or "") for x in o.get("customAttributes") or []}
-        tags = {t.lower() for t in (o.get("tags") or []) + ((o.get("customer") or {}).get("tags") or [])}
+        tags = {t.lower() for t in (o.get("tags") or [])}
         comp = a.get("hh_bulk_comp", "").lower()
         bulk = a.get("hh_bulk", "").lower() == "yes"
         hold = a.get("hh_ship_hold", "").lower() == "unpaid"
