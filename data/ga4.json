@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-24T01:49:26Z",
+ "updated_utc": "2026-12-24T08:43:17Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 4204.0,
-   "engagedSessions": 4065.0,
+   "sessions": 4206.0,
+   "engagedSessions": 4069.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -61,8 +61,8 @@
  "source_medium": [
   {
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4204.0,
-   "engagedSessions": 4065.0,
+   "sessions": 4206.0,
+   "engagedSessions": 4069.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -190,7 +190,7 @@
   {
    "sessionCampaignName": "(direct)",
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4204.0,
+   "sessions": 4206.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -840,7 +840,7 @@
   },
   {
    "date": "20261223",
-   "sessions": 1.0,
+   "sessions": 2.0,
    "totalUsers": 1.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -849,11 +849,11 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 14218.0
+   "eventCount": 14220.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4445.0
+   "eventCount": 4446.0
   },
   {
    "eventName": "first_visit",
@@ -865,7 +865,7 @@
   },
   {
    "eventName": "view_item",
-   "eventCount": 1270.0
+   "eventCount": 1271.0
   },
   {
    "eventName": "view_item_list",
@@ -930,8 +930,8 @@
  ],
  "realtime_active_users": 0,
  "tracking_health": {
-  "page_view": 14218.0,
-  "view_item": 1270.0,
+  "page_view": 14220.0,
+  "view_item": 1271.0,
   "add_to_cart": 96.0,
   "begin_checkout": 16.0,
   "purchase": 4.0
