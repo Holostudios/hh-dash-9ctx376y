@@ -5,14 +5,6 @@
 "gran": "day",
 "series": [
 {
-"x": "2026-12-18",
-"sales": 10.51,
-"orders": 20,
-"sessions": 17,
-"carts": 0,
-"done": 4
-},
-{
 "x": "2026-12-19",
 "sales": 4.29,
 "orders": 2,
@@ -56,34 +48,53 @@
 "x": "2026-12-24",
 "sales": 0,
 "orders": 0,
-"sessions": 4,
+"sessions": 8,
 "carts": 2,
 "done": 0
+},
+{
+"x": "2026-12-25",
+"sales": 49.42,
+"orders": 1,
+"sessions": 7,
+"carts": 1,
+"done": 1
 }
 ],
 "totals": {
-"total": 14.8,
-"orders": 23,
-"aov": 0.64,
-"sessions": 143
+"total": 53.71,
+"orders": 4,
+"aov": 13.43,
+"sessions": 137
 },
 "prev": {
-"total": -3.05,
-"orders": 7,
-"aov": -0.44,
+"total": 10.52,
+"orders": 26,
+"aov": 0.4,
 "sessions": 4075
 },
 "channels": [
 {
 "name": "Direct",
-"rev": 14.81,
-"orders": 26.0,
-"sessions": 181.0,
+"rev": 14.8,
+"orders": 23.0,
+"sessions": 132.0,
 "carts": 11.0,
 "checkouts": 6.0,
-"completed": 6.0,
-"conv": 0.0331,
-"rps": 0.08
+"completed": 5.0,
+"conv": 0.0379,
+"rps": 0.11
+},
+{
+"name": "Own Site (internal)",
+"rev": 49.42,
+"orders": 1.0,
+"sessions": 0,
+"carts": 0,
+"checkouts": 0,
+"completed": 0,
+"conv": null,
+"rps": null
 },
 {
 "name": "Organic Search",
@@ -100,7 +111,7 @@
 "name": "Shop App",
 "rev": 0,
 "orders": 0,
-"sessions": 19.0,
+"sessions": 17.0,
 "carts": 0,
 "checkouts": 0,
 "completed": 0,
@@ -109,27 +120,27 @@
 }
 ],
 "funnel": {
-"sessions": 205.0,
+"sessions": 154.0,
 "carts": 11.0,
 "checkouts": 6.0,
-"completed": 6.0
+"completed": 5.0
 },
-"avgconv": 0.02926829268292683,
+"avgconv": 0.032467532467532464,
 "content": [
 {
 "path": "/",
 "type": "Homepage",
 "rev": 0,
 "orders": 0,
-"sessions": 2057,
+"sessions": 2010,
 "carts": 71,
-"checkouts": 16,
-"completed": 8,
-"conv": 0.003889158969372873,
+"checkouts": 17,
+"completed": 9,
+"conv": 0.004477611940298508,
 "rps": 0.0,
-"atc": 0.0345,
+"atc": 0.0353,
 "why": [
-"3.4× avg conv"
+"3.5× avg conv"
 ]
 },
 {
@@ -218,13 +229,13 @@
 "type": "Collection",
 "rev": 0,
 "orders": 0,
-"sessions": 183,
-"carts": 1,
-"checkouts": 1,
+"sessions": 182,
+"carts": 0,
+"checkouts": 0,
 "completed": 0,
 "conv": 0.0,
 "rps": 0.0,
-"atc": 0.0055,
+"atc": 0.0,
 "why": [
 "Traffic, no sales yet"
 ]
@@ -250,7 +261,7 @@
 "type": "Collection",
 "rev": 0,
 "orders": 0,
-"sessions": 149,
+"sessions": 148,
 "carts": 0,
 "checkouts": 0,
 "completed": 0,
@@ -362,7 +373,7 @@
 "type": "Page",
 "rev": 0,
 "orders": 0,
-"sessions": 135,
+"sessions": 133,
 "carts": 0,
 "checkouts": 0,
 "completed": 0,
@@ -528,14 +539,6 @@
 "label": "Last 30 days",
 "gran": "day",
 "series": [
-{
-"x": "2026-11-25",
-"sales": 0,
-"orders": 1,
-"sessions": 217,
-"carts": 1,
-"done": 0
-},
 {
 "x": "2026-11-26",
 "sales": 0,
@@ -764,29 +767,37 @@
 "x": "2026-12-24",
 "sales": 0,
 "orders": 0,
-"sessions": 4,
+"sessions": 8,
 "carts": 2,
 "done": 0
+},
+{
+"x": "2026-12-25",
+"sales": 49.42,
+"orders": 1,
+"sessions": 7,
+"carts": 1,
+"done": 1
 }
 ],
 "totals": {
-"total": 14.81,
+"total": 64.23,
 "orders": 34,
-"aov": 0.44,
-"sessions": 8586
+"aov": 1.89,
+"sessions": 8380
 },
 "prev": {
-"total": 2200.93,
-"orders": 31,
-"aov": 71.0,
-"sessions": 482
+"total": 1043.71,
+"orders": 15,
+"aov": 69.58,
+"sessions": 649
 },
 "channels": [
 {
 "name": "YouTube",
 "rev": 0,
 "orders": 0,
-"sessions": 8.0,
+"sessions": 6.0,
 "carts": 0,
 "checkouts": 0,
 "completed": 0,
@@ -797,18 +808,29 @@
 "name": "Direct",
 "rev": 14.81,
 "orders": 32.0,
-"sessions": 8534.0,
+"sessions": 8488.0,
 "carts": 211.0,
-"checkouts": 22.0,
-"completed": 10.0,
-"conv": 0.0012,
+"checkouts": 23.0,
+"completed": 11.0,
+"conv": 0.0013,
 "rps": 0.0
+},
+{
+"name": "Own Site (internal)",
+"rev": 49.42,
+"orders": 3.0,
+"sessions": 0,
+"carts": 0,
+"checkouts": 0,
+"completed": 0,
+"conv": null,
+"rps": null
 },
 {
 "name": "Organic Search",
 "rev": 0,
 "orders": 0,
-"sessions": 51.0,
+"sessions": 49.0,
 "carts": 0,
 "checkouts": 0,
 "completed": 0,
@@ -850,27 +872,27 @@
 }
 ],
 "funnel": {
-"sessions": 8638.0,
+"sessions": 8588.0,
 "carts": 212.0,
-"checkouts": 24.0,
-"completed": 10.0
+"checkouts": 25.0,
+"completed": 11.0
 },
-"avgconv": 0.0011576753878212549,
+"avgconv": 0.0012808570097810898,
 "content": [
 {
 "path": "/",
 "type": "Homepage",
 "rev": 0,
 "orders": 0,
-"sessions": 2057,
+"sessions": 2010,
 "carts": 71,
-"checkouts": 16,
-"completed": 8,
-"conv": 0.003889158969372873,
+"checkouts": 17,
+"completed": 9,
+"conv": 0.004477611940298508,
 "rps": 0.0,
-"atc": 0.0345,
+"atc": 0.0353,
 "why": [
-"3.4× avg conv"
+"3.5× avg conv"
 ]
 },
 {
@@ -959,13 +981,13 @@
 "type": "Collection",
 "rev": 0,
 "orders": 0,
-"sessions": 183,
-"carts": 1,
-"checkouts": 1,
+"sessions": 182,
+"carts": 0,
+"checkouts": 0,
 "completed": 0,
 "conv": 0.0,
 "rps": 0.0,
-"atc": 0.0055,
+"atc": 0.0,
 "why": [
 "Traffic, no sales yet"
 ]
@@ -991,7 +1013,7 @@
 "type": "Collection",
 "rev": 0,
 "orders": 0,
-"sessions": 149,
+"sessions": 148,
 "carts": 0,
 "checkouts": 0,
 "completed": 0,
@@ -1103,7 +1125,7 @@
 "type": "Page",
 "rev": 0,
 "orders": 0,
-"sessions": 135,
+"sessions": 133,
 "carts": 0,
 "checkouts": 0,
 "completed": 0,
@@ -1262,9 +1284,21 @@
 "products": [
 {
 "title": "(custom / deleted item)",
-"rev": 14.81,
+"rev": 35.29,
 "orders": 19,
 "qty": 27
+},
+{
+"title": "EB-05 - Heroines Edition Vol. 2 (JPN)",
+"rev": 15.58,
+"orders": 1,
+"qty": 3
+},
+{
+"title": "OP-15 - Adventure on KAMI's Island (JPN)",
+"rev": 13.36,
+"orders": 1,
+"qty": 3
 },
 {
 "title": "Gem Vol. 6 (CHN)",
@@ -1283,6 +1317,12 @@
 "rev": 0,
 "orders": 2,
 "qty": 10
+},
+{
+"title": "Holo Hit Box",
+"rev": 0,
+"orders": 1,
+"qty": 1
 }
 ],
 "pnote": "No orders in window",
@@ -1416,14 +1456,6 @@
 "label": "Last 90 days",
 "gran": "day",
 "series": [
-{
-"x": "2026-09-25",
-"sales": 3466.62,
-"orders": 37,
-"sessions": 89,
-"carts": 43,
-"done": 30
-},
 {
 "x": "2026-09-26",
 "sales": 1098.1,
@@ -2140,45 +2172,53 @@
 "x": "2026-12-24",
 "sales": 0,
 "orders": 0,
-"sessions": 4,
+"sessions": 8,
 "carts": 2,
 "done": 0
+},
+{
+"x": "2026-12-25",
+"sales": 49.42,
+"orders": 1,
+"sessions": 7,
+"carts": 1,
+"done": 1
 }
 ],
 "totals": {
-"total": 25267.84,
-"orders": 324,
-"aov": 77.99,
-"sessions": 18510
+"total": 21850.64,
+"orders": 288,
+"aov": 75.87,
+"sessions": 18432
 },
 "prev": null,
 "channels": [
 {
 "name": "YouTube",
-"rev": 14857.78,
-"orders": 146.0,
-"sessions": 452.0,
-"carts": 166.0,
-"checkouts": 142.0,
-"completed": 116.0,
-"conv": 0.2566,
-"rps": 32.87
+"rev": 12709.54,
+"orders": 122.0,
+"sessions": 399.0,
+"carts": 142.0,
+"checkouts": 121.0,
+"completed": 97.0,
+"conv": 0.2431,
+"rps": 31.85
 },
 {
 "name": "Direct",
-"rev": 4084.5,
-"orders": 85.0,
-"sessions": 17685.0,
-"carts": 424.0,
-"checkouts": 156.0,
-"completed": 106.0,
-"conv": 0.006,
-"rps": 0.23
+"rev": 3765.86,
+"orders": 83.0,
+"sessions": 17667.0,
+"carts": 412.0,
+"checkouts": 143.0,
+"completed": 98.0,
+"conv": 0.0055,
+"rps": 0.21
 },
 {
 "name": "Own Site (internal)",
-"rev": 4986.82,
-"orders": 76.0,
+"rev": 4268.87,
+"orders": 68.0,
 "sessions": 0,
 "carts": 0,
 "checkouts": 0,
@@ -2188,25 +2228,25 @@
 },
 {
 "name": "Organic Search",
-"rev": 649.46,
-"orders": 8.0,
-"sessions": 271.0,
-"carts": 17.0,
-"checkouts": 17.0,
-"completed": 9.0,
-"conv": 0.0332,
-"rps": 2.4
+"rev": 609.98,
+"orders": 7.0,
+"sessions": 266.0,
+"carts": 13.0,
+"checkouts": 13.0,
+"completed": 7.0,
+"conv": 0.0263,
+"rps": 2.29
 },
 {
 "name": "Shop App",
-"rev": 689.28,
-"orders": 9.0,
-"sessions": 66.0,
-"carts": 16.0,
+"rev": 496.39,
+"orders": 8.0,
+"sessions": 64.0,
+"carts": 14.0,
 "checkouts": 4.0,
 "completed": 2.0,
-"conv": 0.0303,
-"rps": 10.44
+"conv": 0.0312,
+"rps": 7.76
 },
 {
 "name": "Social",
@@ -2232,25 +2272,25 @@
 }
 ],
 "funnel": {
-"sessions": 18501.0,
-"carts": 624.0,
-"checkouts": 319.0,
-"completed": 233.0
+"sessions": 18423.0,
+"carts": 582.0,
+"checkouts": 281.0,
+"completed": 204.0
 },
-"avgconv": 0.012593913842495,
+"avgconv": 0.011073115127829344,
 "content": [
 {
 "path": "/",
 "type": "Homepage",
-"rev": 18433.2,
-"orders": 209,
-"sessions": 7269,
-"carts": 330,
-"checkouts": 204,
-"completed": 158,
-"conv": 0.02173613977163296,
-"rps": 2.54,
-"atc": 0.0454,
+"rev": 15731.66,
+"orders": 178,
+"sessions": 7211,
+"carts": 297,
+"checkouts": 177,
+"completed": 135,
+"conv": 0.018721397864373872,
+"rps": 2.18,
+"atc": 0.0412,
 "why": [
 "Revenue leader",
 "1.7× avg conv"
@@ -2259,8 +2299,8 @@
 {
 "path": "/collections/one-piece-japanese",
 "type": "Collection",
-"rev": 1688.46,
-"orders": 13,
+"rev": 1542.4,
+"orders": 12,
 "sessions": null,
 "carts": 0,
 "checkouts": 0,
@@ -2269,7 +2309,7 @@
 "rps": null,
 "atc": null,
 "why": [
-"13 orders"
+"12 orders"
 ]
 },
 {
@@ -2277,31 +2317,31 @@
 "type": "Collection",
 "rev": 832.89,
 "orders": 6,
-"sessions": 301,
+"sessions": 300,
 "carts": 12,
 "checkouts": 10,
 "completed": 5,
-"conv": 0.016611295681063124,
-"rps": 2.77,
-"atc": 0.0399,
+"conv": 0.016666666666666666,
+"rps": 2.78,
+"atc": 0.04,
 "why": [
-"6 orders"
+"1.5× avg conv"
 ]
 },
 {
 "path": "/collections/bounty-packz",
 "type": "Collection",
-"rev": 707.86,
-"orders": 11,
-"sessions": 190,
-"carts": 21,
-"checkouts": 20,
-"completed": 12,
-"conv": 0.06315789473684211,
-"rps": 3.73,
-"atc": 0.1105,
+"rev": 668.38,
+"orders": 10,
+"sessions": 183,
+"carts": 17,
+"checkouts": 16,
+"completed": 10,
+"conv": 0.0546448087431694,
+"rps": 3.65,
+"atc": 0.0929,
 "why": [
-"5.0× avg conv"
+"4.9× avg conv"
 ]
 },
 {
@@ -2317,24 +2357,24 @@
 "rps": 4.69,
 "atc": 0.0593,
 "why": [
-"1.8× avg conv",
+"2.0× avg conv",
 "Top $ per visit"
 ]
 },
 {
 "path": "/collections/bundles",
 "type": "Collection",
-"rev": 606.78,
-"orders": 3,
-"sessions": 166,
-"carts": 7,
-"checkouts": 6,
-"completed": 4,
-"conv": 0.024096385542168676,
-"rps": 3.66,
-"atc": 0.0422,
+"rev": 539.34,
+"orders": 2,
+"sessions": 165,
+"carts": 6,
+"checkouts": 5,
+"completed": 3,
+"conv": 0.01818181818181818,
+"rps": 3.27,
+"atc": 0.0364,
 "why": [
-"1.9× avg conv"
+"1.6× avg conv"
 ]
 },
 {
@@ -2358,47 +2398,15 @@
 "type": "Cart",
 "rev": 257.92,
 "orders": 8,
-"sessions": 325,
-"carts": 20,
-"checkouts": 12,
+"sessions": 326,
+"carts": 21,
+"checkouts": 13,
 "completed": 11,
-"conv": 0.033846153846153845,
+"conv": 0.03374233128834356,
 "rps": 0.79,
-"atc": 0.0615,
+"atc": 0.0644,
 "why": [
-"2.7× avg conv"
-]
-},
-{
-"path": "/products/30th-celebration-10-packs",
-"type": "Product Page",
-"rev": 243.88,
-"orders": 1,
-"sessions": null,
-"carts": 0,
-"checkouts": 0,
-"completed": 0,
-"conv": null,
-"rps": null,
-"atc": null,
-"why": [
-"1 orders"
-]
-},
-{
-"path": "/collections/english-one-piece-live-ripz",
-"type": "Collection",
-"rev": 218.8,
-"orders": 1,
-"sessions": null,
-"carts": 0,
-"checkouts": 0,
-"completed": 0,
-"conv": null,
-"rps": null,
-"atc": null,
-"why": [
-"1 orders"
+"3.0× avg conv"
 ]
 },
 {
@@ -2534,13 +2542,13 @@
 "type": "Page",
 "rev": 37.49,
 "orders": 1,
-"sessions": 398,
+"sessions": 396,
 "carts": 2,
 "checkouts": 2,
 "completed": 1,
-"conv": 0.002512562814070352,
+"conv": 0.0025252525252525255,
 "rps": 0.09,
-"atc": 0.005,
+"atc": 0.0051,
 "why": [
 "1 orders"
 ]
@@ -2578,19 +2586,35 @@
 ]
 },
 {
-"path": "/products/30th-celebration-vault",
+"path": "/products/30th-celebration-mini-tin",
 "type": "Product Page",
-"rev": 0,
-"orders": 0,
-"sessions": 502,
-"carts": 1,
+"rev": 29.98,
+"orders": 1,
+"sessions": null,
+"carts": 0,
 "checkouts": 0,
 "completed": 0,
-"conv": 0.0,
-"rps": 0.0,
-"atc": 0.002,
+"conv": null,
+"rps": null,
+"atc": null,
 "why": [
-"Traffic, no sales yet"
+"1 orders"
+]
+},
+{
+"path": "/products/pack-battle-30th-celebrations-3-packs",
+"type": "Product Page",
+"rev": 28.06,
+"orders": 1,
+"sessions": null,
+"carts": 0,
+"checkouts": 0,
+"completed": 0,
+"conv": null,
+"rps": null,
+"atc": null,
+"why": [
+"1 orders"
 ]
 },
 {
@@ -2605,6 +2629,22 @@
 "conv": 0.0,
 "rps": 0.0,
 "atc": 0.004,
+"why": [
+"Traffic, no sales yet"
+]
+},
+{
+"path": "/products/30th-celebration-vault",
+"type": "Product Page",
+"rev": 0,
+"orders": 0,
+"sessions": 502,
+"carts": 1,
+"checkouts": 0,
+"completed": 0,
+"conv": 0.0,
+"rps": 0.0,
+"atc": 0.002,
 "why": [
 "Traffic, no sales yet"
 ]
@@ -2851,6 +2891,22 @@
 ]
 },
 {
+"path": "/products/pitch-black-vault",
+"type": "Product Page",
+"rev": 0,
+"orders": 0,
+"sessions": 131,
+"carts": 0,
+"checkouts": 0,
+"completed": 0,
+"conv": 0.0,
+"rps": 0.0,
+"atc": 0.0,
+"why": [
+"Traffic, no sales yet"
+]
+},
+{
 "path": "/pages/pokemon",
 "type": "Page",
 "rev": 0,
@@ -2871,29 +2927,13 @@
 "type": "Collection",
 "rev": 0,
 "orders": 0,
-"sessions": 131,
-"carts": 2,
+"sessions": 130,
+"carts": 1,
 "checkouts": 0,
 "completed": 0,
 "conv": 0.0,
 "rps": 0.0,
-"atc": 0.0153,
-"why": [
-"Traffic, no sales yet"
-]
-},
-{
-"path": "/products/pitch-black-vault",
-"type": "Product Page",
-"rev": 0,
-"orders": 0,
-"sessions": 131,
-"carts": 0,
-"checkouts": 0,
-"completed": 0,
-"conv": 0.0,
-"rps": 0.0,
-"atc": 0.0,
+"atc": 0.0077,
 "why": [
 "Traffic, no sales yet"
 ]
@@ -2918,39 +2958,39 @@
 "products": [
 {
 "title": "30th Celebration",
-"rev": 6759.38,
-"orders": 96,
-"qty": 446
+"rev": 5439.78,
+"orders": 80,
+"qty": 365
 },
 {
 "title": "30th Celebration Tech Sticker Collection",
-"rev": 2127.65,
-"orders": 36,
-"qty": 43
+"rev": 1715.51,
+"orders": 30,
+"qty": 35
 },
 {
 "title": "30th Celebration Knock Out Collection",
-"rev": 2016.21,
-"orders": 43,
-"qty": 59
-},
-{
-"title": "OP-17 - The World's Strongest Warriors (JPN)",
-"rev": 1329.33,
-"orders": 16,
-"qty": 226
+"rev": 1607.68,
+"orders": 31,
+"qty": 47
 },
 {
 "title": "Storm Emeralda (JPN)",
-"rev": 1219.84,
-"orders": 22,
-"qty": 312
+"rev": 1177.86,
+"orders": 21,
+"qty": 302
+},
+{
+"title": "OP-17 - The World's Strongest Warriors (JPN)",
+"rev": 996.57,
+"orders": 10,
+"qty": 172
 },
 {
 "title": "Phantasmal Flames Sleeved",
-"rev": 1097.93,
-"orders": 12,
-"qty": 69
+"rev": 925.73,
+"orders": 11,
+"qty": 59
 },
 {
 "title": "30th Celebration Premium Deck Set - Espeon & Umbreon (JPN)",
@@ -2959,28 +2999,10 @@
 "qty": 4
 },
 {
-"title": "Holo Hit Box",
-"rev": 707.19,
-"orders": 19,
-"qty": 50
-},
-{
 "title": "Mega Brave (JPN)",
 "rev": 707.01,
 "orders": 7,
 "qty": 210
-},
-{
-"title": "(custom / deleted item)",
-"rev": 632.87,
-"orders": 34,
-"qty": 54
-},
-{
-"title": "OP-13 - Carrying On His Will (JPN)",
-"rev": 611.11,
-"orders": 7,
-"qty": 43
 },
 {
 "title": "30th Celebration (CHN)",
@@ -2989,10 +3011,16 @@
 "qty": 43
 },
 {
-"title": "Abyss Eye (JPN)",
-"rev": 563.31,
-"orders": 14,
-"qty": 211
+"title": "Holo Hit Box",
+"rev": 549.5,
+"orders": 16,
+"qty": 40
+},
+{
+"title": "(custom / deleted item)",
+"rev": 512.97,
+"orders": 34,
+"qty": 54
 },
 {
 "title": "Pitch Black Sleeved",
@@ -3005,6 +3033,18 @@
 "rev": 427.91,
 "orders": 9,
 "qty": 14
+},
+{
+"title": "OP-16 - The Time Of Battle (JPN)",
+"rev": 408.37,
+"orders": 10,
+"qty": 86
+},
+{
+"title": "OP-15 - Adventure on KAMI's Island (JPN)",
+"rev": 391.99,
+"orders": 8,
+"qty": 88
 }
 ],
 "pnote": "",
@@ -3045,17 +3085,6 @@
 "qa": false
 },
 {
-"src": "hh_qa",
-"med": "test",
-"camp": "tracking_qa_20261130",
-"ref": "direct",
-"sessions": 8,
-"carts": 6,
-"completed": 0,
-"conv": 0.0,
-"qa": true
-},
-{
 "src": "youtube",
 "med": "live_chat",
 "camp": "",
@@ -3065,6 +3094,17 @@
 "completed": 0,
 "conv": 0.0,
 "qa": false
+},
+{
+"src": "hh_qa",
+"med": "test",
+"camp": "tracking_qa_20261130",
+"ref": "direct",
+"sessions": 8,
+"carts": 6,
+"completed": 0,
+"conv": 0.0,
+"qa": true
 },
 {
 "src": "youtube",
@@ -3122,10 +3162,21 @@
 "qa": false
 },
 {
-"src": "shop_app",
-"med": "",
-"camp": "",
+"src": "hh_qa",
+"med": "tracking_test",
+"camp": "seo24_test_1",
 "ref": "direct",
+"sessions": 1,
+"carts": 0,
+"completed": 0,
+"conv": 0.0,
+"qa": true
+},
+{
+"src": "youtube",
+"med": "bio",
+"camp": "channel-links",
+"ref": "youtube",
 "sessions": 1,
 "carts": 0,
 "completed": 0,
@@ -3144,21 +3195,10 @@
 "qa": false
 },
 {
-"src": "hh_qa",
-"med": "tracking_test",
-"camp": "seo24_test_1",
+"src": "shop_app",
+"med": "",
+"camp": "",
 "ref": "direct",
-"sessions": 1,
-"carts": 0,
-"completed": 0,
-"conv": 0.0,
-"qa": true
-},
-{
-"src": "youtube",
-"med": "bio",
-"camp": "channel-links",
-"ref": "youtube",
 "sessions": 1,
 "carts": 0,
 "completed": 0,
@@ -3261,18 +3301,18 @@
 },
 {
 "x": "2026-12",
-"sales": 14.81,
-"orders": 33,
-"sessions": 7924,
-"newc": 1,
+"sales": 64.23,
+"orders": 34,
+"sessions": 7935,
+"newc": 2,
 "retc": 2
 }
 ],
 "totals": {
-"total": 246557.24,
-"orders": 2498,
-"aov": 98.7,
-"sessions": 29549
+"total": 246606.66,
+"orders": 2499,
+"aov": 98.68,
+"sessions": 29560
 },
 "prev": null,
 "channels": [
@@ -3291,17 +3331,17 @@
 "name": "Direct",
 "rev": 72412.15,
 "orders": 699.0,
-"sessions": 24206.0,
-"carts": 1657.0,
-"checkouts": 1281.0,
-"completed": 906.0,
-"conv": 0.0374,
+"sessions": 24215.0,
+"carts": 1658.0,
+"checkouts": 1283.0,
+"completed": 907.0,
+"conv": 0.0375,
 "rps": 2.99
 },
 {
 "name": "Own Site (internal)",
-"rev": 46991.24,
-"orders": 449.0,
+"rev": 47040.66,
+"orders": 450.0,
 "sessions": 0,
 "carts": 0,
 "checkouts": 0,
@@ -3313,12 +3353,12 @@
 "name": "Organic Search",
 "rev": 4266.64,
 "orders": 53.0,
-"sessions": 794.0,
+"sessions": 796.0,
 "carts": 103.0,
 "checkouts": 80.0,
 "completed": 53.0,
-"conv": 0.0668,
-"rps": 5.37
+"conv": 0.0666,
+"rps": 5.36
 },
 {
 "name": "Shop App",
@@ -3366,24 +3406,24 @@
 }
 ],
 "funnel": {
-"sessions": 29548.0,
-"carts": 3361.0,
-"checkouts": 2643.0,
-"completed": 2009.0
+"sessions": 29559.0,
+"carts": 3362.0,
+"checkouts": 2645.0,
+"completed": 2010.0
 },
-"avgconv": 0.06799106538513605,
+"avgconv": 0.06799959403227443,
 "content": [
 {
 "path": "/",
 "type": "Homepage",
-"rev": 171960.8,
-"orders": 1759,
-"sessions": 14361,
+"rev": 172010.22,
+"orders": 1760,
+"sessions": 14360,
 "carts": 2252,
-"checkouts": 1777,
-"completed": 1421,
-"conv": 0.09894854118793955,
-"rps": 11.97,
+"checkouts": 1778,
+"completed": 1422,
+"conv": 0.099025069637883,
+"rps": 11.98,
 "atc": 0.1568,
 "why": [
 "Revenue leader",
@@ -3412,13 +3452,13 @@
 "type": "Cart",
 "rev": 12700.11,
 "orders": 93,
-"sessions": 658,
-"carts": 112,
-"checkouts": 96,
+"sessions": 659,
+"carts": 113,
+"checkouts": 97,
 "completed": 82,
-"conv": 0.12462006079027356,
-"rps": 19.3,
-"atc": 0.1702,
+"conv": 0.1244309559939302,
+"rps": 19.27,
+"atc": 0.1715,
 "why": [
 "1.8× avg conv",
 "17% add-to-cart"
@@ -3429,13 +3469,13 @@
 "type": "Collection",
 "rev": 10754.31,
 "orders": 75,
-"sessions": 382,
+"sessions": 383,
 "carts": 102,
 "checkouts": 83,
 "completed": 72,
-"conv": 0.18848167539267016,
-"rps": 28.15,
-"atc": 0.267,
+"conv": 0.18798955613577023,
+"rps": 28.08,
+"atc": 0.2663,
 "why": [
 "2.8× avg conv",
 "Top $ per visit"
@@ -3843,22 +3883,6 @@
 ]
 },
 {
-"path": "/products/30th-celebration-vault",
-"type": "Product Page",
-"rev": 0,
-"orders": 0,
-"sessions": 502,
-"carts": 1,
-"checkouts": 0,
-"completed": 0,
-"conv": 0.0,
-"rps": 0.0,
-"atc": 0.002,
-"why": [
-"Traffic, no sales yet"
-]
-},
-{
 "path": "/blogs/pokemon/delta-reign-set-guide",
 "type": "Blog Post",
 "rev": 0,
@@ -3870,6 +3894,22 @@
 "conv": 0.0,
 "rps": 0.0,
 "atc": 0.004,
+"why": [
+"Traffic, no sales yet"
+]
+},
+{
+"path": "/products/30th-celebration-vault",
+"type": "Product Page",
+"rev": 0,
+"orders": 0,
+"sessions": 502,
+"carts": 1,
+"checkouts": 0,
+"completed": 0,
+"conv": 0.0,
+"rps": 0.0,
+"atc": 0.002,
 "why": [
 "Traffic, no sales yet"
 ]
@@ -3923,6 +3963,22 @@
 ]
 },
 {
+"path": "/blogs/news",
+"type": "Blog Post",
+"rev": 0,
+"orders": 0,
+"sessions": 240,
+"carts": 1,
+"checkouts": 0,
+"completed": 0,
+"conv": 0.0,
+"rps": 0.0,
+"atc": 0.0042,
+"why": [
+"Traffic, no sales yet"
+]
+},
+{
 "path": "/products/battle-partners-booster-pack-live-ripz",
 "type": "Product Page",
 "rev": 0,
@@ -3936,22 +3992,6 @@
 "atc": 0.3167,
 "why": [
 "32% add-to-cart",
-"Traffic, no sales yet"
-]
-},
-{
-"path": "/blogs/news",
-"type": "Blog Post",
-"rev": 0,
-"orders": 0,
-"sessions": 240,
-"carts": 1,
-"checkouts": 0,
-"completed": 0,
-"conv": 0.0,
-"rps": 0.0,
-"atc": 0.0042,
-"why": [
 "Traffic, no sales yet"
 ]
 },
@@ -4095,7 +4135,7 @@
 },
 {
 "title": "(custom / deleted item)",
-"rev": 6482.04,
+"rev": 6502.52,
 "orders": 41,
 "qty": 82
 },
@@ -4125,7 +4165,7 @@
 "x": "2025-12",
 "sales": 0,
 "orders": 0,
-"sessions": 49,
+"sessions": 40,
 "newc": 0,
 "retc": 0
 },
@@ -4219,18 +4259,18 @@
 },
 {
 "x": "2026-12",
-"sales": 14.81,
-"orders": 33,
-"sessions": 7924,
-"newc": 1,
+"sales": 64.23,
+"orders": 34,
+"sessions": 7935,
+"newc": 2,
 "retc": 2
 }
 ],
 "totals": {
-"total": 246557.24,
-"orders": 2498,
-"aov": 98.7,
-"sessions": 29598
+"total": 246606.66,
+"orders": 2499,
+"aov": 98.68,
+"sessions": 29600
 },
 "prev": null,
 "channels": [
@@ -4250,16 +4290,16 @@
 "rev": 72412.15,
 "orders": 699.0,
 "sessions": 24252.0,
-"carts": 1657.0,
-"checkouts": 1281.0,
-"completed": 906.0,
+"carts": 1658.0,
+"checkouts": 1283.0,
+"completed": 907.0,
 "conv": 0.0374,
 "rps": 2.99
 },
 {
 "name": "Own Site (internal)",
-"rev": 46991.24,
-"orders": 449.0,
+"rev": 47040.66,
+"orders": 450.0,
 "sessions": 0,
 "carts": 0,
 "checkouts": 0,
@@ -4271,12 +4311,12 @@
 "name": "Organic Search",
 "rev": 4266.64,
 "orders": 53.0,
-"sessions": 795.0,
+"sessions": 797.0,
 "carts": 103.0,
 "checkouts": 80.0,
 "completed": 53.0,
-"conv": 0.0667,
-"rps": 5.37
+"conv": 0.0665,
+"rps": 5.35
 },
 {
 "name": "Shop App",
@@ -4324,24 +4364,24 @@
 }
 ],
 "funnel": {
-"sessions": 29597.0,
-"carts": 3361.0,
-"checkouts": 2643.0,
-"completed": 2009.0
+"sessions": 29599.0,
+"carts": 3362.0,
+"checkouts": 2645.0,
+"completed": 2010.0
 },
-"avgconv": 0.06787850119944588,
+"avgconv": 0.06790769958444542,
 "content": [
 {
 "path": "/",
 "type": "Homepage",
-"rev": 171960.8,
-"orders": 1759,
-"sessions": 14361,
+"rev": 172010.22,
+"orders": 1760,
+"sessions": 14360,
 "carts": 2252,
-"checkouts": 1777,
-"completed": 1421,
-"conv": 0.09894854118793955,
-"rps": 11.97,
+"checkouts": 1778,
+"completed": 1422,
+"conv": 0.099025069637883,
+"rps": 11.98,
 "atc": 0.1568,
 "why": [
 "Revenue leader",
@@ -4370,13 +4410,13 @@
 "type": "Cart",
 "rev": 12700.11,
 "orders": 93,
-"sessions": 658,
-"carts": 112,
-"checkouts": 96,
+"sessions": 659,
+"carts": 113,
+"checkouts": 97,
 "completed": 82,
-"conv": 0.12462006079027356,
-"rps": 19.3,
-"atc": 0.1702,
+"conv": 0.1244309559939302,
+"rps": 19.27,
+"atc": 0.1715,
 "why": [
 "1.8× avg conv",
 "17% add-to-cart"
@@ -4387,13 +4427,13 @@
 "type": "Collection",
 "rev": 10754.31,
 "orders": 75,
-"sessions": 382,
+"sessions": 383,
 "carts": 102,
 "checkouts": 83,
 "completed": 72,
-"conv": 0.18848167539267016,
-"rps": 28.15,
-"atc": 0.267,
+"conv": 0.18798955613577023,
+"rps": 28.08,
+"atc": 0.2663,
 "why": [
 "2.8× avg conv",
 "Top $ per visit"
@@ -4801,22 +4841,6 @@
 ]
 },
 {
-"path": "/products/30th-celebration-vault",
-"type": "Product Page",
-"rev": 0,
-"orders": 0,
-"sessions": 502,
-"carts": 1,
-"checkouts": 0,
-"completed": 0,
-"conv": 0.0,
-"rps": 0.0,
-"atc": 0.002,
-"why": [
-"Traffic, no sales yet"
-]
-},
-{
 "path": "/blogs/pokemon/delta-reign-set-guide",
 "type": "Blog Post",
 "rev": 0,
@@ -4828,6 +4852,22 @@
 "conv": 0.0,
 "rps": 0.0,
 "atc": 0.004,
+"why": [
+"Traffic, no sales yet"
+]
+},
+{
+"path": "/products/30th-celebration-vault",
+"type": "Product Page",
+"rev": 0,
+"orders": 0,
+"sessions": 502,
+"carts": 1,
+"checkouts": 0,
+"completed": 0,
+"conv": 0.0,
+"rps": 0.0,
+"atc": 0.002,
 "why": [
 "Traffic, no sales yet"
 ]
@@ -4881,6 +4921,22 @@
 ]
 },
 {
+"path": "/blogs/news",
+"type": "Blog Post",
+"rev": 0,
+"orders": 0,
+"sessions": 240,
+"carts": 1,
+"checkouts": 0,
+"completed": 0,
+"conv": 0.0,
+"rps": 0.0,
+"atc": 0.0042,
+"why": [
+"Traffic, no sales yet"
+]
+},
+{
 "path": "/products/battle-partners-booster-pack-live-ripz",
 "type": "Product Page",
 "rev": 0,
@@ -4894,22 +4950,6 @@
 "atc": 0.3167,
 "why": [
 "32% add-to-cart",
-"Traffic, no sales yet"
-]
-},
-{
-"path": "/blogs/news",
-"type": "Blog Post",
-"rev": 0,
-"orders": 0,
-"sessions": 240,
-"carts": 1,
-"checkouts": 0,
-"completed": 0,
-"conv": 0.0,
-"rps": 0.0,
-"atc": 0.0042,
-"why": [
 "Traffic, no sales yet"
 ]
 },
@@ -5053,7 +5093,7 @@
 },
 {
 "title": "(custom / deleted item)",
-"rev": 6482.04,
+"rev": 6502.52,
 "orders": 41,
 "qty": 82
 },
@@ -5079,8 +5119,8 @@
 "sales_channels": [
 {
 "name": "Online Store",
-"rev": 25170.95,
-"orders": 286
+"rev": 21753.75,
+"orders": 250
 },
 {
 "name": "Shop",
@@ -5098,14 +5138,14 @@
 "orders": 1
 }
 ],
-"last_order": "2026-12-23",
-"days_since_order": 1,
+"last_order": "2026-12-25",
+"days_since_order": 0,
 "monthly": [
 {
 "x": "2025-12",
 "sales": 0,
 "orders": 0,
-"sessions": 49,
+"sessions": 40,
 "newc": 0,
 "retc": 0
 },
@@ -5199,19 +5239,31 @@
 },
 {
 "x": "2026-12",
-"sales": 14.81,
-"orders": 33,
-"sessions": 7924,
-"newc": 1,
+"sales": 64.23,
+"orders": 34,
+"sessions": 7935,
+"newc": 2,
 "retc": 2
 }
 ],
 "products30": [
 {
 "title": "(custom / deleted item)",
-"rev": 14.81,
+"rev": 35.29,
 "orders": 19,
 "qty": 27
+},
+{
+"title": "EB-05 - Heroines Edition Vol. 2 (JPN)",
+"rev": 15.58,
+"orders": 1,
+"qty": 3
+},
+{
+"title": "OP-15 - Adventure on KAMI's Island (JPN)",
+"rev": 13.36,
+"orders": 1,
+"qty": 3
 },
 {
 "title": "Gem Vol. 6 (CHN)",
@@ -5230,6 +5282,12 @@
 "rev": 0,
 "orders": 2,
 "qty": 10
+},
+{
+"title": "Holo Hit Box",
+"rev": 0,
+"orders": 1,
+"qty": 1
 }
 ],
 "platform_visits": {
@@ -5242,7 +5300,7 @@
 "completed": 0
 }
 },
-"shopify_snapshot": "2026-12-24 11:33 AM PT",
-"fetched_utc": "2026-12-24T19:33:07Z",
-"through_day": "2026-12-24"
+"shopify_snapshot": "2026-12-25 11:21 AM PT",
+"fetched_utc": "2026-12-25T19:21:03Z",
+"through_day": "2026-12-25"
 }
