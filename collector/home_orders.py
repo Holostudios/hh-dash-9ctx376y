@@ -11,10 +11,11 @@ from shopify_views import SHOP, _post, token, run_query
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "home.json")
 PT = ZoneInfo("America/Los_Angeles")
 Q = """query($q:String!,$c:String){orders(first:40,after:$c,query:$q,sortKey:CREATED_AT){pageInfo{hasNextPage endCursor} nodes{
- createdAt cancelledAt test displayFinancialStatus displayFulfillmentStatus fulfillments{createdAt status}
- customerJourneySummary{lastVisit{source utmParameters{source medium}}}
+ createdAt cancelledAt test totalShippingPriceSet{shopMoney{amount}} displayFinancialStatus displayFulfillmentStatus fulfillments{createdAt status}
+ customerJourneySummary{%s lastVisit{source utmParameters{source medium}}}
  lineItems(first:60){nodes{currentQuantity requiresShipping customAttributes{key} discountedUnitPriceAfterAllDiscountsSet{shopMoney{amount}}
-  variant{inventoryItem{unitCost{amount}}}}}}}}"""
+  variant{inventoryItem{unitCost{amount}}}}}}}}""" % ("" if os.environ.get("GITHUB_ACTIONS") else "customerOrderIndex")
+PC_KEYS = ("new_cust", "first", "repeat")  # only the PC's token can read customers
 
 
 def gql(tok, q, v=None):
@@ -51,7 +52,10 @@ def main():
             x = new[pday(o["createdAt"])]
             ship = any(l["requiresShipping"] and l["currentQuantity"] for l in o["lineItems"]["nodes"])
             if ship and o["displayFulfillmentStatus"] in ("UNFULFILLED", "PARTIALLY_FULFILLED") and o["displayFinancialStatus"] in ("PAID", "PARTIALLY_REFUNDED"):
-                to_ship += 1
+                to_ship += 1; x["open"] += 1
+            x["ship_rev"] += float(o["totalShippingPriceSet"]["shopMoney"]["amount"])
+            ix = (o.get("customerJourneySummary") or {}).get("customerOrderIndex")
+            if ix: x["first" if ix == 1 else "repeat"] += 1
             lv = (o.get("customerJourneySummary") or {}).get("lastVisit") or {}
             u = lv.get("utmParameters") or {}
             src = " ".join(str(z or "") for z in (lv.get("source"), u.get("source"), u.get("medium"))).lower()
@@ -71,6 +75,15 @@ def main():
         if not pg["pageInfo"]["hasNextPage"]:
             break
         cur = pg["pageInfo"]["endCursor"]
+    pc = not os.environ.get("GITHUB_ACTIONS")
+    cur = None
+    while pc:  # new customer accounts per day, counts only
+        cp = gql(tok, "query($q:String!,$c:String){customers(first:250,after:$c,query:$q){pageInfo{hasNextPage endCursor} nodes{createdAt}}}", {"q": f"created_at:>={start}", "c": cur})["customers"]
+        for c in cp["nodes"]:
+            if pday(c["createdAt"]) >= start: new[pday(c["createdAt"])]["new_cust"] += 1
+        if not cp["pageInfo"]["hasNextPage"]:
+            break
+        cur = cp["pageInfo"]["endCursor"]
     for i in range(n + 1):
         d = (now.date() - dt.timedelta(days=i)).isoformat()
         days[d] = {k: round(v, 2) for k, v in new.get(d, {}).items()}
@@ -79,12 +92,16 @@ def main():
         for d, x in old.get("days", {}).items():
             if d in days and x.get("shipped", 0) > days[d].get("shipped", 0):
                 days[d]["shipped"] = x["shipped"]
+            if d in days:
+                days[d].update({k: x[k] for k in PC_KEYS if k in x})
     out = {"updated_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "to_ship": to_ship,
-           "days": dict(sorted(days.items())), "customers": old.get("customers"), "blog": old.get("blog")}
+           "days": dict(sorted(days.items())), "customers": old.get("customers"),
+           "customers_utc": old.get("customers_utc"), "blog": old.get("blog")}
     try:
         f = lambda a: (now - dt.timedelta(days=a)).strftime("%Y-%m-%d")
         c = gql(tok, "{t:customersCount(limit:null){count} " + " ".join(f'd{a}:customersCount(limit:null,query:"created_at:>={f(a)}"){{count}}' for a in (7, 30, 90)) + "}")
         out["customers"] = {k.lstrip("t") or "total": v["count"] for k, v in c.items()}
+        if pc: out["customers_utc"] = out["updated_utc"]
     except Exception as e:
         print("customers kept from last run:", str(e)[:120])
     try:

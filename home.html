@@ -34,73 +34,101 @@ header{display:flex;justify-content:space-between;align-items:center;gap:16px;fl
 .facts b{display:block;font-size:19px;line-height:1.2;font-variant-numeric:tabular-nums}.facts span{color:var(--mute);font-size:13px}
 .go{margin-top:auto;display:flex;justify-content:space-between;align-items:center;min-height:46px;padding:0 16px;border-radius:13px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;background:color-mix(in srgb,var(--k) 17%,transparent);border:1px solid color-mix(in srgb,var(--k) 42%,transparent)}
 .go:hover{background:color-mix(in srgb,var(--k) 30%,transparent)}
+.seg{flex-wrap:wrap}.when{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 16px}
+.step{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:700}.step button{width:44px;height:44px;border-radius:13px;border:1px solid var(--line);background:rgba(0,0,0,.3);color:var(--ink);font:700 20px Outfit,sans-serif;cursor:pointer}.step button:disabled{opacity:.35;cursor:default}
+.pick{display:flex;gap:12px;flex-wrap:wrap}.pick[hidden]{display:none}.pick label{display:flex;align-items:center;gap:8px;color:var(--mute);font-size:14px}.pick input{min-height:44px;min-width:0;padding:0 12px;border-radius:13px;border:1px solid var(--line);background:rgba(0,0,0,.3);color:var(--ink);font:600 15px Outfit,sans-serif;color-scheme:dark}
+.cf{grid-column:1/-1;min-width:0;padding:20px;border-radius:22px;background:rgba(12,10,30,.66);border:1px solid var(--line);border-top:4px solid var(--cust)}
+.cf h2{margin:0;font-size:17px;color:var(--cust)}.cf .lab{margin:2px 0 14px}
+.kp{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}.kp b{display:block;font-size:30px;line-height:1.1;font-weight:800;color:var(--k);font-variant-numeric:tabular-nums}.kp span{color:var(--mute);font-size:14px}
+.cf table{width:100%;margin-top:18px;border-collapse:collapse;font-variant-numeric:tabular-nums}.cf th,.cf td{padding:8px 6px;text-align:right;border-top:1px solid var(--line);font-size:15px}.cf th{color:var(--mute);font-size:13px;font-weight:600;border:0}.cf :is(th,td):first-child{text-align:left;padding-left:0}
+.cf td button{min-height:36px;padding:0;border:0;background:none;color:var(--ink);font:600 15px Outfit,sans-serif;text-decoration:underline;text-decoration-color:var(--cust);text-underline-offset:4px;cursor:pointer;text-align:left}
 .more{margin-top:26px}.more h2{margin:0 0 10px;font-size:15px}
 .links{display:flex;flex-wrap:wrap;gap:10px}
 .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:13px;border:1px solid var(--line);background:rgba(0,0,0,.25);color:var(--ink);text-decoration:none;font-weight:600;font-size:14px}.links a:hover{border-color:var(--a)}
 footer{margin-top:24px;color:var(--mute);font-size:13px}
-@media(min-width:981px){.card:last-child:nth-child(3n+1){grid-column:1/-1;display:grid;grid-template-columns:1.1fr 1fr 1.4fr 1fr;align-items:center;gap:0 24px}.card:last-child:nth-child(3n+1) .top{flex-direction:column;align-items:flex-start}.card:last-child:nth-child(3n+1) :is(.big,.facts,.go){margin:0}.card:last-child:nth-child(3n+1) .lab{grid-column:2;grid-row:2}.card:last-child:nth-child(3n+1) :is(.top,.facts,.go){grid-row:1/3}}
-@media(max-width:980px) and (min-width:641px){.card:last-child:nth-child(odd){grid-column:1/-1}}
+@media(min-width:981px){.card.wide{grid-column:1/-1;display:grid;grid-template-columns:1.1fr 1fr 1.4fr 1fr;align-items:center;gap:0 24px}.card.wide .top{flex-direction:column;align-items:flex-start}.card.wide :is(.big,.facts,.go){margin:0}.card.wide .lab{grid-column:2;grid-row:2}.card.wide :is(.top,.facts,.go){grid-row:1/3}}
+@media(max-width:980px) and (min-width:641px){.cf{order:9}}
 @media(max-width:980px){.grid{grid-template-columns:1fr 1fr}}
-@media(max-width:640px){.wrap{padding:20px 16px 40px}.grid{grid-template-columns:1fr}.seg{width:100%}.seg button{flex:1;padding:0}.logo{font-size:23px}}
+@media(max-width:640px){.kp{grid-template-columns:1fr 1fr}.cf :is(th,td){padding:6px 3px;font-size:14px}.cf th{font-size:12px}.pick{width:100%}.pick label{flex:1 1 100%;justify-content:space-between}.pick input{flex:0 1 210px}.seg button{flex:1 1 23%!important}.step{width:100%;justify-content:space-between}.wrap{padding:20px 16px 40px}.grid{grid-template-columns:1fr}.seg{width:100%}.seg button{flex:1;padding:0}.logo{font-size:23px}}
 </style></head><body><div class="wrap">
 <header><div><div class="logo">HOLOHUNTERZ</div><div class="sub" id="sub"></div></div>
 <div class="seg" role="group" aria-label="Time period" id="seg"></div></header>
+<div class="when"><div class="step"><button id="prev" aria-label="Earlier">‹</button><span id="rl" aria-live="polite"></span><button id="next" aria-label="Later">›</button></div>
+<div class="pick" id="pick" hidden><label>Day <input type="date" id="df"></label><label>To (optional) <input type="date" id="dt"></label></div></div>
 <section class="need" id="need" aria-live="polite"></section><main class="grid" id="grid"></main>
 <section class="more"><h2>All dashboards</h2><nav class="links" id="links"></nav></section><footer id="foot"></footer></div>
 <script>
 const FULL=window.HH_FULL||'full/';
-const URLS={sales:FULL+'#sa',seo:'seo/',visits:FULL+'#or',stream:FULL+'#so',ship:FULL+'#sp',blog:'seo/',mail:'https://admin.shopify.com/store/tgt4qa-ai/marketing',cust:'https://admin.shopify.com/store/tgt4qa-ai/customers',site:FULL+'#en',up:'https://upsell.holohunterz.com/admin'};
+const URLS={sales:FULL+'#sa',seo:'seo/',visits:FULL+'#or',stream:FULL+'#so',ship:FULL+'#sp',blog:'seo/',mail:'https://admin.shopify.com/store/tgt4qa-ai/marketing',cust:'#cf',site:FULL+'#en',up:'https://upsell.holohunterz.com/admin'};
 const ALL=[['SEO',URLS.seo],['Upsells',URLS.up],['Replay & tracked links','https://replay.holohunterz.com/admin'],['Bundler','https://bundler.holohunterz.com/admin'],['Fraud Shield','https://shield.holohunterz.com/'],['Live cards','https://cards.holohunterz.com/'],['Giveaway entries','https://holostudios.github.io/holohunterz-entries-dashboard/'],['Full detail view',FULL]];
 /* 31 blends: name, hue a, hue b, hue c. One per Pacific day, no repeat for 31 days. */
 const T=[['Holo Foil',175,258,316],['Rainbow Rare',190,285,335],['Sunset Pack',28,345,290],['Deep Sea',195,222,265],['Emerald Hit',150,178,210],['Neon Grape',285,255,200],['Magma',14,350,320],['Aurora',160,200,280],['Sakura',335,310,260],['Electric',52,35,330],['Midnight',220,245,275],['Lagoon',172,190,225],['Candy',318,280,190],['Gold Rush',44,28,8],['Mint Slab',158,142,190],['Ultraviolet',265,290,320],['Ember',22,8,340],['Ice',198,210,240],['Jungle',130,155,180],['Bubblegum',330,300,215],['Royal',232,262,42],['Tropic',168,48,340],['Twilight',250,300,18],['Tidal',185,170,240],['Ruby',350,330,280],['Citrus',62,95,165],['Galaxy',275,230,185],['Peach',18,340,45],['Cyber',180,305,55],['Orchid',300,270,340],['Prism',205,150,325]];
-const pt=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles'}).format(new Date());
+let pt=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles'}).format(new Date());
 const theme=T[Math.floor(Date.parse(pt+'T00:00:00Z')/864e5)%T.length],R=document.documentElement.style;
 R.setProperty('--a',`hsl(${theme[1]} 90% 66%)`);R.setProperty('--b',`hsl(${theme[2]} 88% 72%)`);R.setProperty('--c',`hsl(${theme[3]} 90% 68%)`);R.setProperty('--bg',`hsl(${theme[2]} 48% 7%)`);
 const $=i=>document.getElementById(i),n=x=>x==null?'–':Math.round(x).toLocaleString('en-US'),m=x=>x==null?'–':'$'+Number(x).toLocaleString('en-US',Math.abs(x)<1000?{minimumFractionDigits:2,maximumFractionDigits:2}:{maximumFractionDigits:0});
 const sum=(a,k)=>a.reduce((t,x)=>t+(+x[k]||0),0),day=s=>new Date(s.slice(0,10)+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-let P=+(localStorage.hhP||7),D={};
+let D={},Z={p:'7'};try{Z=JSON.parse(localStorage.hhR)||Z}catch(e){}
+/* Date range: every card with daily numbers follows it. Weeks run Sunday to Saturday, Pacific time. */
+const PR=[['today','Today'],['yest','Yesterday'],['week','This week'],['lweek','Last week'],['7','7 days'],['30','30 days'],['90','90 days'],['custom','Pick dates']];
+const add=(d,k)=>new Date(Date.parse(d+'T12:00:00Z')+k*864e5).toISOString().slice(0,10),span=(a,b)=>Math.round((Date.parse(b)-Date.parse(a))/864e5)+1,sunday=d=>add(d,-new Date(d+'T12:00:00Z').getUTCDay());
+const list=(a,b)=>Array.from({length:Math.max(0,span(a,b))},(_,i)=>add(a,i)),wd=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',timeZone:'UTC'});
+function range(){const y=add(pt,-1),w=sunday(pt);return{today:[pt,pt],yest:[y,y],week:[w,pt],lweek:[add(w,-7),add(w,-1)],custom:[Z.f||pt,Z.t||pt]}[Z.p]||[add(pt,1-(+Z.p||7)),pt]}
+const setR=(p,f,t)=>{Z=f?{p,f,t}:{p};localStorage.hhR=JSON.stringify(Z);render()};
 const S={good:['var(--good)','Good'],watch:['var(--watch)','Watch'],bad:['var(--bad)','Fix'],none:['var(--mute)','No data']};
 function spark(v){if(!v||v.length<2||!v.some(x=>x))return'';const M=Math.max(...v),l=Math.min(0,...v),p=v.map((y,i)=>[(i/(v.length-1)*300).toFixed(1),(40-(y-l)/(M-l||1)*36).toFixed(1)]).join(' ');return`<svg class="spark" viewBox="0 0 300 44" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,44 ${p} 300,44" fill="var(--k)" opacity=".16"/><polyline points="${p}" fill="none" stroke="var(--k)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>`}
-function card(k,name,st,big,lab,facts,v,cta,url){const s=S[st[0]];return`<article class="card" style="--k:var(--${k})"><div class="top"><h2>${name}</h2><span class="st" style="--s:${s[0]}"><i class="dot"></i>${esc(st[1]||s[1])}</span></div><div class="big ${big==null?'none':''}">${big==null?'Not connected yet':big}</div><div class="lab">${esc(lab)}</div>${spark(v)}<div class="facts">${facts.map(f=>`<div><b>${f[0]}</b><span>${esc(f[1])}</span></div>`).join('')}</div><a class="go" href="${url}">${cta}<span aria-hidden="true">→</span></a></article>`}
+function card(k,name,st,big,lab,facts,v,cta,url){const s=S[st[0]];return`<article class="card${k==='site'?' wide':''}" style="--k:var(--${k})"><div class="top"><h2>${name}</h2><span class="st" style="--s:${s[0]}"><i class="dot"></i>${esc(st[1]||s[1])}</span></div><div class="big ${big==null?'none':''}">${big==null?'Not connected yet':big}</div><div class="lab">${esc(lab)}</div>${spark(v)}<div class="facts">${facts.map(f=>`<div><b>${f[0]}</b><span>${esc(f[1])}</span></div>`).join('')}</div><a class="go" href="${url}">${cta}<span aria-hidden="true">→</span></a></article>`}
 const blogFacts=V=>{if(!V)return[];const c=V.ranges['30D'].content.filter(x=>String(x.path).includes('/blogs')).sort((a,b)=>b.sessions-a.sessions)[0];return c?[[n(c.sessions),'Top post, 30 days: '+c.path.split('/').pop().replace(/-/g,' ')]]:[]};
+function panel(O,A,B,RL){
+ const ds=list(A,B).filter(d=>O.days[d]),T=k=>sum(ds.map(d=>O.days[d]),k),wk=ds.length>31,g={};
+ ds.forEach(d=>{const k=wk?sunday(d):d;(g[k]=g[k]||[]).push(d)});
+ const rows=Object.keys(g).sort().reverse().map(k=>{const v=g[k].map(d=>O.days[d]);return[k,g[k][0],g[k][g[k].length-1],...['new_cust','orders','shipped','open'].map(x=>sum(v,x))]}).filter(x=>x.slice(3).some(Boolean));
+ const kp=[['cust',T('new_cust'),'New customers'],['money',T('first'),'First-time buyers'],['visits',T('repeat'),'Repeat orders'],['ship',T('shipped'),'Orders shipped'],['up',T('open'),'Placed then, still to ship']];
+ return`<section class="cf" id="cf"><h2>Customers &amp; fulfillment</h2><div class="lab">${esc(RL)}</div><div class="kp">${kp.map(x=>`<div style="--k:var(--${x[0]})"><b>${ds.length?n(x[1]):'–'}</b><span>${x[2]}</span></div>`).join('')}</div>`+(ds.length<2?'':rows.length?`<table><thead><tr><th>${wk?'Week':'Day'}</th><th>New</th><th>Orders</th><th>Shipped</th><th>To ship</th></tr></thead><tbody>${rows.map(x=>`<tr><td><button data-f="${x[1]}" data-t="${x[2]}">${wk?day(x[1])+' – '+day(x[2]):wd(x[0])}</button></td>${x.slice(3).map(v=>`<td>${n(v)}</td>`).join('')}</tr>`).join('')}</tbody></table>`:'<p class="lab">No new customers, orders or shipments on these dates.</p>')+'</section>'}
 function render(){
- $('seg').innerHTML=[7,30,90].map(d=>`<button aria-pressed="${d===P}" data-d="${d}">${d} days</button>`).join('');
  const need=[],C=[],V=D.shopify_views,G=D.gsc,A=D.seo_audit,H=D.health,X=D.studio,L=D.shipping_pl,O=D.home;
- const cal=O?Object.keys(O.days).sort().filter(d=>d<pt).slice(-P):[],dd=cal.map(d=>O.days[d]),T=k=>sum(dd,k),neg=x=>x==null?'–':(x<0?'−':'')+m(Math.abs(x));
- const prof=O?(T('rev')&&T('rev_costed')>=.8*T('rev')?T('rev_costed')-T('cost'):null):null,mon=O?Object.entries(O.days).filter(x=>x[0].slice(0,7)===pt.slice(0,7)).map(x=>x[1]):[];
+ const all=V?V.ranges['90D'].series:[],by=Object.fromEntries(all.map(x=>[x.x,x])),MIN=add(pt,-89);let[a,b]=range();if(b>pt)b=pt;if(a<MIN)a=MIN;if(b<a)b=a;
+ const N=span(a,b),pa=add(a,-N),pb=add(a,-1),W=list(a,b),PW=list(pa,pb),nm=(PR.find(x=>x[0]===Z.p)||[])[1],RL=a===b?wd(a):day(a)+' – '+day(b),IN=a===b?(a===pt?'Today':a===add(pt,-1)?'Yesterday':day(a)):RL;
+ $('seg').innerHTML=PR.map(x=>`<button aria-pressed="${x[0]===Z.p}" data-d="${x[0]}">${x[1]}</button>`).join('');
+ $('rl').textContent=RL;$('prev').disabled=a<=MIN;$('next').disabled=b>=pt;$('pick').hidden=Z.p!=='custom';for(const[i,v]of[['df',a],['dt',b]]){$(i).min=MIN;$(i).max=pt;if($(i).value!==v)$(i).value=v}
+ const dd=O?W.filter(d=>O.days[d]).map(d=>O.days[d]):[],T=k=>sum(dd,k),neg=x=>x==null?'–':(x<0?'−':'')+m(Math.abs(x)),was=(p,f)=>p==null?'':` (was ${f(p)})`,ud=(c,p,g)=>p==null?['good',g]:c>=p?['good',c>p?'Up':'Same']:['watch','Down'];
+ const prof=T('rev')&&T('rev_costed')>=.8*T('rev')?T('rev_costed')-T('cost'):null;
  if(O&&O.to_ship)need.push(['watch',`${O.to_ship} paid orders are waiting to ship.`]);
- if(O&&O.blog&&Object.keys(O.blog).length){const b=Object.keys(O.blog).sort().filter(d=>d<pt),c=b.slice(-P),p=b.slice(-2*P,-P),v=c.map(d=>O.blog[d]),s=v.reduce((a,x)=>a+x,0),q=p.length===P?p.reduce((a,d)=>a+O.blog[d],0):null;
-  C.push(card('blog','Blog visits',q==null?['good','Tracking']:s>=q?['good','Up']:['watch','Down'],n(s),`Last ${P} days${q==null?'':` (was ${n(q)})`}`,blogFacts(V),v,'Open blog stats',URLS.blog))}
- else if(V){const c=V.ranges['30D'].content.filter(x=>String(x.path).includes('/blogs'));C.push(card('blog','Blog visits',['good','Tracking'],n(sum(c,'sessions')),`Last 30 days, top pages only`,blogFacts(V),null,'Open blog stats',URLS.blog))}
- if(V){const r=V.ranges[P+'D'],s=r.series,t=r.totals,f=r.funnel;
-  C.push(card('money','Sales',r.prev?(t.total>=r.prev.total?['good','Up']:['watch','Down']):t.total>0?['good','Selling']:['watch','No sales'],m(t.total),`${P} days to ${day(V.through_day)}${r.prev?` (was ${m(r.prev.total)})`:''}`,[[neg(prof),prof==null?'Profit (costs missing)':'Product profit'],[n(t.orders),'Orders'],[m(t.aov),'Avg order']],s.map(x=>x.sales),'Open sales',URLS.sales));
-  const vis=sum(s,'sessions')||t.sessions,q=s.map(x=>x.sessions).sort((a,b)=>a-b),med=q[q.length>>1],pk=s.reduce((a,b)=>b.sessions>a.sessions?b:a),sp=P<90&&pk.sessions>10*med&&pk.sessions>500;
-  C.push(card('visits','Store visits',sp?['watch','Traffic spike']:['good','Normal'],n(vis),sp?`${n(pk.sessions)} came on ${day(pk.x)}, maybe bots`:`Last ${P} days`,[[n(sum(s,'carts')||f.carts),'Added to cart'],[n(sum(s,'done')||f.completed),'Checked out']],s.map(x=>x.sessions),'Open traffic',URLS.visits));
+ if(O&&O.blog){const v=W.filter(d=>d in O.blog).map(d=>O.blog[d]),s=v.reduce((x,y)=>x+y,0),q=PW.every(d=>d in O.blog)?PW.reduce((x,d)=>x+O.blog[d],0):null;
+  C.push(card('blog','Blog visits',v.length?ud(s,q,'Tracking'):['none'],v.length?n(s):'–',IN+(v.length?was(q,n):''),blogFacts(V),v,'Open blog stats',URLS.blog))}
+ if(V){const s=W.filter(d=>by[d]).map(d=>by[d]),ps=PW.every(d=>by[d])?PW.map(d=>by[d]):null,t=sum(s,'sales'),pr=ps&&sum(ps,'sales'),o=T('orders'),has=s.length;
+  C.push(card('money','Sales',!has?['none']:pr!=null?ud(t,pr,''):t>0?['good','Selling']:['watch','No sales'],has?neg(t):'–',IN+(has?was(pr,neg):''),[[neg(prof),prof==null&&T('rev')?'Profit (costs missing)':'Product profit'],[n(o),'Orders'],[o?m(t/o):'–','Avg order']],s.map(x=>x.sales),'Open sales',URLS.sales));
+  const vis=sum(s,'sessions'),q=all.map(x=>x.sessions).sort((x,y)=>x-y),med=q[q.length>>1],pk=has?s.reduce((x,y)=>y.sessions>x.sessions?y:x):null,sp=has&&N<90&&pk.sessions>10*med&&pk.sessions>500;
+  C.push(card('visits','Store visits',!has?['none']:sp?['watch','Traffic spike']:['good','Normal'],has?n(vis):'–',sp?`${n(pk.sessions)} came on ${day(pk.x)}, maybe bots`:IN,[[has?n(sum(s,'carts')):'–','Added to cart'],[has?n(sum(s,'done')):'–','Checked out']],s.map(x=>x.sessions),'Open traffic',URLS.visits));
   if(Date.now()-Date.parse(V.fetched_utc)>36*36e5)need.push(['bad','Sales numbers are more than 36 hours old.'])}
- if(G){const d=G.daily,w=Math.min(P,28),c=d.slice(-w),p=d.slice(-2*w,-w),k=sum(c,'clicks'),pk=p.length===w?sum(p,'clicks'):null,im=sum(c,'impressions'),ps=c.reduce((t,x)=>t+x.position*x.impressions,0)/(im||1);
-  C.push(card('seo','Google search',pk==null?['good','Tracking']:k>=pk?['good','Up']:['watch','Down'],n(k),`Clicks, ${w} days to ${day(c[c.length-1].date)}${pk==null?'':` (was ${n(pk)})`}`,[[n(im),'Times shown'],[ps.toFixed(1),'Average position']],c.map(x=>x.clicks),'Open SEO dashboard',URLS.seo))}
+ if(G){const g=Object.fromEntries(G.daily.map(x=>[x.date,x])),c=W.filter(d=>g[d]).map(d=>g[d]),p=c.length===N&&PW.every(d=>g[d])?PW.map(d=>g[d]):null,k=sum(c,'clicks'),pk=p&&sum(p,'clicks'),im=sum(c,'impressions'),ps=c.reduce((t,x)=>t+x.position*x.impressions,0)/(im||1),l=c.length;
+  C.push(card('seo','Google search',l?ud(k,pk,'Tracking'):['none'],l?n(k):'–',l?`Clicks, ${l>1?day(c[0].date)+' – ':''}${day(c[l-1].date)}${was(pk,n)}`:`Google has numbers ${day(G.daily[0].date)} – ${day(G.daily[G.daily.length-1].date)}`,[[l?n(im):'–','Times shown'],[im?ps.toFixed(1):'–','Average position']],c.map(x=>x.clicks),'Open SEO dashboard',URLS.seo))}
  if(X){const y=X.youtube,s=X.stream,idle=y.last_upload?Math.floor((Date.now()-Date.parse(y.last_upload))/864e5):null;
-  C.push(card('stream','YouTube',idle>7?['watch',`${idle} days no upload`]:['good','Active'],n(y.subscribers),'Subscribers',[[n(y.views),'Total views'],[m(s.avg_gross),`Avg sales per stream, ${day(s.first_order)} to ${day(s.last_order)}`]],null,'Open social',URLS.stream))}
+  C.push(card('stream','YouTube',idle>7?['watch',`${idle} days no upload`]:['good','Active'],n(y.subscribers),'Subscribers, all time',[[n(y.views),'Total views'],[m(s.avg_gross),`Avg sales per stream, ${day(s.first_order)} to ${day(s.last_order)}`]],null,'Open social',URLS.stream))}
  if(O){const ur=T('up_rev'),un=T('up_n'),mr=T('mail_rev'),mn=T('mail_n');
-  C.push(card('up','Upsells',un?['good','Selling']:[P>=30?'bad':'watch','No sales'],m(ur),`Upsell sales, last ${P} days`,[[un?(T('up_rev_costed')?neg(T('up_rev_costed')-T('up_cost')):'–'):'$0.00','Profit'],[n(un),'Upsells used']],null,'Open upsells',URLS.up));
-  C.push(card('mail','Email sales',mn?['good','Selling']:['watch','None tracked'],m(mr),`From email links, last ${P} days`,[[n(mn),'Orders from email'],[mn?m(mr/mn):'–','Avg order']],null,'Open email',URLS.mail))}
- if(L){const y=L.month[L.month.length-1],a=y.all,pl=a.pl;C.push(card('ship','Shipping',pl==null?['watch','Label costs missing']:pl>=0?['good','Profit']:['bad','Loss'],pl==null?m(a.charged):m(pl),pl==null?'Charged to customers this month':'Shipping profit this month',[[a.cost==null?'–':m(a.cost),'Costs'],[pl==null?'–':neg(pl),'Profit'],[O?n(sum(mon,'shipped')):'–','Shipped']],null,'Open shipping',URLS.ship));
+  C.push(card('up','Upsells',un?['good','Selling']:[N>=30?'bad':'watch','No sales'],m(ur),'Upsell sales, '+IN,[[un?(T('up_rev_costed')?neg(T('up_rev_costed')-T('up_cost')):'–'):'$0.00','Profit'],[n(un),'Upsells used']],null,'Open upsells',URLS.up));
+  C.push(card('mail','Email sales',mn?['good','Selling']:['watch','None tracked'],m(mr),'From email links, '+IN,[[n(mn),'Orders from email'],[mn?m(mr/mn):'–','Avg order']],null,'Open email',URLS.mail))}
+ if(L){const y=L.month[L.month.length-1],a=y.all,pl=a.pl;C.push(card('ship','Shipping',pl==null?['watch','Label costs missing']:pl>=0?['good','Profit']:['bad','Loss'],pl==null?m(O?T('ship_rev'):a.charged):neg(pl),pl==null?'Charged to customers, '+(O?IN:'this month'):'Shipping profit this month',[[a.cost==null?'–':m(a.cost),'Costs'],[pl==null?'–':neg(pl),'Profit'],[O?n(T('shipped')):'–','Orders shipped']],null,'Open shipping',URLS.ship));
   if(!L.labels.connected)need.push(['watch','Shipping profit is blank until a label account is connected.'])}
- if(O&&O.customers){const c=O.customers,w=c['d'+P];C.push(card('cust','Customers',w?['good','Growing']:['watch','No new'],n(c.total),'Total customers',[[n(w),`New in ${P} days`],[n(O.to_ship),'Orders to ship']],null,'Open customers',URLS.cust))}
+ if(O&&O.customers){const w=T('new_cust');C.push(card('cust','Customers',w?['good','Growing']:['watch','No new'],n(w),'New customers, '+IN,[[n(O.customers.total),'Total customers'],[n(O.to_ship),'Orders to ship now']],null,'See by day',URLS.cust))}
  if(H){const bad=H.checks.filter(c=>c.status!==200),slow=Math.max(...H.checks.map(c=>c.seconds)),bl=A?(A.issue_counts.broken_link||0)+(A.issue_counts.dead_ranked_url||0):0;
   C.push(card('site','Website health',bad.length?['bad',bad.length+' down']:bl?['watch',bl+' to fix']:['good'],`${H.checks.length-bad.length}/${H.checks.length}`,'Key pages working',[[A?Math.round(A.score)+'/100':'–','SEO audit score'],[slow.toFixed(1)+'s','Slowest page']],null,'Open tech',URLS.site));
   bad.forEach(c=>need.unshift(['bad',`Page down: ${c.path}`]));if(bl)need.push(['watch',`${bl} broken or dead ${bl>1?'links':'link'} to fix on the site.`])}
  $('need').innerHTML='<h2>Needs attention</h2>'+(need.length?need.sort((a,b)=>(b[0]==='bad')-(a[0]==='bad')).slice(0,3).map(x=>`<p><i class="dot" style="--s:${S[x[0]][0]}"></i><span>${esc(x[1])}</span></p>`).join(''):'<p><i class="dot" style="--s:var(--good)"></i><span>Nothing right now.</span></p>');
  const OR=['money','mail','up','ship','cust','stream','seo','visits','blog','site'],at=x=>OR.findIndex(k=>x.includes(`--k:var(--${k})`));C.sort((x,y)=>at(x)-at(y));
+ if(O){const i=C.findIndex(x=>x.includes('--k:var(--site)'));C.splice(i<0?C.length:i,0,panel(O,a,b,RL))}
  $('grid').innerHTML=C.join('')||'<p>Data could not be loaded. Refresh to try again.</p>';
 }
-$('seg').onclick=e=>{const d=e.target.dataset.d;if(d){P=+d;localStorage.hhP=d;render()}};
+$('seg').onclick=e=>{const d=e.target.dataset.d;if(d==='custom'){const[f,t]=range();setR(d,f,t)}else if(d)setR(d)};
+const move=k=>{let[f,t]=range();const w=span(f,t);f=add(f,k*w);t=add(t,k*w);if(t>pt){t=pt;f=add(pt,1-w)}setR('custom',f,t)};$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);
+$('df').onchange=e=>{const v=e.target.value;if(v)setR('custom',v,v)};$('dt').onchange=e=>{const v=e.target.value;if(v)setR('custom',Z.f&&Z.f<=v?Z.f:v,v)};
+$('grid').onclick=e=>{const x=e.target.dataset;if(x.f){setR('custom',x.f,x.t);$('cf').scrollIntoView({block:'nearest'})}};
 $('links').innerHTML=ALL.map(x=>`<a href="${x[1]}">${x[0]}</a>`).join('');
 $('sub').textContent=new Date().toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',timeZone:'America/Los_Angeles'})+' · Theme: '+theme[0];
 const F=['shopify_views','gsc','seo_audit','health','studio','shipping_pl','home'];
-async function load(){if(window.HH_DATA)D=window.HH_DATA;else await Promise.all(F.map(f=>fetch(`data/${f}.json?t=${Date.now()}`,{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j)D[f]=j}).catch(()=>{})));
- render();const u=[['Sales',D.shopify_views&&D.shopify_views.fetched_utc],['Google',D.gsc&&D.gsc.updated_utc],['Website',D.health&&D.health.updated_utc]].filter(x=>x[1]);
+async function load(){pt=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles'}).format(new Date());if(window.HH_DATA)D=window.HH_DATA;else await Promise.all(F.map(f=>fetch(`data/${f}.json?t=${Date.now()}`,{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j)D[f]=j}).catch(()=>{})));
+ render();const u=[['Sales',D.shopify_views&&D.shopify_views.fetched_utc],['Customers',D.home&&D.home.customers_utc],['Google',D.gsc&&D.gsc.updated_utc],['Website',D.health&&D.health.updated_utc]].filter(x=>x[1]);
  $('foot').textContent='Updated (Pacific): '+u.map(x=>x[0]+' '+new Date(x[1]).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZone:'America/Los_Angeles'})).join(' · ')}
 load();setInterval(()=>window.HH_DATA||load(),9e5);
 </script></body></html>
