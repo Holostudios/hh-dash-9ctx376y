@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-25T16:28:43Z",
+ "updated_utc": "2026-12-25T21:32:40Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 4206.0,
-   "engagedSessions": 4069.0,
+   "sessions": 4204.0,
+   "engagedSessions": 4066.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -38,7 +38,7 @@
   },
   {
    "sessionDefaultChannelGroup": "Unassigned",
-   "sessions": 8.0,
+   "sessions": 6.0,
    "engagedSessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -68,8 +68,8 @@
  "source_medium": [
   {
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4206.0,
-   "engagedSessions": 4069.0,
+   "sessions": 4204.0,
+   "engagedSessions": 4066.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -89,8 +89,8 @@
   },
   {
    "sessionSourceMedium": "youtube / (not set)",
-   "sessions": 40.0,
-   "engagedSessions": 36.0,
+   "sessions": 43.0,
+   "engagedSessions": 38.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -98,13 +98,6 @@
    "sessionSourceMedium": "chatgpt.com / ai-assistant",
    "sessions": 21.0,
    "engagedSessions": 19.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionSourceMedium": "(not set)",
-   "sessions": 5.0,
-   "engagedSessions": 0.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -130,9 +123,9 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionSourceMedium": "youtube / ",
+   "sessionSourceMedium": "(not set)",
    "sessions": 3.0,
-   "engagedSessions": 2.0,
+   "engagedSessions": 0.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -211,7 +204,7 @@
   {
    "sessionCampaignName": "(direct)",
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4206.0,
+   "sessions": 4204.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -232,7 +225,7 @@
   {
    "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "youtube / (not set)",
-   "sessions": 40.0,
+   "sessions": 43.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -240,13 +233,6 @@
    "sessionCampaignName": "(ai-assistant)",
    "sessionSourceMedium": "chatgpt.com / ai-assistant",
    "sessions": 21.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "(not set)",
-   "sessionSourceMedium": "(not set)",
-   "sessions": 5.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -272,8 +258,8 @@
    "purchaseRevenue": 0.0
   },
   {
-   "sessionCampaignName": "",
-   "sessionSourceMedium": "youtube / ",
+   "sessionCampaignName": "(not set)",
+   "sessionSourceMedium": "(not set)",
    "sessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -593,7 +579,7 @@
   },
   {
    "landingPagePlusQueryString": "(not set)",
-   "sessions": 26.0,
+   "sessions": 27.0,
    "engagedSessions": 1.0,
    "ecommercePurchases": 0.0
   },
@@ -664,13 +650,13 @@
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/collections/one-piece-japanese",
-   "sessions": 9.0,
+   "landingPagePlusQueryString": "/blogs/pokemon",
+   "sessions": 8.0,
    "engagedSessions": 8.0,
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/blogs/pokemon",
+   "landingPagePlusQueryString": "/collections/one-piece-japanese",
    "sessions": 8.0,
    "engagedSessions": 8.0,
    "ecommercePurchases": 0.0
