@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-24T23:08:30Z",
- "audit_generated_utc": "2026-12-24T23:01:59Z",
+ "updated_utc": "2026-12-25T06:23:02Z",
+ "audit_generated_utc": "2026-12-25T06:16:55Z",
  "pages": 203,
  "pages_by_kind": {
   "products": 127,
@@ -1703,7 +1703,7 @@
    "kind": "dead_ranked_url",
    "severity": "high",
    "url": "https://holohunterz.com/products/shipping-insurance",
-   "detail": "404 but Google showed it 4 times in 28 days; 301 it to the live page"
+   "detail": "404 but Google showed it 3 times in 28 days; 301 it to the live page"
   }
  ],
  "score": 76.0
