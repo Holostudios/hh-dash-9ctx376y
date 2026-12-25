@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-25T01:43:31Z",
+ "updated_utc": "2026-12-25T08:54:23Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 4204.0,
-   "engagedSessions": 4066.0,
+   "sessions": 4206.0,
+   "engagedSessions": 4069.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -38,7 +38,7 @@
   },
   {
    "sessionDefaultChannelGroup": "Unassigned",
-   "sessions": 5.0,
+   "sessions": 7.0,
    "engagedSessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -61,8 +61,8 @@
  "source_medium": [
   {
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4204.0,
-   "engagedSessions": 4066.0,
+   "sessions": 4206.0,
+   "engagedSessions": 4069.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -102,6 +102,13 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionSourceMedium": "(not set)",
+   "sessions": 4.0,
+   "engagedSessions": 0.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionSourceMedium": "bing / organic",
    "sessions": 4.0,
    "engagedSessions": 3.0,
@@ -119,13 +126,6 @@
    "sessionSourceMedium": "youtube / ",
    "sessions": 3.0,
    "engagedSessions": 2.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionSourceMedium": "(not set)",
-   "sessions": 2.0,
-   "engagedSessions": 0.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -197,7 +197,7 @@
   {
    "sessionCampaignName": "(direct)",
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4204.0,
+   "sessions": 4206.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -238,6 +238,13 @@
   },
   {
    "sessionCampaignName": "(not set)",
+   "sessionSourceMedium": "(not set)",
+   "sessions": 4.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "shop_app / referral",
    "sessions": 4.0,
    "ecommercePurchases": 0.0,
@@ -254,13 +261,6 @@
    "sessionCampaignName": "",
    "sessionSourceMedium": "youtube / ",
    "sessions": 3.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "(not set)",
-   "sessionSourceMedium": "(not set)",
-   "sessions": 2.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -643,13 +643,13 @@
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/blogs/pokemon",
-   "sessions": 8.0,
+   "landingPagePlusQueryString": "/collections/one-piece-japanese",
+   "sessions": 9.0,
    "engagedSessions": 8.0,
    "ecommercePurchases": 0.0
   },
   {
-   "landingPagePlusQueryString": "/collections/one-piece-japanese",
+   "landingPagePlusQueryString": "/blogs/pokemon",
    "sessions": 8.0,
    "engagedSessions": 8.0,
    "ecommercePurchases": 0.0
@@ -861,8 +861,8 @@
   },
   {
    "date": "20261224",
-   "sessions": 4.0,
-   "totalUsers": 2.0,
+   "sessions": 6.0,
+   "totalUsers": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   }
@@ -870,31 +870,31 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 14234.0
+   "eventCount": 14258.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4450.0
+   "eventCount": 4452.0
   },
   {
    "eventName": "first_visit",
-   "eventCount": 4194.0
+   "eventCount": 4195.0
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2737.0
+   "eventCount": 2754.0
   },
   {
    "eventName": "view_item",
-   "eventCount": 1273.0
+   "eventCount": 1280.0
   },
   {
    "eventName": "view_item_list",
-   "eventCount": 986.0
+   "eventCount": 989.0
   },
   {
    "eventName": "scroll",
-   "eventCount": 807.0
+   "eventCount": 808.0
   },
   {
    "eventName": "view_cart",
@@ -949,10 +949,10 @@
    "eventCount": 2.0
   }
  ],
- "realtime_active_users": 1,
+ "realtime_active_users": 2,
  "tracking_health": {
-  "page_view": 14234.0,
-  "view_item": 1273.0,
+  "page_view": 14258.0,
+  "view_item": 1280.0,
   "add_to_cart": 96.0,
   "begin_checkout": 16.0,
   "purchase": 4.0

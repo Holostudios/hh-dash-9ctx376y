@@ -1,8 +1,8 @@
 {
- "updated_utc": "2026-12-25T02:15:37Z",
+ "updated_utc": "2026-12-25T08:54:27Z",
  "range_days": 60,
  "range_start": "2026-10-26",
- "orders_counted": 47,
+ "orders_counted": 48,
  "by_source": [
   {
    "key": "https://www.youtube.com/ (-)",
@@ -11,8 +11,8 @@
   },
   {
    "key": "direct (-)",
-   "orders": 13,
-   "revenue": 716.44
+   "orders": 14,
+   "revenue": 765.86
   },
   {
    "key": "https://shopify.com/ (-)",
@@ -29,8 +29,8 @@
  "by_landing": [
   {
    "key": "/",
-   "orders": 22,
-   "revenue": 1912.98
+   "orders": 23,
+   "revenue": 1962.4
   },
   {
    "key": "(unknown)",
@@ -66,8 +66,8 @@
  "by_channel": [
   {
    "key": "Online Store",
-   "orders": 29,
-   "revenue": 2230.93
+   "orders": 30,
+   "revenue": 2280.35
   },
   {
    "key": "458571153409",
@@ -88,8 +88,8 @@
   },
   {
    "key": "live rip / break",
-   "orders": 10,
-   "revenue": 776.98
+   "orders": 11,
+   "revenue": 826.4
   }
  ],
  "by_day": [
@@ -127,13 +127,18 @@
    "key": "2026-12-18",
    "orders": 6,
    "revenue": 92.0
+  },
+  {
+   "key": "2026-12-25",
+   "orders": 1,
+   "revenue": 49.42
   }
  ],
  "by_first_touch": [
   {
    "key": "direct",
-   "orders": 14,
-   "revenue": 1102.88
+   "orders": 15,
+   "revenue": 1152.3
   },
   {
    "key": "https://www.youtube.com/",
@@ -169,8 +174,8 @@
   },
   {
    "key": "Holo Hit Box [Hit Box Entry | holo-hit-box]",
-   "orders": 2,
-   "revenue": 111.92
+   "orders": 3,
+   "revenue": 125.91
   },
   {
    "key": "EB-04 - Egghead Crisis (JPN) [One Piece Booster Pack | eb-04-egghead-crisis-jpn-live-ripz]",
@@ -226,6 +231,16 @@
    "key": "Duck Race $1,000 Sealed Bundle! [Duck Race Entry | duck-race-sealed-bundle]",
    "orders": 2,
    "revenue": 19.98
+  },
+  {
+   "key": "EB-05 - Heroines Edition Vol. 2 (JPN) [- | eb-05-heroines-edition-vol-2-jpn]",
+   "orders": 1,
+   "revenue": 17.46
+  },
+  {
+   "key": "OP-15 - Adventure on KAMI's Island (JPN) [One Piece Booster Pack | op-15-adventure-on-kamis-island-jpn-live-ripz]",
+   "orders": 1,
+   "revenue": 14.97
   },
   {
    "key": "OP-13 - Carrying On His Will (JPN) [One Piece Booster Pack | op-13-carrying-on-his-will-japanese-one-piece-booster-pack]",

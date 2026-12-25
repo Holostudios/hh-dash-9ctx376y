@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:15:37-08:00",
+ "updated": "2026-12-25T00:54:28-08:00",
  "since": "2026-01-01",
  "zip": "83877",
  "ok": true,
@@ -8,7 +8,7 @@
   "source": null,
   "connected": false
  },
- "orders": 47,
+ "orders": 48,
  "week": [
   {
    "key": "2026-10-25",
@@ -60,6 +60,23 @@
     "cost": null,
     "pl": null
    }
+  },
+  {
+   "key": "2026-12-20",
+   "all": {
+    "orders": 1,
+    "charged": 8.0,
+    "labeled": 0,
+    "cost": null,
+    "pl": null
+   },
+   "standard": {
+    "orders": 1,
+    "charged": 8.0,
+    "labeled": 0,
+    "cost": null,
+    "pl": null
+   }
   }
  ],
  "month": [
@@ -83,15 +100,15 @@
   {
    "key": "2026-12",
    "all": {
-    "orders": 20,
-    "charged": 15.01,
+    "orders": 21,
+    "charged": 23.01,
     "labeled": 0,
     "cost": null,
     "pl": null
    },
    "standard": {
-    "orders": 20,
-    "charged": 15.01,
+    "orders": 21,
+    "charged": 23.01,
     "labeled": 0,
     "cost": null,
     "pl": null
@@ -102,15 +119,15 @@
   {
    "key": "2026",
    "all": {
-    "orders": 47,
-    "charged": 262.51,
+    "orders": 48,
+    "charged": 270.51,
     "labeled": 0,
     "cost": null,
     "pl": null
    },
    "standard": {
-    "orders": 47,
-    "charged": 262.51,
+    "orders": 48,
+    "charged": 270.51,
     "labeled": 0,
     "cost": null,
     "pl": null
@@ -161,5 +178,5 @@
    "labeled": 0
   }
  ],
- "unweighed": 47
+ "unweighed": 48
 }
