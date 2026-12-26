@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-26T08:32:09Z",
+ "updated_utc": "2026-12-26T09:20:09Z",
  "to_ship": 13,
  "days": {
   "2026-09-23": {},
@@ -251,43 +251,43 @@
   "2026-12-12": {
    "shipped": 1.0,
    "ship_rev": 7.5,
+   "repeat": 1.0,
    "rev": 0.0,
    "cost": 21.0,
    "rev_costed": 0.0,
    "orders": 1.0,
-   "paid_orders": 0.0,
-   "repeat": 1.0
+   "paid_orders": 0.0
   },
   "2026-12-13": {},
   "2026-12-14": {
    "open": 1.0,
    "ship_rev": 7.5,
+   "repeat": 1.0,
    "rev": 0.0,
    "cost": 36.06,
    "rev_costed": 0.0,
    "orders": 1.0,
-   "paid_orders": 0.0,
-   "repeat": 1.0
+   "paid_orders": 0.0
   },
   "2026-12-15": {},
   "2026-12-16": {},
   "2026-12-17": {
    "ship_rev": 0.01,
+   "first": 1.0,
    "rev": 0.0,
    "orders": 12.0,
    "paid_orders": 0.0,
+   "repeat": 11.0,
    "open": 1.0,
-   "new_cust": 1.0,
-   "first": 1.0,
-   "repeat": 11.0
+   "new_cust": 1.0
   },
   "2026-12-18": {
    "ship_rev": 0.0,
+   "repeat": 6.0,
    "rev": 92.0,
    "orders": 6.0,
    "paid_orders": 5.0,
-   "new_cust": 1.0,
-   "repeat": 6.0
+   "new_cust": 1.0
   },
   "2026-12-19": {
    "new_cust": 1.0
@@ -304,13 +304,13 @@
   "2026-12-25": {
    "open": 1.0,
    "ship_rev": 8.0,
+   "first": 1.0,
    "rev": 28.98,
    "cost": 16.8,
    "rev_costed": 28.98,
    "orders": 1.0,
    "paid_orders": 1.0,
-   "new_cust": 2.0,
-   "first": 1.0
+   "new_cust": 2.0
   },
   "2026-12-26": {}
  },
@@ -320,7 +320,7 @@
   "d30": 7,
   "d90": 26
  },
- "customers_utc": "2026-12-26T08:20:48Z",
+ "customers_utc": "2026-12-26T09:20:09Z",
  "blog": {
   "2026-09-27": 0,
   "2026-09-28": 0,
