@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-26T01:41:11Z",
+ "updated_utc": "2026-12-26T08:32:03Z",
  "channels": [
   {
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 4204.0,
-   "engagedSessions": 4066.0,
+   "sessions": 4207.0,
+   "engagedSessions": 4069.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -38,7 +38,7 @@
   },
   {
    "sessionDefaultChannelGroup": "Unassigned",
-   "sessions": 6.0,
+   "sessions": 7.0,
    "engagedSessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
@@ -68,8 +68,8 @@
  "source_medium": [
   {
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4204.0,
-   "engagedSessions": 4066.0,
+   "sessions": 4207.0,
+   "engagedSessions": 4069.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -109,6 +109,13 @@
    "purchaseRevenue": 0.0
   },
   {
+   "sessionSourceMedium": "(not set)",
+   "sessions": 4.0,
+   "engagedSessions": 0.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
    "sessionSourceMedium": "bing / organic",
    "sessions": 4.0,
    "engagedSessions": 3.0,
@@ -119,13 +126,6 @@
    "sessionSourceMedium": "shop_app / referral",
    "sessions": 4.0,
    "engagedSessions": 4.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionSourceMedium": "(not set)",
-   "sessions": 3.0,
-   "engagedSessions": 0.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -204,7 +204,7 @@
   {
    "sessionCampaignName": "(direct)",
    "sessionSourceMedium": "(direct) / (none)",
-   "sessions": 4204.0,
+   "sessions": 4207.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -245,6 +245,13 @@
   },
   {
    "sessionCampaignName": "(not set)",
+   "sessionSourceMedium": "(not set)",
+   "sessions": 4.0,
+   "ecommercePurchases": 0.0,
+   "purchaseRevenue": 0.0
+  },
+  {
+   "sessionCampaignName": "(not set)",
    "sessionSourceMedium": "shop_app / referral",
    "sessions": 4.0,
    "ecommercePurchases": 0.0,
@@ -254,13 +261,6 @@
    "sessionCampaignName": "(organic)",
    "sessionSourceMedium": "bing / organic",
    "sessions": 4.0,
-   "ecommercePurchases": 0.0,
-   "purchaseRevenue": 0.0
-  },
-  {
-   "sessionCampaignName": "(not set)",
-   "sessionSourceMedium": "(not set)",
-   "sessions": 3.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   },
@@ -357,8 +357,8 @@
   },
   {
    "landingPagePlusQueryString": "/cart",
-   "sessions": 145.0,
-   "engagedSessions": 144.0,
+   "sessions": 146.0,
+   "engagedSessions": 145.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -501,8 +501,8 @@
   },
   {
    "landingPagePlusQueryString": "/collections/vault-bounty",
-   "sessions": 70.0,
-   "engagedSessions": 70.0,
+   "sessions": 71.0,
+   "engagedSessions": 71.0,
    "ecommercePurchases": 0.0
   },
   {
@@ -639,7 +639,7 @@
   },
   {
    "landingPagePlusQueryString": "/collections/pokemon-packs-live-openings",
-   "sessions": 11.0,
+   "sessions": 12.0,
    "engagedSessions": 10.0,
    "ecommercePurchases": 0.0
   },
@@ -875,8 +875,8 @@
   },
   {
    "date": "20261225",
-   "sessions": 3.0,
-   "totalUsers": 3.0,
+   "sessions": 6.0,
+   "totalUsers": 5.0,
    "ecommercePurchases": 0.0,
    "purchaseRevenue": 0.0
   }
@@ -884,35 +884,35 @@
  "events": [
   {
    "eventName": "page_view",
-   "eventCount": 14303.0
+   "eventCount": 14357.0
   },
   {
    "eventName": "session_start",
-   "eventCount": 4455.0
+   "eventCount": 4458.0
   },
   {
    "eventName": "first_visit",
-   "eventCount": 4198.0
+   "eventCount": 4199.0
   },
   {
    "eventName": "user_engagement",
-   "eventCount": 2773.0
+   "eventCount": 2799.0
   },
   {
    "eventName": "view_item",
-   "eventCount": 1288.0
+   "eventCount": 1294.0
   },
   {
    "eventName": "view_item_list",
-   "eventCount": 992.0
+   "eventCount": 1004.0
   },
   {
    "eventName": "scroll",
-   "eventCount": 809.0
+   "eventCount": 811.0
   },
   {
    "eventName": "view_cart",
-   "eventCount": 186.0
+   "eventCount": 189.0
   },
   {
    "eventName": "search",
@@ -924,23 +924,23 @@
   },
   {
    "eventName": "form_start",
-   "eventCount": 117.0
+   "eventCount": 125.0
   },
   {
    "eventName": "add_to_cart",
-   "eventCount": 99.0
+   "eventCount": 101.0
   },
   {
    "eventName": "form_submit",
    "eventCount": 24.0
   },
   {
-   "eventName": "click",
-   "eventCount": 22.0
+   "eventName": "remove_from_cart",
+   "eventCount": 23.0
   },
   {
-   "eventName": "remove_from_cart",
-   "eventCount": 20.0
+   "eventName": "click",
+   "eventCount": 22.0
   },
   {
    "eventName": "begin_checkout",
@@ -963,11 +963,11 @@
    "eventCount": 2.0
   }
  ],
- "realtime_active_users": 1,
+ "realtime_active_users": 0,
  "tracking_health": {
-  "page_view": 14303.0,
-  "view_item": 1288.0,
-  "add_to_cart": 99.0,
+  "page_view": 14357.0,
+  "view_item": 1294.0,
+  "add_to_cart": 101.0,
   "begin_checkout": 16.0,
   "purchase": 4.0
  }
