@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:32:46-08:00",
+ "updated": "2026-12-25T17:41:15-08:00",
  "since": "2026-01-01",
  "zip": "83877",
  "ok": true,
@@ -8,19 +8,19 @@
   "source": null,
   "connected": false
  },
- "orders": 48,
+ "orders": 47,
  "week": [
   {
    "key": "2026-10-25",
    "all": {
-    "orders": 27,
+    "orders": 26,
     "charged": 247.5,
     "labeled": 0,
     "cost": null,
     "pl": null
    },
    "standard": {
-    "orders": 27,
+    "orders": 26,
     "charged": 247.5,
     "labeled": 0,
     "cost": null,
@@ -83,14 +83,14 @@
   {
    "key": "2026-10",
    "all": {
-    "orders": 27,
+    "orders": 26,
     "charged": 247.5,
     "labeled": 0,
     "cost": null,
     "pl": null
    },
    "standard": {
-    "orders": 27,
+    "orders": 26,
     "charged": 247.5,
     "labeled": 0,
     "cost": null,
@@ -119,14 +119,14 @@
   {
    "key": "2026",
    "all": {
-    "orders": 48,
+    "orders": 47,
     "charged": 270.51,
     "labeled": 0,
     "cost": null,
     "pl": null
    },
    "standard": {
-    "orders": 48,
+    "orders": 47,
     "charged": 270.51,
     "labeled": 0,
     "cost": null,
@@ -178,5 +178,5 @@
    "labeled": 0
   }
  ],
- "unweighed": 48
+ "unweighed": 47
 }

@@ -1,61 +1,41 @@
 {
- "updated_utc": "2026-12-25T21:32:46Z",
+ "updated_utc": "2026-12-26T01:41:15Z",
  "range_days": 60,
- "range_start": "2026-10-26",
- "orders_counted": 48,
+ "range_start": "2026-10-27",
+ "orders_counted": 32,
  "by_source": [
   {
    "key": "https://www.youtube.com/ (-)",
-   "orders": 14,
-   "revenue": 1265.05
+   "orders": 7,
+   "revenue": 844.43
   },
   {
    "key": "direct (-)",
-   "orders": 14,
-   "revenue": 765.86
-  },
-  {
-   "key": "https://shopify.com/ (-)",
-   "orders": 1,
-   "revenue": 176.99
+   "orders": 7,
+   "revenue": 271.2
   },
   {
    "key": "direct / unknown (-)",
-   "orders": 19,
-   "revenue": 164.46
+   "orders": 18,
+   "revenue": 92.01
   }
  ],
  "by_utm": [],
  "by_landing": [
   {
    "key": "/",
-   "orders": 23,
-   "revenue": 1962.4
+   "orders": 12,
+   "revenue": 1102.23
   },
   {
    "key": "(unknown)",
-   "orders": 19,
-   "revenue": 164.46
+   "orders": 18,
+   "revenue": 92.01
   },
   {
    "key": "/collections/one-piece-japanese",
-   "orders": 2,
-   "revenue": 117.35
-  },
-  {
-   "key": "/products/30th-celebration-tech-sticker-collection-alolan-exeggutor",
    "orders": 1,
-   "revenue": 60.7
-  },
-  {
-   "key": "/cart",
-   "orders": 1,
-   "revenue": 40.47
-  },
-  {
-   "key": "/collections/bounty-packz",
-   "orders": 1,
-   "revenue": 26.98
+   "revenue": 13.4
   },
   {
    "key": "/collections/vault-bounty",
@@ -66,8 +46,8 @@
  "by_channel": [
   {
    "key": "Online Store",
-   "orders": 30,
-   "revenue": 2280.35
+   "orders": 14,
+   "revenue": 1115.63
   },
   {
    "key": "458571153409",
@@ -83,21 +63,16 @@
  "by_sale_type": [
   {
    "key": "sealed / other",
-   "orders": 37,
-   "revenue": 1545.96
+   "orders": 25,
+   "revenue": 762.26
   },
   {
    "key": "live rip / break",
-   "orders": 11,
-   "revenue": 826.4
+   "orders": 7,
+   "revenue": 445.38
   }
  ],
  "by_day": [
-  {
-   "key": "2026-10-27",
-   "orders": 16,
-   "revenue": 1164.72
-  },
   {
    "key": "2026-10-30",
    "orders": 1,
@@ -137,55 +112,35 @@
  "by_first_touch": [
   {
    "key": "direct",
-   "orders": 15,
-   "revenue": 1152.3
+   "orders": 8,
+   "revenue": 654.3
   },
   {
    "key": "https://www.youtube.com/",
-   "orders": 14,
-   "revenue": 1055.6
+   "orders": 6,
+   "revenue": 461.33
   },
   {
    "key": "direct / unknown",
-   "orders": 19,
-   "revenue": 164.46
+   "orders": 18,
+   "revenue": 92.01
   }
  ],
  "by_product": [
   {
    "key": "30th Celebration Pack [Pokémon Booster Pack | 30th-celebration-pack]",
-   "orders": 16,
-   "revenue": 1100.5
+   "orders": 5,
+   "revenue": 599.34
   },
   {
    "key": "Ascended Heroes [Pokémon Booster Pack | ascended-heroes-live-ripz]",
-   "orders": 6,
-   "revenue": 314.94
-  },
-  {
-   "key": "30th Celebration Premium Deck Set - Espeon & Umbreon (JPN) [Pokémon Deck Set | 30th-celebration-premium-deck-set-espeon-umbreon-jpn]",
-   "orders": 1,
-   "revenue": 176.99
-  },
-  {
-   "key": "30th Celebration Tech Sticker Collection [Pokémon Collection Box | 30th-celebration-tech-sticker-collection-alolan-exeggutor]",
-   "orders": 2,
-   "revenue": 131.97
+   "orders": 4,
+   "revenue": 262.45
   },
   {
    "key": "Holo Hit Box [Hit Box Entry | holo-hit-box]",
-   "orders": 3,
-   "revenue": 125.91
-  },
-  {
-   "key": "EB-04 - Egghead Crisis (JPN) [One Piece Booster Pack | eb-04-egghead-crisis-jpn-live-ripz]",
-   "orders": 3,
-   "revenue": 108.94
-  },
-  {
-   "key": "BASE SHOP Limited Card Collection Vol. 1 (JPN) [One Piece Card Collection | base-shop-limited-card-collection-vol-1]",
-   "orders": 1,
-   "revenue": 54.99
+   "orders": 2,
+   "revenue": 111.92
   },
   {
    "key": "HH TEST - Refund minus fees check [- | -]",
@@ -198,24 +153,9 @@
    "revenue": 40.49
   },
   {
-   "key": "Gem Vol. 2 (CHN) [Pokémon Booster Pack | gem-vol-2-s-chinese-booster-pack-live-ripz]",
-   "orders": 1,
-   "revenue": 28.95
-  },
-  {
    "key": "Abyss Eye (JPN) [Pokémon Booster Pack | abyss-eye-jpn-live-ripz]",
    "orders": 1,
    "revenue": 26.9
-  },
-  {
-   "key": "Gem Vol. 3 (CHN) [Pokémon Booster Pack | gem-vol-3-booster-pack-chn-live-ripz]",
-   "orders": 1,
-   "revenue": 23.95
-  },
-  {
-   "key": "OP-16 - The Time Of Battle (JPN) [One Piece Booster Pack | op-16-the-time-of-battle-jpn]",
-   "orders": 2,
-   "revenue": 22.95
   },
   {
    "key": "HH TEST - competitor refund check 2 [- | -]",
@@ -246,11 +186,6 @@
    "key": "OP-13 - Carrying On His Will (JPN) [One Piece Booster Pack | op-13-carrying-on-his-will-japanese-one-piece-booster-pack]",
    "orders": 1,
    "revenue": 13.4
-  },
-  {
-   "key": "Shipping Insurance (USA) [- | -]",
-   "orders": 3,
-   "revenue": 7.5
   },
   {
    "key": "HH TEST - Fraud Shield MEDIUM path (do not ship) [- | -]",
